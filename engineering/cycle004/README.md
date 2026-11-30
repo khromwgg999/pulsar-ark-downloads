@@ -1,0 +1,34 @@
+# PulsarArk ENGINEERING 004
+
+Additive experimental engineering package, not the original Godot game or recovered APK source. Contains the cumulative cycle 001–004 engineering lab. Original source repository remains unavailable; only the downloads/release repository is confirmed. No new game project or production migration is created.
+
+## Run verification
+
+Python 3.10+ standard library for all automated tests: `python -m unittest discover -s tests -v`. AOI benchmark: `python -m tools.benchmark_aoi`. Regenerate the offline map catalog: `python -m tools.export_demo_catalog`. Optional asset regeneration requires numpy, trimesh, and Pillow (`python tools/build_ark_assets.py`). APK inventory: `python tools/apk_inspect.py path/to/pulsar-ark-1.6.3.apk`; optional `--extract-assets new-directory`, `--expected-sha256` when a trusted hash exists. No actual APK was available for local inspection.
+
+## Cycle 003 modules
+
+- `universe`: versioned, stable, synthetic systems/planets and discoveries, independent of generator call order. Map coordinates and star/planet distributions are provisional gameplay parameters, not astronomical catalog data. Radial bands do not overlap in the test sample, but long-term N-body stability is not modeled.
+- `orbits`: bounded two-body Kepler solver (metres/seconds/kg), analytical period, ellipse-plane positions. Not a complete relativistic physics or N-body engine.
+- `navigation`: directed, positive-cost shortest paths with optional server-known authorized nodes; travel validation and route consumption remain integration work.
+- `replication`: same-player/galaxy delta scopes, authorization filtering, spatial grid, removal on lost visibility, bounded snapshot count. No actual transport, session token binding, packet loss handling, client interpolation, or per-peer acknowledgment. Use only on trusted server side.
+- `economy`: integer bounded balances, atomic resource transfers, request identity binding, concurrent retry protection. Trusted internal API; not a public mint or authentication endpoint.
+- `revision`: additive SQLite triggers and monotonic registry revisions detect ABA changes in seats/rules. Advisory preflight only. No actual galaxy merge; production requires fenced transaction, migration policy, data maps and restore validation.
+- `production`: server-owned recipes, input debit, persisted output snapshot, completion time, queue cap, exactly-once claim. Cancellation/refund and final balance policy not selected.
+- `exploration`: immutable world generation version, first discovery uniqueness, personal journals and repeat protection. Sensor/ownership/travel validation must occur in the actual game before these internal calls.
+
+## Visuals
+
+See `godot_addon/pulsarark_visuals/README.md`. Five shader files, two isolated Godot scenes, two original GLB proxy models, texture and deterministic preview catalog. Godot not installed; no engine compilation/render/import/Android verification. Production graphics and performance unverified.
+
+## Results and limitations
+
+See `test-results.txt`, `aoi-benchmark.json`, `asset-validation.json`, `docs/CYCLE_003.md`, `docs/RESEARCH_LOG.md` and `docs/BLOCKERS.md`. All experimental algorithms use the existing lab interfaces; they are not an approved replacement backend. No paid services, release publishing, automation scheduling or production data access. Original game integration requires the editable `project.godot` tree and existing server code.
+
+## Cycle 004
+- `fleet`: transactional launch/arrival, directed authorized routes, server-clock completion, idempotent retries, persistent travel and atomic fuel accounting. Fuel = ceil(route milliseconds / 1000) is a provisional gameplay rule.
+- `research`: bounded DAG, prerequisite validation, scoped progression, resource debits and server-clock research completion. Technologies use versioned IDs, sample costs are provisional.
+- `merge_rehearsal`: copies the local lab registry read-only into an in-memory backup, checks fingerprint/revisions and compatibility within one scratch transaction, moves seat records, checks integrity, and rolls back. Never changes the source. It does not merge fleets, research, wallets, or other game data.
+- Atomic schema installation fixes the implicit-commit behavior of SQLite executescript. Previous connection-leak warnings in the direct-SQL test fixtures were corrected.
+
+Run all 158 tests using the command above. The full ZIP includes the existing visual assets. No Godot compilation, Android APK build, live migration, actual network load test or PulsarArk Supabase deployment was performed. Both fleet and research accept server-resolved identity and world scope; they are internal reference implementations, not public endpoints. Global resource wallets inherit the prior lab data model and require alignment with the actual game before deployment.
