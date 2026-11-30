@@ -11,3 +11,6 @@ Inspect shader candidates in the original Godot project, on a separate integrati
 Actual APK is unavailable to the runtime. No released APK or main-branch file is changed.
 
 Release baseline: v1.6.3 / Android version code 51 / 228822976 bytes, from GitHub release metadata. No trusted SHA-256 supplied in its release notes. Do not infer checksum equality from file size.
+
+## Asset extraction and tests
+Run `python engineering/tools/apk_inspect.py /path/to/authorized.apk --extract-assets new-directory` to copy only the assets directory. A destination must not exist; failed extraction leaves an incomplete marker. Never use as a complete source recovery tool. Run tests from the engineering directory: `python -m unittest discover -s tests -v`. Fixtures are synthetic ZIPs; the published APK was not downloaded or tested. No CI or release job is introduced.

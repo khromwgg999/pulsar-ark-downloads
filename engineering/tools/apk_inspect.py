@@ -77,14 +77,45 @@ def inspect_apk(path):
                 'largest_assets': [{'path':i.filename,'bytes':i.file_size} for i in sorted(assets,key=lambda x:x.file_size,reverse=True)[:20]],
                 'source_restoration_complete': False}
 
+def extract_assets(path, destination):
+    """Destination must not exist; its parent must be trusted.
+    Partial extraction is kept and explicitly marked on failure.
+    """
+    dest = Path(destination)
+    with zipfile.ZipFile(path) as archive:
+        infos = scan(archive)
+        assets = [i for i in infos if not i.is_dir() and i.filename.startswith('assets/')]
+        if not assets:
+            raise ValueError('no assets found')
+        dest.mkdir(parents=False, exist_ok=False)
+        marker = dest / '.INCOMPLETE_EXTRACTION'
+        marker.touch(exist_ok=False)
+        for info in assets:
+            target = dest.joinpath(*safe_parts(info.filename))
+            target.parent.mkdir(parents=True, exist_ok=True)
+            with archive.open(info) as source, open(target, 'xb') as output:
+                count = 0
+                while chunk := source.read(1024**2):
+                    count += len(chunk)
+                    if count > info.file_size or count > MAX_ENTRY:
+                        raise ValueError('expanded size mismatch')
+                    output.write(chunk)
+                if count != info.file_size:
+                    raise ValueError('expanded size mismatch')
+        marker.unlink()
+    return len(assets)
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('apk', type=Path)
-    p.add_argument('--expected-sha256')
+    p.add_argument('--extract-assets', type=Path, help='new directory, never overwrite')
+    p.add_argument('--expected-sha256', help='trusted known SHA-256, optional')
     args = p.parse_args()
     report = inspect_apk(args.apk)
     if args.expected_sha256 and report['sha256'] != args.expected_sha256.lower():
-        p.error('APK SHA-256 mismatch')
+        p.error('APK SHA-256 mismatch; no files extracted')
+    if args.extract_assets:
+        report['extracted_assets'] = extract_assets(args.apk, args.extract_assets)
     print(json.dumps(report, ensure_ascii=False, indent=2))
 
 if __name__ == '__main__':
