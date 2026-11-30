@@ -35,6 +35,11 @@ def rehearse_merge(path, plan: RevisionPlan):
     """Check revisions and full membership in one fenced scratch transaction.
     No live migration, economy merge, territory mapping or authority switch.
     """
+    return _rehearse_merge(path, plan)
+
+
+def _rehearse_merge(path, plan: RevisionPlan, *, check=None):
+    """Internal scratch implementation; lifecycle caller supplies policy recheck."""
     if not isinstance(plan, RevisionPlan):
         raise Rejected('revision plan required')
     p=plan.plan
@@ -46,6 +51,8 @@ def rehearse_merge(path, plan: RevisionPlan):
         source.backup(scratch)
         scratch.execute('PRAGMA foreign_keys=ON')
         scratch.execute('BEGIN IMMEDIATE')
+        if check is not None:
+            check(scratch)
         a,b = _state(scratch,p.source),_state(scratch,p.target)
         sa,sb = _seats(scratch,p.source),_seats(scratch,p.target)
         fingerprint=hashlib.sha256(json.dumps([1,[p.source,a[:2],sa],[p.target,b[:2],sb]],ensure_ascii=False,separators=(',',':')).encode()).hexdigest()

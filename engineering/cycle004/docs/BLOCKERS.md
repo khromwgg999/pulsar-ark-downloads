@@ -29,3 +29,7 @@
 ## Cycle 004
 - Seat-only merge rehearsal completed on a read-only backup and rolled back. Full game-data migration and live server authority switching remain blocked.
 - Fleet and technology reference modules pass local tests, but authoritative session binding, world membership, actual game ability integration and resource wallet scope require the original backend. No changes to unrelated Supabase projects.
+
+## Cycle 005
+- PA-004: age/size/capacity-aware preflight and scratch seat rehearsal implemented. Full map preservation, coordinate conflicts, economic migration, persistent authority fencing and repeated-merge scheduling still require the real backend. Do not execute live migration.
+- PA-001/002: original sources and Godot still unavailable. Need verified launch timestamps and real catalog metadata before importing legacy worlds.

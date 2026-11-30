@@ -30,23 +30,26 @@ class MergePlanner:
         if source == target:
             raise Rejected('distinct galaxies required')
         with self.registry._transaction(False) as db:
-            a = self.registry._galaxy(db, source)
-            b = self.registry._galaxy(db, target)
-            def seats(galaxy):
-                return db.execute('SELECT player,state FROM seats WHERE galaxy=? ORDER BY player', (galaxy,)).fetchall()
-            sa, sb = seats(source), seats(target)
-            blockers = []
-            if len(sa)+len(sb) > CAPACITY:
-                blockers.append('capacity exceeded')
-            if a[0] != b[0]:
-                blockers.append('ruleset mismatch')
-            if a[1] != 'open' or b[1] != 'open':
-                blockers.append('galaxy not open')
-            if {p for p,_ in sa} & {p for p,_ in sb}:
-                blockers.append('duplicate player membership requires policy')
-            snapshot = [1, [source, a, sa], [target, b, sb]]
-            fingerprint = hashlib.sha256(json.dumps(snapshot, ensure_ascii=False, separators=(',', ':')).encode('utf-8')).hexdigest()
-            return MergePlan(source, target, fingerprint, len(sa), len(sb), CAPACITY-len(sa)-len(sb), tuple(blockers))
+            return self._plan_snapshot(db, source, target)
+
+    def _plan_snapshot(self, db, source, target):
+        a = self.registry._galaxy(db, source)
+        b = self.registry._galaxy(db, target)
+        def seats(galaxy):
+            return db.execute('SELECT player,state FROM seats WHERE galaxy=? ORDER BY player', (galaxy,)).fetchall()
+        sa, sb = seats(source), seats(target)
+        blockers = []
+        if len(sa)+len(sb) > CAPACITY:
+            blockers.append('capacity exceeded')
+        if a[0] != b[0]:
+            blockers.append('ruleset mismatch')
+        if a[1] != 'open' or b[1] != 'open':
+            blockers.append('galaxy not open')
+        if {p for p,_ in sa} & {p for p,_ in sb}:
+            blockers.append('duplicate player membership requires policy')
+        snapshot = [1, [source, a, sa], [target, b, sb]]
+        fingerprint = hashlib.sha256(json.dumps(snapshot, ensure_ascii=False, separators=(',', ':')).encode('utf-8')).hexdigest()
+        return MergePlan(source, target, fingerprint, len(sa), len(sb), CAPACITY-len(sa)-len(sb), tuple(blockers))
 
     def revalidate(self, plan: MergePlan) -> bool:
         """Check whether a read-only plan still matches current seats/rules/state.

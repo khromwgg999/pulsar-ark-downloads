@@ -14,9 +14,9 @@ from pulsarark_lab.revision import RevisionPlanner
 
 class UniverseTests(unittest.TestCase):
     def test_reproducibility(self):
-        a=export_galaxy('Ark-01',100)
-        self.assertEqual(a,export_galaxy('Ark-01',100))
-        self.assertNotEqual(a,export_galaxy('Ark-02',100))
+        a=export_galaxy('Ark-01',300)
+        self.assertEqual(a,export_galaxy('Ark-01',300))
+        self.assertNotEqual(a,export_galaxy('Ark-02',300))
         json.dumps(a)
     def test_thousand_systems(self):
         systems=[generate_system('pulsar',i) for i in range(1000)]
@@ -37,7 +37,7 @@ class UniverseTests(unittest.TestCase):
         for seed,index in [('',0),('x',-1),('x',True),('x',1000000),('x'*129,0)]:
             with self.subTest(seed=seed,index=index),self.assertRaises(ValueError):
                 generate_system(seed,index)
-        for count in (0,-1,10001,True):
+        for count in (0,-1,299,10001,True):
             with self.assertRaises(ValueError): export_galaxy('seed',count)
 
 class OrbitTests(unittest.TestCase):

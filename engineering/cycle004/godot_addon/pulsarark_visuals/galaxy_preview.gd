@@ -1,6 +1,7 @@
 extends Node3D
 ## Offline synthetic star map, only for validating visual data import.
 @export var catalog_path: String = "res://addons/pulsarark_visuals/demo_galaxy.json"
+const MIN_GALAXY_SYSTEMS := 300
 const COLORS := {"M":Color(1.0,0.42,0.25), "K":Color(1.0,0.67,0.36), "G":Color(1.0,0.91,0.65), "F":Color(0.83,0.92,1.0), "A":Color(0.47,0.72,1.0)}
 
 func _ready() -> void:
@@ -12,8 +13,8 @@ func _ready() -> void:
         push_error("Unsupported preview catalog")
         return
     var records: Array = parsed["systems"]
-    if records.is_empty() or records.size() > 10000:
-        push_error("Preview catalog exceeds budget")
+    if records.size() < MIN_GALAXY_SYSTEMS or records.size() > 10000:
+        push_error("Preview catalog requires 300–10000 systems")
         return
     var instances := MultiMesh.new()
     instances.transform_format = MultiMesh.TRANSFORM_3D

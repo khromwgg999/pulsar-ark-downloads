@@ -1,6 +1,6 @@
-# PulsarArk ENGINEERING 004
+# PulsarArk ENGINEERING 005
 
-Additive experimental engineering package, not the original Godot game or recovered APK source. Contains the cumulative cycle 001–004 engineering lab. Original source repository remains unavailable; only the downloads/release repository is confirmed. No new game project or production migration is created.
+Additive experimental engineering package, not the original Godot game or recovered APK source. Contains the cumulative cycle 001–005 engineering lab. Original source repository remains unavailable; only the downloads/release repository is confirmed. No new game project or production migration is created.
 
 ## Run verification
 
@@ -32,3 +32,9 @@ See `test-results.txt`, `aoi-benchmark.json`, `asset-validation.json`, `docs/CYC
 - Atomic schema installation fixes the implicit-commit behavior of SQLite executescript. Previous connection-leak warnings in the direct-SQL test fixtures were corrected.
 
 Run all 158 tests using the command above. The full ZIP includes the existing visual assets. No Godot compilation, Android APK build, live migration, actual network load test or PulsarArk Supabase deployment was performed. Both fleet and research accept server-resolved identity and world scope; they are internal reference implementations, not public endpoints. Global resource wallets inherit the prior lab data model and require alignment with the actual game before deployment.
+
+## Cycle 005
+- New owner rules: at least 300 distinct star systems per galaxy; merge window at 30–60 elapsed days, with compatibility/capacity checks. See `docs/CYCLE_005.md` for interpretation and limitations.
+- `lifecycle`: atomic provisioning, server launch timestamps, ranked merge candidates, policy-aware scratch rehearsal. `exploration`: minimum size and explicit append-only expansion without changing existing IDs.
+- Preview now contains 300 systems instead of 256, retaining old IDs.
+- 184 local tests passed. No live merge or Godot compilation.

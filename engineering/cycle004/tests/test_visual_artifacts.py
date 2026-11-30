@@ -52,7 +52,7 @@ class VisualArtifactTests(unittest.TestCase):
             for path in paths: self.assertTrue((ADDON/path).is_file(),path)
     def test_catalog(self):
         actual=json.loads((ADDON/'demo_galaxy.json').read_text())
-        expected=export_galaxy('PulsarArk-Preview-003',256)
+        expected=export_galaxy('PulsarArk-Preview-003',300)
         for s in expected['systems']: s.pop('planets')
         self.assertEqual(actual,json.loads(json.dumps(expected)))
     def test_shader_count(self): self.assertEqual(len(list(ADDON.glob('*.gdshader'))),5)

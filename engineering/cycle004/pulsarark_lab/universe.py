@@ -5,6 +5,9 @@ import json
 from math import isqrt
 
 VERSION = 1
+MIN_GALAXY_SYSTEMS = 300
+MAX_GALAXY_SYSTEMS = 1_000_000  # existing procedural index limit
+MAX_CATALOG_EXPORT = 10_000  # offline export budget, not the game population limit
 AU_KM = 149_597_871
 CLASSES = (('M', 70, 80, 600), ('K', 15, 600, 900), ('G', 9, 900, 1100),
            ('F', 4, 1100, 1400), ('A', 2, 1400, 2300))
@@ -65,8 +68,15 @@ def generate_system(seed: str, index: int) -> System:
     return System(sid, spec, mass, pos, tuple(planets), anomaly)
 
 
-def export_galaxy(seed: str, count: int):
-    if type(count) is not int or not 1 <= count <= 10_000:
-        raise ValueError('count outside generation budget')
+def validate_system_count(count: int) -> int:
+    if type(count) is not int or not MIN_GALAXY_SYSTEMS <= count <= MAX_GALAXY_SYSTEMS:
+        raise ValueError(f'world must contain {MIN_GALAXY_SYSTEMS} to {MAX_GALAXY_SYSTEMS} systems')
+    return count
+
+
+def export_galaxy(seed: str, count: int = MIN_GALAXY_SYSTEMS):
+    validate_system_count(count)
+    if count > MAX_CATALOG_EXPORT:
+        raise ValueError('count outside offline export budget')
     return {'version': VERSION, 'seed': seed, 'units': {'position': 'map_units', 'orbit': 'km', 'eccentricity': 'ppm'},
             'systems': [asdict(generate_system(seed, i)) for i in range(count)]}

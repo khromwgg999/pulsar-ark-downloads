@@ -57,7 +57,7 @@ class ProductionTests(unittest.TestCase):
 class ExplorationTests(unittest.TestCase):
     def setUp(self):
         tmp=tempfile.TemporaryDirectory(); self.addCleanup(tmp.cleanup)
-        self.x=Exploration(Economy(Path(tmp.name)/'db')); self.x.register_world('A','seed',50)
+        self.x=Exploration(Economy(Path(tmp.name)/'db')); self.x.register_world('A','seed',300)
     def test_first_and_retry(self):
         a=self.x.record_scan('A','p1',0); b=self.x.record_scan('A','p1',0); c=self.x.record_scan('A','p2',0)
         self.assertTrue(a.first_in_galaxy and a.newly_discovered); self.assertFalse(b.first_in_galaxy or b.newly_discovered)
@@ -65,12 +65,12 @@ class ExplorationTests(unittest.TestCase):
     def test_scope_and_planet(self):
         a=self.x.record_scan('A','p1',0); b=self.x.record_scan('A','p1',0,0)
         self.assertNotEqual(a.object_id,b.object_id); self.assertEqual(len(self.x.known('A','p1')),2); self.assertFalse(self.x.known('A','p2'))
-        self.x.register_world('B','seed',50); self.assertTrue(self.x.record_scan('B','p2',0).first_in_galaxy)
+        self.x.register_world('B','seed',300); self.assertTrue(self.x.record_scan('B','p2',0).first_in_galaxy)
     def test_config_immutable(self):
-        self.x.register_world('A','seed',50)
-        with self.assertRaises(ValueError): self.x.register_world('A','another',50)
+        self.x.register_world('A','seed',300)
+        with self.assertRaises(ValueError): self.x.register_world('A','another',300)
     def test_bounds(self):
-        for args in (('A','p',50),('X','p',0),('A','p',True),('A','p',0,100)):
+        for args in (('A','p',300),('X','p',0),('A','p',True),('A','p',0,100)):
             with self.assertRaises(ValueError): self.x.record_scan(*args)
     def test_first_concurrent(self):
         with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex: results=list(ex.map(lambda i:self.x.record_scan('A',f'p{i}',1),range(30)))

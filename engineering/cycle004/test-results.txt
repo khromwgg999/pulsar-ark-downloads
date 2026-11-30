@@ -123,6 +123,32 @@ test_reserved_and_occupied_share_capacity (test_lab.GalaxyTests.test_reserved_an
 test_retry_occupied_no_downgrade (test_lab.GalaxyTests.test_retry_occupied_no_downgrade) ... ok
 test_retry_reserve (test_lab.GalaxyTests.test_retry_reserve) ... ok
 test_unknown_galaxy (test_lab.GalaxyTests.test_unknown_galaxy) ... ok
+test_age_does_not_override_rules (test_lifecycle005.LifecycleTests.test_age_does_not_override_rules) ... ok
+test_append_only_expansion_preserves_progress (test_lifecycle005.LifecycleTests.test_append_only_expansion_preserves_progress) ... ok
+test_at_30_days (test_lifecycle005.LifecycleTests.test_at_30_days) ... ok
+test_at_60_days (test_lifecycle005.LifecycleTests.test_at_60_days) ... ok
+test_before_window (test_lifecycle005.LifecycleTests.test_before_window) ... ok
+test_both_worlds_age (test_lifecycle005.LifecycleTests.test_both_worlds_age) ... ok
+test_candidate_before_window (test_lifecycle005.LifecycleTests.test_candidate_before_window) ... ok
+test_candidate_ranking_and_limits (test_lifecycle005.LifecycleTests.test_candidate_ranking_and_limits) ... ok
+test_clock_rollback (test_lifecycle005.LifecycleTests.test_clock_rollback) ... ok
+test_concurrent_launch_retry (test_lifecycle005.LifecycleTests.test_concurrent_launch_retry) ... ok
+test_default_and_larger_catalog (test_lifecycle005.LifecycleTests.test_default_and_larger_catalog) ... ok
+test_exact_capacity_rehearsal (test_lifecycle005.LifecycleTests.test_exact_capacity_rehearsal) ... ok
+test_expansion_invalidates_plan (test_lifecycle005.LifecycleTests.test_expansion_invalidates_plan) ... ok
+test_invalid_clock (test_lifecycle005.LifecycleTests.test_invalid_clock) ... ok
+test_launch_atomic_failure (test_lifecycle005.LifecycleTests.test_launch_atomic_failure) ... ok
+test_legacy_requires_verified_timestamp (test_lifecycle005.LifecycleTests.test_legacy_requires_verified_timestamp) ... ok
+test_legacy_small_preserved_blocked (test_lifecycle005.LifecycleTests.test_legacy_small_preserved_blocked) ... ok
+test_minimum_enforced (test_lifecycle005.LifecycleTests.test_minimum_enforced) ... ok
+test_overdue_capacity (test_lifecycle005.LifecycleTests.test_overdue_capacity) ... ok
+test_passes_as_window_ages (test_lifecycle005.LifecycleTests.test_passes_as_window_ages) ... ok
+test_persistence_restart (test_lifecycle005.LifecycleTests.test_persistence_restart) ... ok
+test_preview_catalog_preserves_existing_ids (test_lifecycle005.LifecycleTests.test_preview_catalog_preserves_existing_ids) ... ok
+test_raw_insert_rejects_small (test_lifecycle005.LifecycleTests.test_raw_insert_rejects_small) ... ok
+test_same_seed_collision (test_lifecycle005.LifecycleTests.test_same_seed_collision) ... ok
+test_stale_plan_membership (test_lifecycle005.LifecycleTests.test_stale_plan_membership) ... ok
+test_world_immutable_and_launch_retry (test_lifecycle005.LifecycleTests.test_world_immutable_and_launch_retry) ... ok
 test_capacity (test_merge_plan.MergePlanTests.test_capacity) ... ok
 test_duplicate_identity (test_merge_plan.MergePlanTests.test_duplicate_identity) ... ok
 test_frozen (test_merge_plan.MergePlanTests.test_frozen) ... ok
@@ -158,6 +184,6 @@ test_scene_resource_paths (test_visual_artifacts.VisualArtifactTests.test_scene_
 test_shader_count (test_visual_artifacts.VisualArtifactTests.test_shader_count) ... ok
 
 ----------------------------------------------------------------------
-Ran 158 tests in 3.467s
+Ran 184 tests in 4.602s
 
 OK
