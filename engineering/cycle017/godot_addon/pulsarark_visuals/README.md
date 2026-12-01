@@ -1,0 +1,39 @@
+# PulsarArk isolated Godot 4 visual previews
+
+## Current RTS preview and validation (cycle 017)
+
+Run `python -m tools.operation_demo --ruleset 3 --tick-seconds 1.0` from the packet root. Open `operation_preview.tscn` in a separate Godot 4 project and connect with the printed local token. Complete generator → refinery → factory, then select the factory and produce a harvester. Select the harvester, choose Harvest and a deposit. Cargo travels physically; credits arrive only after unloading at a powered, completed, owned refinery.
+
+The selected harvester panel shows carried amount/capacity, trip phase and unloading or waiting status. Own totals show extracted, delivered and lost cargo. **Вернуть груз** selects an owned completed refinery to return a partial load. Ordinary movement interrupts a job without discarding cargo. Human manual, assist and auto share the same authoritative state. In auto, the production panel shows the next intended unit, its server price, current money, shortfall and reason. The plan does not charge the wallet; manual and assist pause automatic purchasing. Enemy cargo, routes and intentions are not projected.
+
+The server catalogue retains costs, prerequisites and disabled reasons; selection shows role/armor and own factory queues. Existing ruleset 1/2 responses hide the cargo-only UI. 2D/3D controls remain available. Persist a local fixture with `python -m tools.frontier_demo --db frontier017.db --ruleset 3`; stop before resuming with `--resume` and omit the ruleset override.
+
+Native validation: `python -m tools.validate_godot_preview --output /path/to/new-validation-directory`. It imports the addon, loads scripts and scenes, runs orbital and legacy RTS HTTP scenarios, and exercises cargo mining, partial-return button/cell input, unloading-before-income, exactly one delivery, production plans and control/view switches through the actual HUD. Current evidence is in `validation/cycle017/` at the packet root, with hashes of addon, Python simulation and harness sources. Headless execution does not verify rendered layout, GPU shaders, visual quality, FPS or Android.
+
+See `docs/CYCLE_017.md` and `docs/RTS_TARGET_016.md`. This is an economy/production foundation toward the owner's Dune 2000 / C&C 3 / StarCraft II target. The roster remains four units/four buildings; shared refinery unload queues, building footprints, rally points and complete tactical orders remain open. No empire army or Dark Galaxy region is implemented.
+
+## Cycle 015 validation and squadron preview (historical)
+
+Godot `4.7.2.stable.official.ed1daf0bf` successfully imported the whole addon (9 GLB, 1 PNG), loaded all 7 GDScript and 9 shader resources, instantiated all 6 scenes and ran their `_ready` callbacks. A live native HUD-to-Python HTTP check exercised a three-ship fleet, selected-ship attack, automatic/manual switching, victory and selected repair. The original orbital HUD had a type-inference error; it is corrected in this cycle. Logs and source hashes are in `validation/` at the packet root.
+
+These were headless checks with a dummy renderer: shader resource loading is not GPU shader compilation. Rendered appearance, mobile layout, FPS, Android export and physical device testing are still pending. Statements about unavailable Godot in the historical sections below describe earlier cycles.
+
+Run `python -m tools.space_combat_demo --ships 3 --port 8766`, copy this addon into a separate Godot test project's `addons/` directory, import it, and open `space_combat_preview.tscn`. Enter the printed token and connect. Ship cards show current hull, heat and combat shields. Select a ship to issue an individual Attack/Guard/Vent order; all other active ships guard that turn. “Entire fleet” applies the stance to all active ships. Autopilot and Withdraw always control the fleet; Take control stops further automatic requests after the in-flight turn. Select a damaged ship after combat for shipyard repair. `--ships 1` keeps the earlier single-ship fixture; `--ships 2` through `8` use an ion-cloud encounter. The local database is disposable.
+
+This addon directory is an experimental supplement, not the original game. Copy `godot_addon/pulsarark_visuals` into the original project's `res://addons/pulsarark_visuals/` on an isolated branch; preserve existing visuals. Import the directory with the project's pinned Godot version. Open `visual_preview.tscn` and run the current scene; it assembles a planet, atmosphere, rings, rotating pulsar, 2.5D nebula, and an original procedural ARK-01 mesh. Mouse drag or first touch drag rotates the camera; mouse wheel zooms. Distance-based LOD switching is intentionally illustrative; adapt thresholds to the actual game's units. Open `galaxy_preview.tscn` for a 300-system synthetic MultiMesh preview. No gameplay or server connections are used.
+
+Five shader candidates include the two cycle-002 shaders plus pulsar surface, rings, and texture-backed nebula layers. These are stylized approximations, not scientifically accurate optical simulations. Use actual mobile GPU profiling before integration. No Godot executable available here: no engine import, GDScript parse, shader compile, screenshot, FPS, or Android build test has been performed. Python static checks verify the included file references, catalog and binary geometry only.
+
+Original generated ARK-01 proxy has two GLB levels of detail (2,224 and 520 triangles), five material groups, physically based material parameters, and a synthetic RGBA nebula mask. Assets are original procedural geometry/textures, no borrowed IP. No rig, detailed UV atlas, interior, animation clips, collision bodies or finalized art. See `assets/asset_manifest.json`. Generate using `python tools/build_ark_assets.py` from the package root (requires numpy, trimesh, Pillow). Preview catalog can be regenerated with `python -m tools.export_demo_catalog`. Keep these assets separate from existing ark designs until a real visual comparison is possible.
+
+## Cycle 007
+`celestial_gallery.tscn`: 12 profile examples, nine total shared shader files. `operation_preview.tscn`: real command HUD with 2D/3D toggle using local demo HTTP; the renderer never decides combat. Copy the whole folder into `res://addons/pulsarark_visuals/`. Run Python server manually from the engineering root. Four new original GLBs in assets/, including an observatory for future use; no native Godot import/render verification. No external assets.
+
+
+Cycle 011: Toggle group selection, tap up to eight own mobile units in either view, then a free tile or visible hostile target. Group movement assigns separate destination cells; group attack requires combat-capable members. Clear selection or toggle back to single-unit mode for production/harvest. The persistent preview enforces shared tick budget, request IDs and revision. Both local adapters accept group commands. No native Godot execution has been verified here.
+
+### Cycle 012
+Open `station_gallery.tscn` in an isolated Godot 4 test project after importing the addon. Three new original GLB station reference meshes are displayed with rotating anchors and labels. For RTS repair, select a harvester, choose Repair, tap a damaged friendly mobile unit within two cells. The server validates price, range, power and cooldown. Godot scenes and script changes have not been run in the engine.
+
+### Cycle 013
+`space_combat_preview.tscn` is a desktop-only space combat HUD. Start `python -m tools.space_combat_demo --port 8766` in the package root; paste the printed token, connect and use Attack, Guard, Vent, Withdraw. After the battle, Shipyard repair updates current hull condition while keeping the result snapshot. Retry sends the same pending request ID after connection uncertainty. Server fixture is disposable, no production state. Scene references and HTTP backend tested; Godot compilation and rendering not verified.

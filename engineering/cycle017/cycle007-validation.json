@@ -1,0 +1,44 @@
+{
+  "systems": 300,
+  "bodies": 1823,
+  "unique_material_ids": 1823,
+  "families_in_existing_generator": {
+    "star": 300,
+    "rocky": 1034,
+    "ice": 253,
+    "gas": 236
+  },
+  "supported_profile_families": 12,
+  "ai_after_60_ticks": [
+    {
+      "style": "scientist",
+      "tech": 6,
+      "fleet": 3,
+      "colonies": 4,
+      "ore": 67
+    },
+    {
+      "style": "merchant",
+      "tech": 7,
+      "fleet": 5,
+      "colonies": 12,
+      "ore": 149
+    },
+    {
+      "style": "expansionist",
+      "tech": 6,
+      "fleet": 8,
+      "colonies": 14,
+      "ore": 74
+    },
+    {
+      "style": "guardian",
+      "tech": 3,
+      "fleet": 6,
+      "colonies": 3,
+      "ore": 115
+    }
+  ],
+  "tests": 221,
+  "engine_runtime_verified": false
+}

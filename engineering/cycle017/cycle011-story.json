@@ -1,0 +1,87 @@
+{
+  "scenario": "local SQLite; 300 systems, 12 androids, 1 human; logical ticks",
+  "campaign": [
+    {
+      "chapter": "I. Первые огни",
+      "stage": "development",
+      "objective": "Развить инфраструктуру до уровня 2"
+    },
+    {
+      "chapter": "II. Сердце колонии",
+      "stage": "specialization",
+      "objective": "Выбрать специализацию колонии"
+    },
+    {
+      "chapter": "III. Развилка горизонта",
+      "stage": "choose_route",
+      "objective": "Выбрать дипломатический или оперативный путь"
+    },
+    {
+      "chapter": "IV. Новые союзники",
+      "stage": "route",
+      "objective": "Выполнить новый контракт снабжения"
+    },
+    {
+      "chapter": "V. Новый горизонт",
+      "stage": "complete",
+      "objective": "Получить награду"
+    },
+    {
+      "chapter": "V. Новый горизонт",
+      "stage": "claimed",
+      "objective": "Кампания завершена"
+    }
+  ],
+  "peaceful_contact": "NOVA-8320E9",
+  "reward": 120,
+  "scientific_data_before_research": 2,
+  "scientific_data_after_research": 0,
+  "research": [
+    [
+      "spectral-lab-v1",
+      1100,
+      "completed"
+    ]
+  ],
+  "timeline": [
+    {
+      "turn": 60,
+      "ai_colonies": 16,
+      "specializations": {
+        "industry": 2,
+        "logistics": 4
+      },
+      "protected_claimed": 0
+    },
+    {
+      "turn": 120,
+      "ai_colonies": 22,
+      "specializations": {
+        "industry": 6,
+        "logistics": 5,
+        "science": 1
+      },
+      "protected_claimed": 0
+    },
+    {
+      "turn": 240,
+      "ai_colonies": 24,
+      "specializations": {
+        "industry": 6,
+        "logistics": 9,
+        "science": 6
+      },
+      "protected_claimed": 0
+    },
+    {
+      "turn": 360,
+      "ai_colonies": 24,
+      "specializations": {
+        "industry": 6,
+        "logistics": 10,
+        "science": 6
+      },
+      "protected_claimed": 0
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+"""Versioned private checkpoints for the existing deterministic Operation.
+Only trusted server-owned storage can be decoded. Never accept a client checkpoint.
+"""
+import json
+from dataclasses import asdict
+from .planetary_operations import Operation, Entity, SIDES, UNITS
+from .planetary_logistics import CAPACITY, UNLOAD_TICKS, STATES, ENTITY_FIELDS
+
+VERSION = 1
+RTS_VERSION = 2
+LOGISTICS_VERSION = 3
+
+
+def _entity_state(entity, ruleset):
+    # Adding fields to Entity must not rewrite published v1/v2 checkpoints.
+    return {key:value for key,value in asdict(entity).items()
+            if not (key=='repair_ready' and value==0)
+            and not (ruleset<LOGISTICS_VERSION and key in ENTITY_FIELDS)}
+
+
+def encode(op):
+    return json.dumps({
+        **({'biome':op.biome} if getattr(op,'biome','training')!='training' else {}),
+        'version': op.ruleset,
+        **({'ruleset':op.ruleset} if op.ruleset >= RTS_VERSION else {}),
+        **({'logistics_totals':op.logistics_totals,'production_plans':op.production_plans}
+           if op.ruleset >= LOGISTICS_VERSION else {}),
+        'size': op.size, 'blocked': sorted(op.blocked),
+        'tick': op.tick, 'serial': op._serial, 'entities': [_entity_state(e,op.ruleset) for e in op.entities.values()],
+        'credits': op.credits, 'queues': op.queues, 'winner': op.winner,
+        'control': op.control, 'capture': op.capture,
+        'deposits': [[list(p), v] for p,v in sorted(op.deposits.items())],
+    }, sort_keys=True, separators=(',', ':'))
+
+
+def decode(blob):
+    d = json.loads(blob)
+    if not isinstance(d,dict) or type(d.get('version')) is not int or d['version'] not in (VERSION, RTS_VERSION, LOGISTICS_VERSION):
+        raise ValueError('unsupported battle checkpoint')
+    ruleset = 1 if d['version'] == VERSION else d.get('ruleset')
+    if d['version'] >= RTS_VERSION and (type(ruleset) is not int or ruleset != d['version']):
+        raise ValueError('unsupported battle ruleset')
+    if d['version'] == VERSION and 'ruleset' in d:
+        raise ValueError('legacy checkpoint cannot change ruleset')
+    if ruleset<LOGISTICS_VERSION and any(key in d for key in ('logistics_totals','production_plans')):
+        raise ValueError('legacy checkpoint cannot contain logistics')
+    op = Operation(d['size'], [tuple(p) for p in d['blocked']], ruleset=ruleset)
+    if 'biome' in d:op.biome=d['biome']
+    op.tick, op._serial = d['tick'], d['serial']
+    op.credits, op.queues = d['credits'], d['queues']
+    op.winner, op.control, op.capture = d['winner'], d['control'], d['capture']
+    op.deposits = {tuple(p):v for p,v in d['deposits']}
+    op.entities = {}
+    for e in d['entities']:
+        if ruleset<LOGISTICS_VERSION and any(key in e for key in ENTITY_FIELDS):
+            raise ValueError('legacy entity cannot contain cargo')
+        if ruleset>=LOGISTICS_VERSION:
+            _validate_cargo_entity(op,e)
+        e['pos'] = tuple(e['pos'])
+        if e['order'] is not None:
+            kind, target = e['order']
+            e['order'] = (kind, tuple(target) if kind in ('move', 'harvest') else target)
+        op.entities[e['id']] = Entity(**e)
+    if ruleset>=LOGISTICS_VERSION:
+        _restore_logistics(op,d)
+    return op
+
+
+def _natural(value):
+    return type(value) is int and value>=0
+
+
+def _validate_cargo_entity(op, entity):
+    if not set(ENTITY_FIELDS).issubset(entity):
+        raise ValueError('incomplete cargo checkpoint')
+    cargo=entity['cargo'];remaining=entity['unload_remaining']
+    if not _natural(cargo) or cargo>CAPACITY:
+        raise ValueError('invalid saved cargo')
+    if not _natural(remaining) or remaining>UNLOAD_TICKS:
+        raise ValueError('invalid saved unloading progress')
+    if not isinstance(entity['cargo_state'],str) or entity['cargo_state'] not in STATES:
+        raise ValueError('invalid saved cargo state')
+    target=entity['harvest_target']
+    if target is not None:
+        if not isinstance(target,(list,tuple)) or not op._inside(tuple(target)) or tuple(target) not in op.deposits:
+            raise ValueError('invalid saved harvest source')
+        entity['harvest_target']=tuple(target)
+    destination=entity['delivery_target']
+    if destination is not None and (not isinstance(destination,str) or not 0<len(destination)<=128):
+        raise ValueError('invalid saved delivery target')
+    if entity['kind']!='harvester' and (cargo or remaining or target is not None
+            or destination is not None or entity['cargo_state']!='idle'):
+        raise ValueError('cargo belongs to harvesters only')
+
+
+def _restore_logistics(op, data):
+    totals=data.get('logistics_totals')
+    if not isinstance(totals,dict) or set(totals)!=set(SIDES):
+        raise ValueError('invalid saved logistics totals')
+    for side in SIDES:
+        values=totals[side]
+        if (not isinstance(values,dict) or set(values)!={'extracted','delivered','lost'}
+                or not all(_natural(value) for value in values.values())):
+            raise ValueError('invalid saved logistics totals')
+        held=sum(entity.cargo for entity in op.entities.values() if entity.side==side)
+        if values['extracted']!=values['delivered']+values['lost']+held:
+            raise ValueError('saved cargo conservation mismatch')
+    for entity in op.entities.values():
+        destination=op.entities.get(entity.delivery_target)
+        # A refinery can disappear on the previous tick. The job reroutes on
+        # the next one; absence is valid, a foreign live receiver is not.
+        if destination is not None and (destination.side!=entity.side or destination.kind!='refinery'):
+            raise ValueError('invalid saved refinery ownership')
+    plans=data.get('production_plans')
+    if not isinstance(plans,dict) or not set(plans).issubset(SIDES):
+        raise ValueError('invalid saved production plans')
+    for plan in plans.values():
+        if not isinstance(plan,dict) or set(plan)!={'unit','reason','since_tick'}:
+            raise ValueError('invalid saved production plan')
+        if not isinstance(plan['unit'],str) or plan['unit'] not in UNITS:
+            raise ValueError('invalid saved production unit')
+        if not isinstance(plan['reason'],str) or not 0<len(plan['reason'])<=128:
+            raise ValueError('invalid saved production reason')
+        if not _natural(plan['since_tick']) or plan['since_tick']>op.tick:
+            raise ValueError('invalid saved production tick')
+    op.logistics_totals={side:dict(totals[side]) for side in SIDES}
+    op.production_plans={side:dict(plan) for side,plan in plans.items()}

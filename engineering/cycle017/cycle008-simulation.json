@@ -1,0 +1,152 @@
+{
+  "environment": "isolated SQLite/Python simulation, logical ticks are not days",
+  "seed": "demo-seed",
+  "systems": 300,
+  "landable_sites": 1259,
+  "androids": 12,
+  "human_players": 1,
+  "protected_systems": 100,
+  "ai_colonies_initial": 12,
+  "unclaimed_sites_initial": 1247,
+  "unclaimed_sites_final": 1203,
+  "protected_sites_claimed_by_ai": 0,
+  "human_ore_after_60_ticks": 60,
+  "timeline": [
+    {
+      "turn": 1,
+      "androids": 12,
+      "ai_colonies": 12,
+      "ai_tech_total": 6,
+      "ai_fleets_total": 12
+    },
+    {
+      "turn": 10,
+      "androids": 12,
+      "ai_colonies": 18,
+      "ai_tech_total": 10,
+      "ai_fleets_total": 15
+    },
+    {
+      "turn": 20,
+      "androids": 12,
+      "ai_colonies": 24,
+      "ai_tech_total": 15,
+      "ai_fleets_total": 15
+    },
+    {
+      "turn": 30,
+      "androids": 12,
+      "ai_colonies": 32,
+      "ai_tech_total": 18,
+      "ai_fleets_total": 16
+    },
+    {
+      "turn": 40,
+      "androids": 12,
+      "ai_colonies": 39,
+      "ai_tech_total": 26,
+      "ai_fleets_total": 20
+    },
+    {
+      "turn": 50,
+      "androids": 12,
+      "ai_colonies": 50,
+      "ai_tech_total": 33,
+      "ai_fleets_total": 27
+    },
+    {
+      "turn": 60,
+      "androids": 12,
+      "ai_colonies": 55,
+      "ai_tech_total": 45,
+      "ai_fleets_total": 36
+    }
+  ],
+  "final_ai": [
+    {
+      "style": "expansionist",
+      "colonies": 8,
+      "technology": 4,
+      "fleet": 5,
+      "ore": 0
+    },
+    {
+      "style": "expansionist",
+      "colonies": 5,
+      "technology": 2,
+      "fleet": 2,
+      "ore": 34
+    },
+    {
+      "style": "expansionist",
+      "colonies": 6,
+      "technology": 3,
+      "fleet": 3,
+      "ore": 23
+    },
+    {
+      "style": "guardian",
+      "colonies": 2,
+      "technology": 2,
+      "fleet": 3,
+      "ore": 32
+    },
+    {
+      "style": "guardian",
+      "colonies": 1,
+      "technology": 1,
+      "fleet": 2,
+      "ore": 117
+    },
+    {
+      "style": "guardian",
+      "colonies": 1,
+      "technology": 1,
+      "fleet": 2,
+      "ore": 117
+    },
+    {
+      "style": "merchant",
+      "colonies": 8,
+      "technology": 6,
+      "fleet": 4,
+      "ore": 75
+    },
+    {
+      "style": "merchant",
+      "colonies": 8,
+      "technology": 7,
+      "fleet": 5,
+      "ore": 163
+    },
+    {
+      "style": "merchant",
+      "colonies": 8,
+      "technology": 7,
+      "fleet": 5,
+      "ore": 164
+    },
+    {
+      "style": "scientist",
+      "colonies": 3,
+      "technology": 5,
+      "fleet": 2,
+      "ore": 63
+    },
+    {
+      "style": "scientist",
+      "colonies": 2,
+      "technology": 3,
+      "fleet": 1,
+      "ore": 85
+    },
+    {
+      "style": "scientist",
+      "colonies": 3,
+      "technology": 4,
+      "fleet": 2,
+      "ore": 33
+    }
+  ],
+  "elapsed_seconds": 0.768
+}
