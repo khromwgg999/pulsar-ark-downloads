@@ -1,0 +1,22 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://addons/pulsarark_visuals/visual_preview.gd" id="1"]
+[ext_resource type="Shader" path="res://addons/pulsarark_visuals/planet_surface.gdshader" id="2"]
+[ext_resource type="Shader" path="res://addons/pulsarark_visuals/atmosphere_rim.gdshader" id="3"]
+[ext_resource type="Shader" path="res://addons/pulsarark_visuals/pulsar_surface.gdshader" id="4"]
+[ext_resource type="Shader" path="res://addons/pulsarark_visuals/planetary_ring.gdshader" id="5"]
+[ext_resource type="Shader" path="res://addons/pulsarark_visuals/nebula_layers.gdshader" id="6"]
+[ext_resource type="Texture2D" path="res://addons/pulsarark_visuals/assets/nebula_mask.png" id="7"]
+[ext_resource type="PackedScene" path="res://addons/pulsarark_visuals/assets/ark_01_lod0.glb" id="8"]
+[ext_resource type="PackedScene" path="res://addons/pulsarark_visuals/assets/ark_01_lod1.glb" id="9"]
+
+[node name="PulsarArkVisualPreview" type="Node3D"]
+script = ExtResource("1")
+planet_shader = ExtResource("2")
+atmosphere_shader = ExtResource("3")
+pulsar_shader = ExtResource("4")
+ring_shader = ExtResource("5")
+nebula_shader = ExtResource("6")
+nebula_mask = ExtResource("7")
+ark_high = ExtResource("8")
+ark_low = ExtResource("9")

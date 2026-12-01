@@ -1,0 +1,2 @@
+# Persistent Planetary Operations
+Authoritative simulation only: client sends intent, not tick, damage, resource or outcome. Preserve versioned private checkpoints and deterministic ordering. Validate owner, command scope, revision and retry identity. Lock the target site and settle control and battle result in one transaction. Fail closed on ownership conflict; rehearse recovery separately. Test live gameplay win/loss, resume, duplicate commands and concurrent ticks. Production networking, rate limits and authorization are separate gates.
