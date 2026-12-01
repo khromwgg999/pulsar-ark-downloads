@@ -1,0 +1,277 @@
+{
+  "initial": {
+    "battle": {
+      "enemy_hp": 48,
+      "enemy_max_hp": 48,
+      "fleet": "ark-demo",
+      "heat_limit": 80,
+      "hull_hp": 100,
+      "hull_max_hp": 100,
+      "id": "space-0901775c714ecbf1859791ba4d28f9c3",
+      "kind": "signal",
+      "revision": 0,
+      "reward": 0,
+      "shield": 0,
+      "state": "active",
+      "system": "s1-ca27878be03424e2f91407a2",
+      "temperature": 0
+    },
+    "ship": {
+      "condition": {
+        "hp": 100,
+        "max_hp": 100,
+        "temperature": 0,
+        "revision": 0
+      },
+      "fleet": "ark-demo",
+      "hull": "ark-scout",
+      "slots": [
+        "core-I",
+        "drive-I",
+        "radiator-I",
+        "pulse",
+        "shield"
+      ],
+      "revision": 1,
+      "power_generation": 45,
+      "power_consumption": 33,
+      "offline_slots": [
+        4
+      ],
+      "heat_after_test_tick": 2
+    },
+    "credits": 800
+  },
+  "actions": [
+    {
+      "battle": {
+        "enemy_hp": 32,
+        "enemy_max_hp": 48,
+        "fleet": "ark-demo",
+        "heat_limit": 80,
+        "hull_hp": 91,
+        "hull_max_hp": 100,
+        "id": "space-0901775c714ecbf1859791ba4d28f9c3",
+        "kind": "signal",
+        "revision": 1,
+        "reward": 0,
+        "shield": 0,
+        "state": "active",
+        "system": "s1-ca27878be03424e2f91407a2",
+        "temperature": 2
+      },
+      "ship": {
+        "condition": {
+          "hp": 91,
+          "max_hp": 100,
+          "temperature": 2,
+          "revision": 1
+        },
+        "fleet": "ark-demo",
+        "hull": "ark-scout",
+        "slots": [
+          "core-I",
+          "drive-I",
+          "radiator-I",
+          "pulse",
+          "shield"
+        ],
+        "revision": 1,
+        "power_generation": 45,
+        "power_consumption": 33,
+        "offline_slots": [
+          4
+        ],
+        "heat_after_test_tick": 2
+      },
+      "credits": 800,
+      "receipt": {
+        "id": "space-0901775c714ecbf1859791ba4d28f9c3",
+        "fleet": "ark-demo",
+        "system": "s1-ca27878be03424e2f91407a2",
+        "kind": "signal",
+        "state": "active",
+        "revision": 1,
+        "enemy_hp": 32,
+        "enemy_max_hp": 48,
+        "hull_hp": 91,
+        "hull_max_hp": 100,
+        "shield": 0,
+        "temperature": 2,
+        "heat_limit": 80,
+        "reward": 0
+      }
+    },
+    {
+      "battle": {
+        "enemy_hp": 16,
+        "enemy_max_hp": 48,
+        "fleet": "ark-demo",
+        "heat_limit": 80,
+        "hull_hp": 82,
+        "hull_max_hp": 100,
+        "id": "space-0901775c714ecbf1859791ba4d28f9c3",
+        "kind": "signal",
+        "revision": 2,
+        "reward": 0,
+        "shield": 0,
+        "state": "active",
+        "system": "s1-ca27878be03424e2f91407a2",
+        "temperature": 4
+      },
+      "ship": {
+        "condition": {
+          "hp": 82,
+          "max_hp": 100,
+          "temperature": 4,
+          "revision": 2
+        },
+        "fleet": "ark-demo",
+        "hull": "ark-scout",
+        "slots": [
+          "core-I",
+          "drive-I",
+          "radiator-I",
+          "pulse",
+          "shield"
+        ],
+        "revision": 1,
+        "power_generation": 45,
+        "power_consumption": 33,
+        "offline_slots": [
+          4
+        ],
+        "heat_after_test_tick": 2
+      },
+      "credits": 800,
+      "receipt": {
+        "id": "space-0901775c714ecbf1859791ba4d28f9c3",
+        "fleet": "ark-demo",
+        "system": "s1-ca27878be03424e2f91407a2",
+        "kind": "signal",
+        "state": "active",
+        "revision": 2,
+        "enemy_hp": 16,
+        "enemy_max_hp": 48,
+        "hull_hp": 82,
+        "hull_max_hp": 100,
+        "shield": 0,
+        "temperature": 4,
+        "heat_limit": 80,
+        "reward": 0
+      }
+    },
+    {
+      "battle": {
+        "enemy_hp": 0,
+        "enemy_max_hp": 48,
+        "fleet": "ark-demo",
+        "heat_limit": 80,
+        "hull_hp": 82,
+        "hull_max_hp": 100,
+        "id": "space-0901775c714ecbf1859791ba4d28f9c3",
+        "kind": "signal",
+        "revision": 3,
+        "reward": 40,
+        "shield": 0,
+        "state": "won",
+        "system": "s1-ca27878be03424e2f91407a2",
+        "temperature": 6
+      },
+      "ship": {
+        "condition": {
+          "hp": 82,
+          "max_hp": 100,
+          "temperature": 6,
+          "revision": 3
+        },
+        "fleet": "ark-demo",
+        "hull": "ark-scout",
+        "slots": [
+          "core-I",
+          "drive-I",
+          "radiator-I",
+          "pulse",
+          "shield"
+        ],
+        "revision": 1,
+        "power_generation": 45,
+        "power_consumption": 33,
+        "offline_slots": [
+          4
+        ],
+        "heat_after_test_tick": 2
+      },
+      "credits": 840,
+      "receipt": {
+        "id": "space-0901775c714ecbf1859791ba4d28f9c3",
+        "fleet": "ark-demo",
+        "system": "s1-ca27878be03424e2f91407a2",
+        "kind": "signal",
+        "state": "won",
+        "revision": 3,
+        "enemy_hp": 0,
+        "enemy_max_hp": 48,
+        "hull_hp": 82,
+        "hull_max_hp": 100,
+        "shield": 0,
+        "temperature": 6,
+        "heat_limit": 80,
+        "reward": 40
+      }
+    }
+  ],
+  "repair": {
+    "battle": {
+      "enemy_hp": 0,
+      "enemy_max_hp": 48,
+      "fleet": "ark-demo",
+      "heat_limit": 80,
+      "hull_hp": 82,
+      "hull_max_hp": 100,
+      "id": "space-0901775c714ecbf1859791ba4d28f9c3",
+      "kind": "signal",
+      "revision": 3,
+      "reward": 40,
+      "shield": 0,
+      "state": "won",
+      "system": "s1-ca27878be03424e2f91407a2",
+      "temperature": 6
+    },
+    "ship": {
+      "condition": {
+        "hp": 100,
+        "max_hp": 100,
+        "temperature": 0,
+        "revision": 4
+      },
+      "fleet": "ark-demo",
+      "hull": "ark-scout",
+      "slots": [
+        "core-I",
+        "drive-I",
+        "radiator-I",
+        "pulse",
+        "shield"
+      ],
+      "revision": 1,
+      "power_generation": 45,
+      "power_consumption": 33,
+      "offline_slots": [
+        4
+      ],
+      "heat_after_test_tick": 2
+    },
+    "credits": 804,
+    "receipt": {
+      "fleet": "ark-demo",
+      "hp": 100,
+      "temperature": 0,
+      "revision": 4,
+      "cost": 36
+    }
+  },
+  "test_count": 336,
+  "new_tests": 21,
+  "environment": "disposable Python SQLite lab, no Godot runtime"
+}

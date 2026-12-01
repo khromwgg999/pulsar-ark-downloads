@@ -1,0 +1,68 @@
+{
+  "reports_byte_identical": true,
+  "sha256": "d70195e956f0cf9aba945078b5846c1a9535bceb80dc29276d83cf1c0794f205",
+  "bytes": 221160,
+  "refuse_existing_exit_code": 2,
+  "existing_output_unchanged": true,
+  "refusal_stderr": "usage: rts_tactics_demo.py [-h] [--output OUTPUT]\nrts_tactics_demo.py: error: output already exists: /workspace/scratch/3f084e955e0a/cycle018_tactics_first.json\n",
+  "duel_cases": 8,
+  "persistent_final": {
+    "checkpoint_sha256": "537d5eb0127e7b4d34cf66a7b34d5ada2f7b3293f88181664f4ae4dc06aa25e9",
+    "credits": 25,
+    "economy": {
+      "accounted_ore": 460,
+      "conserved": true,
+      "initial_ore": 460,
+      "remaining_ore": 100,
+      "sides": {
+        "android": {
+          "conserved": true,
+          "delivered": 180,
+          "extracted": 180,
+          "held": 0,
+          "lost": 0
+        },
+        "human": {
+          "conserved": true,
+          "delivered": 180,
+          "extracted": 180,
+          "held": 0,
+          "lost": 0
+        }
+      }
+    },
+    "final_owner": "ai-00bddd7cbcac9e6ed6a9ad11",
+    "frozen_after_step_and_restart": true,
+    "initial_owner": "ai-00bddd7cbcac9e6ed6a9ad11",
+    "outcome": "lost",
+    "player_owns_planet": false,
+    "settlement_events": [
+      "battle_lost"
+    ],
+    "tick": 89,
+    "winner": "android"
+  },
+  "auto_outcomes": {
+    "android": 2,
+    "human": 6
+  },
+  "auto_ticks": {
+    "auto014-rocky-0": 179,
+    "auto014-rocky-1": 179,
+    "auto014-rocky-2": 179,
+    "auto014-rocky-3": 179,
+    "auto014-ice-0": 179,
+    "auto014-ice-1": 179,
+    "auto014-ice-2": 104,
+    "auto014-ice-3": 104
+  },
+  "hq_fixture_outcome": {
+    "remaining_headquarters": 0,
+    "surviving_sides": [
+      "android",
+      "human"
+    ],
+    "tick": 1,
+    "winner": "draw"
+  }
+}

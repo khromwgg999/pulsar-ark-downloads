@@ -1,0 +1,4020 @@
+{
+  "cycle": 17,
+  "full_auto_reference_matches": {
+    "controller": "same standard auto controller, normal prices and budgets for both sides",
+    "map_set": "cycle-016 map IDs: rocky/ice, seeds 0..3",
+    "matches": [
+      {
+        "biome": "basalt_plateau",
+        "capture": {
+          "android": 15,
+          "human": 0
+        },
+        "economy": {
+          "accounted_ore": 460,
+          "conserved": true,
+          "initial_ore": 460,
+          "remaining_ore": 100,
+          "sides": {
+            "android": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            },
+            "human": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            }
+          }
+        },
+        "final_checkpoint_sha256": "bea7a3a6731930b7adb354bbad2f8f3cc88a7c0ccd3bd1b332b79753f609fe6a",
+        "kind": "rocky",
+        "map_id": "auto014-rocky-0",
+        "ruleset": 3,
+        "seed": 0,
+        "sides": {
+          "android": {
+            "conserved": true,
+            "credits": 25,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": {
+              "reason": "combined_arms",
+              "since_tick": 76,
+              "unit": "scout"
+            },
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {},
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 35,
+                "plan": null
+              },
+              {
+                "observed_tick": 36,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 65,
+                "plan": null
+              },
+              {
+                "observed_tick": 66,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 75,
+                "plan": null
+              },
+              {
+                "observed_tick": 76,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 76,
+                  "unit": "scout"
+                }
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 2,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 35,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                },
+                "tick": 65,
+                "unit": "warden"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                },
+                "tick": 75,
+                "unit": "scout"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            }
+          },
+          "human": {
+            "conserved": true,
+            "credits": 0,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": null,
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {
+              "human-7": [
+                [
+                  "rover",
+                  2
+                ]
+              ]
+            },
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 37,
+                "plan": null
+              },
+              {
+                "observed_tick": 38,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 79,
+                "plan": null
+              },
+              {
+                "observed_tick": 80,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 93,
+                "plan": null
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 37,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                },
+                "tick": 79,
+                "unit": "warden"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                },
+                "tick": 93,
+                "unit": "rover"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "warden": 1
+            }
+          }
+        },
+        "ticks": 94,
+        "winner": "android"
+      },
+      {
+        "biome": "basalt_plateau",
+        "capture": {
+          "android": 15,
+          "human": 0
+        },
+        "economy": {
+          "accounted_ore": 460,
+          "conserved": true,
+          "initial_ore": 460,
+          "remaining_ore": 100,
+          "sides": {
+            "android": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            },
+            "human": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            }
+          }
+        },
+        "final_checkpoint_sha256": "517f8a5d17105fbf409ff10aa5f4dc711cf243428cd5f5f2903e5b8d96284823",
+        "kind": "rocky",
+        "map_id": "auto014-rocky-1",
+        "ruleset": 3,
+        "seed": 1,
+        "sides": {
+          "android": {
+            "conserved": true,
+            "credits": 25,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": {
+              "reason": "combined_arms",
+              "since_tick": 76,
+              "unit": "scout"
+            },
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {},
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 35,
+                "plan": null
+              },
+              {
+                "observed_tick": 36,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 65,
+                "plan": null
+              },
+              {
+                "observed_tick": 66,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 75,
+                "plan": null
+              },
+              {
+                "observed_tick": 76,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 76,
+                  "unit": "scout"
+                }
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 2,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 35,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                },
+                "tick": 65,
+                "unit": "warden"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                },
+                "tick": 75,
+                "unit": "scout"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            }
+          },
+          "human": {
+            "conserved": true,
+            "credits": 0,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": null,
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {
+              "human-7": [
+                [
+                  "rover",
+                  2
+                ]
+              ]
+            },
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 37,
+                "plan": null
+              },
+              {
+                "observed_tick": 38,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 79,
+                "plan": null
+              },
+              {
+                "observed_tick": 80,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 93,
+                "plan": null
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 37,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                },
+                "tick": 79,
+                "unit": "warden"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                },
+                "tick": 93,
+                "unit": "rover"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "warden": 1
+            }
+          }
+        },
+        "ticks": 94,
+        "winner": "android"
+      },
+      {
+        "biome": "dust_highlands",
+        "capture": {
+          "android": 15,
+          "human": 0
+        },
+        "economy": {
+          "accounted_ore": 460,
+          "conserved": true,
+          "initial_ore": 460,
+          "remaining_ore": 100,
+          "sides": {
+            "android": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            },
+            "human": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            }
+          }
+        },
+        "final_checkpoint_sha256": "e0e9947a4aa309dcb52d83899a2ca8e6116386d38722d52b6ab24a90e8eaf49f",
+        "kind": "rocky",
+        "map_id": "auto014-rocky-2",
+        "ruleset": 3,
+        "seed": 2,
+        "sides": {
+          "android": {
+            "conserved": true,
+            "credits": 25,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": {
+              "reason": "combined_arms",
+              "since_tick": 76,
+              "unit": "scout"
+            },
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {},
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 35,
+                "plan": null
+              },
+              {
+                "observed_tick": 36,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 65,
+                "plan": null
+              },
+              {
+                "observed_tick": 66,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 75,
+                "plan": null
+              },
+              {
+                "observed_tick": 76,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 76,
+                  "unit": "scout"
+                }
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 2,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 35,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                },
+                "tick": 65,
+                "unit": "warden"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                },
+                "tick": 75,
+                "unit": "scout"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            }
+          },
+          "human": {
+            "conserved": true,
+            "credits": 0,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": null,
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {
+              "human-7": [
+                [
+                  "rover",
+                  2
+                ]
+              ]
+            },
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 37,
+                "plan": null
+              },
+              {
+                "observed_tick": 38,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 79,
+                "plan": null
+              },
+              {
+                "observed_tick": 80,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 93,
+                "plan": null
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 37,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                },
+                "tick": 79,
+                "unit": "warden"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                },
+                "tick": 93,
+                "unit": "rover"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "warden": 1
+            }
+          }
+        },
+        "ticks": 94,
+        "winner": "android"
+      },
+      {
+        "biome": "basalt_plateau",
+        "capture": {
+          "android": 15,
+          "human": 0
+        },
+        "economy": {
+          "accounted_ore": 460,
+          "conserved": true,
+          "initial_ore": 460,
+          "remaining_ore": 100,
+          "sides": {
+            "android": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            },
+            "human": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            }
+          }
+        },
+        "final_checkpoint_sha256": "e6e6047b8497aa9999658850acf971026ba4dd2d31be95552dcb66db18748655",
+        "kind": "rocky",
+        "map_id": "auto014-rocky-3",
+        "ruleset": 3,
+        "seed": 3,
+        "sides": {
+          "android": {
+            "conserved": true,
+            "credits": 25,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": {
+              "reason": "combined_arms",
+              "since_tick": 76,
+              "unit": "scout"
+            },
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {},
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 35,
+                "plan": null
+              },
+              {
+                "observed_tick": 36,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 65,
+                "plan": null
+              },
+              {
+                "observed_tick": 66,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 75,
+                "plan": null
+              },
+              {
+                "observed_tick": 76,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 76,
+                  "unit": "scout"
+                }
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 2,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 35,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                },
+                "tick": 65,
+                "unit": "warden"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                },
+                "tick": 75,
+                "unit": "scout"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            }
+          },
+          "human": {
+            "conserved": true,
+            "credits": 0,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": null,
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {
+              "human-7": [
+                [
+                  "rover",
+                  2
+                ]
+              ]
+            },
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 37,
+                "plan": null
+              },
+              {
+                "observed_tick": 38,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 79,
+                "plan": null
+              },
+              {
+                "observed_tick": 80,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 93,
+                "plan": null
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 37,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                },
+                "tick": 79,
+                "unit": "warden"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                },
+                "tick": 93,
+                "unit": "rover"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "warden": 1
+            }
+          }
+        },
+        "ticks": 94,
+        "winner": "android"
+      },
+      {
+        "biome": "ice_ridges",
+        "capture": {
+          "android": 15,
+          "human": 0
+        },
+        "economy": {
+          "accounted_ore": 460,
+          "conserved": true,
+          "initial_ore": 460,
+          "remaining_ore": 100,
+          "sides": {
+            "android": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            },
+            "human": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            }
+          }
+        },
+        "final_checkpoint_sha256": "5ee9929832df4953fd776e319700516fa8a6198bdc82159c96bac43cce207cec",
+        "kind": "ice",
+        "map_id": "auto014-ice-0",
+        "ruleset": 3,
+        "seed": 0,
+        "sides": {
+          "android": {
+            "conserved": true,
+            "credits": 25,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": {
+              "reason": "combined_arms",
+              "since_tick": 76,
+              "unit": "scout"
+            },
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {},
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 35,
+                "plan": null
+              },
+              {
+                "observed_tick": 36,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 65,
+                "plan": null
+              },
+              {
+                "observed_tick": 66,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 75,
+                "plan": null
+              },
+              {
+                "observed_tick": 76,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 76,
+                  "unit": "scout"
+                }
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 2,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 35,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                },
+                "tick": 65,
+                "unit": "warden"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                },
+                "tick": 75,
+                "unit": "scout"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            }
+          },
+          "human": {
+            "conserved": true,
+            "credits": 0,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": null,
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {
+              "human-7": [
+                [
+                  "rover",
+                  2
+                ]
+              ]
+            },
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 37,
+                "plan": null
+              },
+              {
+                "observed_tick": 38,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 79,
+                "plan": null
+              },
+              {
+                "observed_tick": 80,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 93,
+                "plan": null
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 37,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                },
+                "tick": 79,
+                "unit": "warden"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                },
+                "tick": 93,
+                "unit": "rover"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "warden": 1
+            }
+          }
+        },
+        "ticks": 94,
+        "winner": "android"
+      },
+      {
+        "biome": "frozen_basin",
+        "capture": {
+          "android": 15,
+          "human": 0
+        },
+        "economy": {
+          "accounted_ore": 460,
+          "conserved": true,
+          "initial_ore": 460,
+          "remaining_ore": 100,
+          "sides": {
+            "android": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            },
+            "human": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            }
+          }
+        },
+        "final_checkpoint_sha256": "2746be054bb0c78744206790018df2374f14e2a334820cef19300e70fa6f6d1b",
+        "kind": "ice",
+        "map_id": "auto014-ice-1",
+        "ruleset": 3,
+        "seed": 1,
+        "sides": {
+          "android": {
+            "conserved": true,
+            "credits": 25,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": {
+              "reason": "combined_arms",
+              "since_tick": 76,
+              "unit": "scout"
+            },
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {},
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 35,
+                "plan": null
+              },
+              {
+                "observed_tick": 36,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 65,
+                "plan": null
+              },
+              {
+                "observed_tick": 66,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 75,
+                "plan": null
+              },
+              {
+                "observed_tick": 76,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 76,
+                  "unit": "scout"
+                }
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 2,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 35,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                },
+                "tick": 65,
+                "unit": "warden"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                },
+                "tick": 75,
+                "unit": "scout"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            }
+          },
+          "human": {
+            "conserved": true,
+            "credits": 0,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": null,
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {
+              "human-7": [
+                [
+                  "rover",
+                  2
+                ]
+              ]
+            },
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 37,
+                "plan": null
+              },
+              {
+                "observed_tick": 38,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 79,
+                "plan": null
+              },
+              {
+                "observed_tick": 80,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 93,
+                "plan": null
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 37,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                },
+                "tick": 79,
+                "unit": "warden"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                },
+                "tick": 93,
+                "unit": "rover"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "warden": 1
+            }
+          }
+        },
+        "ticks": 94,
+        "winner": "android"
+      },
+      {
+        "biome": "ice_ridges",
+        "capture": {
+          "android": 15,
+          "human": 0
+        },
+        "economy": {
+          "accounted_ore": 460,
+          "conserved": true,
+          "initial_ore": 460,
+          "remaining_ore": 100,
+          "sides": {
+            "android": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            },
+            "human": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            }
+          }
+        },
+        "final_checkpoint_sha256": "9bc5340b0588280c0a925cd9e592fc83d6658ffda0974bfb09f0bdf96514a695",
+        "kind": "ice",
+        "map_id": "auto014-ice-2",
+        "ruleset": 3,
+        "seed": 2,
+        "sides": {
+          "android": {
+            "conserved": true,
+            "credits": 25,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": {
+              "reason": "combined_arms",
+              "since_tick": 76,
+              "unit": "scout"
+            },
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {},
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 35,
+                "plan": null
+              },
+              {
+                "observed_tick": 36,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 65,
+                "plan": null
+              },
+              {
+                "observed_tick": 66,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 75,
+                "plan": null
+              },
+              {
+                "observed_tick": 76,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 76,
+                  "unit": "scout"
+                }
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 2,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 35,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                },
+                "tick": 65,
+                "unit": "warden"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                },
+                "tick": 75,
+                "unit": "scout"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            }
+          },
+          "human": {
+            "conserved": true,
+            "credits": 0,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": null,
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {
+              "human-7": [
+                [
+                  "rover",
+                  2
+                ]
+              ]
+            },
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 37,
+                "plan": null
+              },
+              {
+                "observed_tick": 38,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 79,
+                "plan": null
+              },
+              {
+                "observed_tick": 80,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 93,
+                "plan": null
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 37,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                },
+                "tick": 79,
+                "unit": "warden"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                },
+                "tick": 93,
+                "unit": "rover"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "warden": 1
+            }
+          }
+        },
+        "ticks": 94,
+        "winner": "android"
+      },
+      {
+        "biome": "ice_ridges",
+        "capture": {
+          "android": 15,
+          "human": 0
+        },
+        "economy": {
+          "accounted_ore": 460,
+          "conserved": true,
+          "initial_ore": 460,
+          "remaining_ore": 100,
+          "sides": {
+            "android": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            },
+            "human": {
+              "conserved": true,
+              "delivered": 180,
+              "extracted": 180,
+              "held": 0,
+              "lost": 0
+            }
+          }
+        },
+        "final_checkpoint_sha256": "02d2015a9376997910183e595a6b77d8d1a18d02eb45698ef14f1b1f1365573a",
+        "kind": "ice",
+        "map_id": "auto014-ice-3",
+        "ruleset": 3,
+        "seed": 3,
+        "sides": {
+          "android": {
+            "conserved": true,
+            "credits": 25,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": {
+              "reason": "combined_arms",
+              "since_tick": 76,
+              "unit": "scout"
+            },
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {},
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 35,
+                "plan": null
+              },
+              {
+                "observed_tick": 36,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 65,
+                "plan": null
+              },
+              {
+                "observed_tick": 66,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 75,
+                "plan": null
+              },
+              {
+                "observed_tick": 76,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 76,
+                  "unit": "scout"
+                }
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 2,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 35,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 36,
+                  "unit": "warden"
+                },
+                "tick": 65,
+                "unit": "warden"
+              },
+              {
+                "cost": 30,
+                "factory": "android-8",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 66,
+                  "unit": "scout"
+                },
+                "tick": 75,
+                "unit": "scout"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            }
+          },
+          "human": {
+            "conserved": true,
+            "credits": 0,
+            "delivered": 180,
+            "extracted": 180,
+            "final_plan": null,
+            "held": 0,
+            "lost": 0,
+            "pending_paid_queues": {
+              "human-7": [
+                [
+                  "rover",
+                  2
+                ]
+              ]
+            },
+            "pending_plan_changes": [
+              {
+                "observed_tick": 0,
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                }
+              },
+              {
+                "observed_tick": 9,
+                "plan": null
+              },
+              {
+                "observed_tick": 10,
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                }
+              },
+              {
+                "observed_tick": 11,
+                "plan": null
+              },
+              {
+                "observed_tick": 12,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 37,
+                "plan": null
+              },
+              {
+                "observed_tick": 38,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                }
+              },
+              {
+                "observed_tick": 79,
+                "plan": null
+              },
+              {
+                "observed_tick": 80,
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                }
+              },
+              {
+                "observed_tick": 93,
+                "plan": null
+              }
+            ],
+            "produced_types": [
+              "harvester",
+              "rover",
+              "scout",
+              "warden"
+            ],
+            "produced_units": {
+              "harvester": 1,
+              "rover": 1,
+              "scout": 1,
+              "warden": 1
+            },
+            "successful_training_orders": [
+              {
+                "cost": 35,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "economy_recovery",
+                  "since_tick": 0,
+                  "unit": "harvester"
+                },
+                "tick": 9,
+                "unit": "harvester"
+              },
+              {
+                "cost": 30,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "initial_defense",
+                  "since_tick": 10,
+                  "unit": "scout"
+                },
+                "tick": 11,
+                "unit": "scout"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 12,
+                  "unit": "rover"
+                },
+                "tick": 37,
+                "unit": "rover"
+              },
+              {
+                "cost": 80,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 38,
+                  "unit": "warden"
+                },
+                "tick": 79,
+                "unit": "warden"
+              },
+              {
+                "cost": 55,
+                "factory": "human-7",
+                "plan": {
+                  "reason": "combined_arms",
+                  "since_tick": 80,
+                  "unit": "rover"
+                },
+                "tick": 93,
+                "unit": "rover"
+              }
+            ],
+            "surviving_units": {
+              "harvester": 1,
+              "warden": 1
+            }
+          }
+        },
+        "ticks": 94,
+        "winner": "android"
+      }
+    ],
+    "observation": "Private offline report. _add observes completed unit births; train observes successful paid orders and their plans. Wrappers do not alter commands. Pending plans are sampled after controller calls, before each world tick.",
+    "outcomes": {
+      "android": 8
+    },
+    "tick_limit": 400
+  },
+  "isolated_refinery_distance_experiment": {
+    "cases": [
+      {
+        "cargo_state_ticks": {
+          "mining": 45,
+          "returning": 35,
+          "to_deposit": 32,
+          "unloading": 8
+        },
+        "delivered_per_logical_tick": 2.0,
+        "delivery_events": [
+          {
+            "amount": 30,
+            "delivered_total": 30,
+            "tick": 11
+          },
+          {
+            "amount": 30,
+            "delivered_total": 60,
+            "tick": 25
+          },
+          {
+            "amount": 30,
+            "delivered_total": 90,
+            "tick": 39
+          },
+          {
+            "amount": 30,
+            "delivered_total": 120,
+            "tick": 53
+          },
+          {
+            "amount": 30,
+            "delivered_total": 150,
+            "tick": 67
+          },
+          {
+            "amount": 30,
+            "delivered_total": 180,
+            "tick": 81
+          },
+          {
+            "amount": 30,
+            "delivered_total": 210,
+            "tick": 95
+          },
+          {
+            "amount": 30,
+            "delivered_total": 240,
+            "tick": 109
+          }
+        ],
+        "economy": {
+          "accounted_ore": 600,
+          "conserved": true,
+          "initial_ore": 600,
+          "remaining_ore": 330,
+          "sides": {
+            "android": {
+              "conserved": true,
+              "delivered": 0,
+              "extracted": 0,
+              "held": 0,
+              "lost": 0
+            },
+            "human": {
+              "conserved": true,
+              "delivered": 240,
+              "extracted": 270,
+              "held": 30,
+              "lost": 0
+            }
+          }
+        },
+        "final_credits": 500,
+        "initial_credits": 260,
+        "name": "near",
+        "refinery_position": [
+          9,
+          10
+        ],
+        "source_to_refinery_manhattan_distance": 3,
+        "ticks": 120
+      },
+      {
+        "cargo_state_ticks": {
+          "mining": 25,
+          "returning": 47,
+          "to_deposit": 44,
+          "unloading": 4
+        },
+        "delivered_per_logical_tick": 1.0,
+        "delivery_events": [
+          {
+            "amount": 30,
+            "delivered_total": 30,
+            "tick": 18
+          },
+          {
+            "amount": 30,
+            "delivered_total": 60,
+            "tick": 46
+          },
+          {
+            "amount": 30,
+            "delivered_total": 90,
+            "tick": 74
+          },
+          {
+            "amount": 30,
+            "delivered_total": 120,
+            "tick": 102
+          }
+        ],
+        "economy": {
+          "accounted_ore": 600,
+          "conserved": true,
+          "initial_ore": 600,
+          "remaining_ore": 450,
+          "sides": {
+            "android": {
+              "conserved": true,
+              "delivered": 0,
+              "extracted": 0,
+              "held": 0,
+              "lost": 0
+            },
+            "human": {
+              "conserved": true,
+              "delivered": 120,
+              "extracted": 150,
+              "held": 30,
+              "lost": 0
+            }
+          }
+        },
+        "final_credits": 380,
+        "initial_credits": 260,
+        "name": "far",
+        "refinery_position": [
+          2,
+          10
+        ],
+        "source_to_refinery_manhattan_distance": 10,
+        "ticks": 120
+      }
+    ],
+    "fixture_mutations": [
+      "one controlled ore deposit replaces the default deposits",
+      "generator, refinery and harvester are added without payment via _add",
+      "fixture entities start ready at tick zero"
+    ],
+    "input_equality": {
+      "checkpoint_fields_equal_after_normalizing_refinery_position": true,
+      "normalization": "replace only that refinery entity position with null",
+      "normalized_checkpoint_sha256": "d6713756daaad7016a2cb1b547565c83876c7c51694386985eefff679b614890"
+    },
+    "interpretation": "Delivered ore over a fixed logical duration, including initial travel. This isolates geometry, not AI skill, construction cost or player balance.",
+    "only_changed_input": "human refinery position",
+    "setup": "trusted_isolated_geometry_fixture_not_a_legal_build_order",
+    "shared_inputs": {
+      "blocked": [],
+      "harvesters": 1,
+      "human_buildings": [
+        "hq",
+        "generator",
+        "refinery"
+      ],
+      "initial_credits": 260,
+      "initial_ore": 600,
+      "map_size": 24,
+      "miner_position": [
+        12,
+        9
+      ],
+      "opponent_controller": "disabled",
+      "orders": "one ordinary harvest order; automatic transport thereafter",
+      "ruleset": 3,
+      "source": [
+        12,
+        10
+      ],
+      "ticks": 120,
+      "unit_and_building_stats": "unchanged ruleset-3 catalogue"
+    }
+  },
+  "logistics_catalogue": {
+    "cargo_capacity": 30,
+    "extraction_per_tick": 5,
+    "unload_ticks": 2
+  },
+  "ordinary_action_walkthrough": {
+    "checkpoint": {
+      "cargo": 5,
+      "continuation_exact": true,
+      "continuation_steps": 5,
+      "final_sha256": "f85e54419542306a53474e3d79ff35c2a28554d6a10bb0efbab59d4bac27706e",
+      "phase": "unloading",
+      "roundtrip_exact": true,
+      "sha256": "29aa0d4f07ac77ef3f1b25532c9cc3faa069f8afe5149a7f0551b2b8aef76b92",
+      "tick": 14,
+      "unload_remaining": 1
+    },
+    "credits_after_delivery": 45,
+    "credits_before_mining": 40,
+    "economy": {
+      "accounted_ore": 460,
+      "conserved": true,
+      "initial_ore": 460,
+      "remaining_ore": 455,
+      "sides": {
+        "android": {
+          "conserved": true,
+          "delivered": 0,
+          "extracted": 0,
+          "held": 0,
+          "lost": 0
+        },
+        "human": {
+          "conserved": true,
+          "delivered": 5,
+          "extracted": 5,
+          "held": 0,
+          "lost": 0
+        }
+      }
+    },
+    "extraction_gives_no_credits": true,
+    "harvest_source_resumed_after_return": true,
+    "opponent_controller": "disabled_to_isolate_the_manual_economy",
+    "returned_amount": 5,
+    "setup": "ordinary_paid_build_train_and_command_methods",
+    "single_credit_after_unloading": true,
+    "source": [
+      3,
+      3
+    ],
+    "trace": [
+      {
+        "cargo": null,
+        "completed_buildings": [
+          "hq"
+        ],
+        "credits": 260,
+        "energy": [
+          10,
+          0
+        ],
+        "event": "initial",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 0
+      },
+      {
+        "building": "generator",
+        "cargo": null,
+        "completed_buildings": [
+          "hq"
+        ],
+        "credits": 220,
+        "energy": [
+          10,
+          0
+        ],
+        "entity_id": "human-3",
+        "event": "build_started",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "position": [
+          1,
+          2
+        ],
+        "source_remaining": 180,
+        "tick": 0
+      },
+      {
+        "cargo": null,
+        "completed_buildings": [
+          "hq"
+        ],
+        "credits": 220,
+        "energy": [
+          10,
+          0
+        ],
+        "event": "construction_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 1
+      },
+      {
+        "cargo": null,
+        "completed_buildings": [
+          "generator",
+          "hq"
+        ],
+        "credits": 220,
+        "energy": [
+          25,
+          0
+        ],
+        "event": "construction_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 2
+      },
+      {
+        "building": "generator",
+        "cargo": null,
+        "completed_buildings": [
+          "generator",
+          "hq"
+        ],
+        "credits": 220,
+        "energy": [
+          25,
+          0
+        ],
+        "entity_id": "human-3",
+        "event": "build_completed",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 2
+      },
+      {
+        "building": "refinery",
+        "cargo": null,
+        "completed_buildings": [
+          "generator",
+          "hq"
+        ],
+        "credits": 160,
+        "energy": [
+          25,
+          0
+        ],
+        "entity_id": "human-4",
+        "event": "build_started",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "position": [
+          2,
+          1
+        ],
+        "source_remaining": 180,
+        "tick": 2
+      },
+      {
+        "cargo": null,
+        "completed_buildings": [
+          "generator",
+          "hq"
+        ],
+        "credits": 160,
+        "energy": [
+          25,
+          0
+        ],
+        "event": "construction_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 3
+      },
+      {
+        "cargo": null,
+        "completed_buildings": [
+          "generator",
+          "hq"
+        ],
+        "credits": 160,
+        "energy": [
+          25,
+          0
+        ],
+        "event": "construction_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 4
+      },
+      {
+        "cargo": null,
+        "completed_buildings": [
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 160,
+        "energy": [
+          25,
+          5
+        ],
+        "event": "construction_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 5
+      },
+      {
+        "building": "refinery",
+        "cargo": null,
+        "completed_buildings": [
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 160,
+        "energy": [
+          25,
+          5
+        ],
+        "entity_id": "human-4",
+        "event": "build_completed",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 5
+      },
+      {
+        "building": "factory",
+        "cargo": null,
+        "completed_buildings": [
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 75,
+        "energy": [
+          25,
+          5
+        ],
+        "entity_id": "human-5",
+        "event": "build_started",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "position": [
+          2,
+          2
+        ],
+        "source_remaining": 180,
+        "tick": 5
+      },
+      {
+        "cargo": null,
+        "completed_buildings": [
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 75,
+        "energy": [
+          25,
+          5
+        ],
+        "event": "construction_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 6
+      },
+      {
+        "cargo": null,
+        "completed_buildings": [
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 75,
+        "energy": [
+          25,
+          5
+        ],
+        "event": "construction_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 7
+      },
+      {
+        "cargo": null,
+        "completed_buildings": [
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 75,
+        "energy": [
+          25,
+          5
+        ],
+        "event": "construction_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 8
+      },
+      {
+        "cargo": null,
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 75,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "construction_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 9
+      },
+      {
+        "building": "factory",
+        "cargo": null,
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 75,
+        "energy": [
+          25,
+          13
+        ],
+        "entity_id": "human-5",
+        "event": "build_completed",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 9
+      },
+      {
+        "cargo": null,
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 40,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "train_ordered",
+        "factory": "human-5",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 9,
+        "unit": "harvester"
+      },
+      {
+        "cargo": null,
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 40,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "production_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 10
+      },
+      {
+        "cargo": null,
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 40,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "production_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": null,
+        "source_remaining": 180,
+        "tick": 11
+      },
+      {
+        "cargo": {
+          "amount": 0,
+          "capacity": 30,
+          "refinery": null,
+          "source": null,
+          "state": "idle",
+          "unload_remaining": 0
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 40,
+        "energy": [
+          25,
+          13
+        ],
+        "entity_id": "human-6",
+        "event": "harvester_produced",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          2
+        ],
+        "source_remaining": 180,
+        "tick": 11
+      },
+      {
+        "cargo": {
+          "amount": 0,
+          "capacity": 30,
+          "refinery": null,
+          "source": [
+            3,
+            3
+          ],
+          "state": "to_deposit",
+          "unload_remaining": 0
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 40,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "harvest_ordered",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 0,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          2
+        ],
+        "source": [
+          3,
+          3
+        ],
+        "source_remaining": 180,
+        "tick": 11
+      },
+      {
+        "cargo": {
+          "amount": 5,
+          "capacity": 30,
+          "refinery": null,
+          "source": [
+            3,
+            3
+          ],
+          "state": "mining",
+          "unload_remaining": 0
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 40,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "harvest_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 5,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          2
+        ],
+        "source_remaining": 175,
+        "tick": 12
+      },
+      {
+        "cargo": {
+          "amount": 5,
+          "capacity": 30,
+          "refinery": null,
+          "source": [
+            3,
+            3
+          ],
+          "state": "mining",
+          "unload_remaining": 0
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 40,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "partial_load_observed",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 5,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          2
+        ],
+        "source_remaining": 175,
+        "tick": 12
+      },
+      {
+        "cargo": {
+          "amount": 5,
+          "capacity": 30,
+          "refinery": "human-4",
+          "source": [
+            3,
+            3
+          ],
+          "state": "returning",
+          "unload_remaining": 0
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 40,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "partial_return_ordered",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 5,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          2
+        ],
+        "refinery": "human-4",
+        "returned_amount": 5,
+        "source_remaining": 175,
+        "tick": 12
+      },
+      {
+        "cargo": {
+          "amount": 5,
+          "capacity": 30,
+          "refinery": "human-4",
+          "source": [
+            3,
+            3
+          ],
+          "state": "returning",
+          "unload_remaining": 0
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 40,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "return_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 5,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          1
+        ],
+        "source_remaining": 175,
+        "tick": 13
+      },
+      {
+        "cargo": {
+          "amount": 5,
+          "capacity": 30,
+          "refinery": "human-4",
+          "source": [
+            3,
+            3
+          ],
+          "state": "unloading",
+          "unload_remaining": 1
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 40,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "return_tick",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 5,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          1
+        ],
+        "source_remaining": 175,
+        "tick": 14
+      },
+      {
+        "cargo": {
+          "amount": 5,
+          "capacity": 30,
+          "refinery": "human-4",
+          "source": [
+            3,
+            3
+          ],
+          "state": "unloading",
+          "unload_remaining": 1
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 40,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "checkpoint_restored_exactly",
+        "logistics": {
+          "delivered": 0,
+          "extracted": 5,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          1
+        ],
+        "source_remaining": 175,
+        "tick": 14
+      },
+      {
+        "cargo": {
+          "amount": 0,
+          "capacity": 30,
+          "refinery": null,
+          "source": [
+            3,
+            3
+          ],
+          "state": "to_deposit",
+          "unload_remaining": 0
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 45,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "return_tick",
+        "logistics": {
+          "delivered": 5,
+          "extracted": 5,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          1
+        ],
+        "source_remaining": 175,
+        "tick": 15
+      },
+      {
+        "cargo": {
+          "amount": 0,
+          "capacity": 30,
+          "refinery": null,
+          "source": [
+            3,
+            3
+          ],
+          "state": "to_deposit",
+          "unload_remaining": 0
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 45,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "delivery_credited_once_and_source_resumed",
+        "logistics": {
+          "delivered": 5,
+          "extracted": 5,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          1
+        ],
+        "source_remaining": 175,
+        "tick": 15
+      },
+      {
+        "cargo": {
+          "amount": 0,
+          "capacity": 30,
+          "refinery": null,
+          "source": null,
+          "state": "manual",
+          "unload_remaining": 0
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 45,
+        "destination": [
+          3,
+          1
+        ],
+        "energy": [
+          25,
+          13
+        ],
+        "event": "manual_move_interrupts_next_trip",
+        "logistics": {
+          "delivered": 5,
+          "extracted": 5,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          1
+        ],
+        "source_remaining": 175,
+        "tick": 15
+      },
+      {
+        "cargo": {
+          "amount": 0,
+          "capacity": 30,
+          "refinery": null,
+          "source": null,
+          "state": "idle",
+          "unload_remaining": 0
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 45,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "post_delivery_tick",
+        "logistics": {
+          "delivered": 5,
+          "extracted": 5,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          1
+        ],
+        "source_remaining": 175,
+        "tick": 16
+      },
+      {
+        "cargo": {
+          "amount": 0,
+          "capacity": 30,
+          "refinery": null,
+          "source": null,
+          "state": "idle",
+          "unload_remaining": 0
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 45,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "post_delivery_tick",
+        "logistics": {
+          "delivered": 5,
+          "extracted": 5,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          1
+        ],
+        "source_remaining": 175,
+        "tick": 17
+      },
+      {
+        "cargo": {
+          "amount": 0,
+          "capacity": 30,
+          "refinery": null,
+          "source": null,
+          "state": "idle",
+          "unload_remaining": 0
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 45,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "post_delivery_tick",
+        "logistics": {
+          "delivered": 5,
+          "extracted": 5,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          1
+        ],
+        "source_remaining": 175,
+        "tick": 18
+      },
+      {
+        "cargo": {
+          "amount": 0,
+          "capacity": 30,
+          "refinery": null,
+          "source": null,
+          "state": "idle",
+          "unload_remaining": 0
+        },
+        "completed_buildings": [
+          "factory",
+          "generator",
+          "hq",
+          "refinery"
+        ],
+        "credits": 45,
+        "energy": [
+          25,
+          13
+        ],
+        "event": "post_delivery_tick",
+        "logistics": {
+          "delivered": 5,
+          "extracted": 5,
+          "lost": 0
+        },
+        "miner_position": [
+          3,
+          1
+        ],
+        "source_remaining": 175,
+        "tick": 19
+      }
+    ]
+  },
+  "report_version": 1,
+  "ruleset": 3,
+  "scope": "Deterministic reference-lab report; no production integration, graphical acceptance or measured player-balance claim. Costs and durations remain experimental."
+}
