@@ -1,0 +1,646 @@
+{
+  "scenario": {
+    "systems": 300,
+    "landable_sites": 1259,
+    "seed": "demo-seed",
+    "galaxy": "g",
+    "androids": 12,
+    "humans": 1,
+    "protected_systems": 100,
+    "ticks": 360,
+    "wall_clock": false
+  },
+  "old_008": [
+    {
+      "turn": 0,
+      "colonies": 12,
+      "technology": 0,
+      "fleet": 12,
+      "upgraded_colonies": 0,
+      "infrastructure_levels": 0,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          1,
+          1,
+          1
+        ],
+        "guardian": [
+          1,
+          1,
+          1
+        ],
+        "merchant": [
+          1,
+          1,
+          1
+        ],
+        "scientist": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "turn": 10,
+      "colonies": 18,
+      "technology": 8,
+      "fleet": 15,
+      "upgraded_colonies": 0,
+      "infrastructure_levels": 0,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          2,
+          2,
+          2
+        ],
+        "guardian": [
+          1,
+          1,
+          1
+        ],
+        "merchant": [
+          2,
+          2,
+          2
+        ],
+        "scientist": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "turn": 20,
+      "colonies": 22,
+      "technology": 12,
+      "fleet": 15,
+      "upgraded_colonies": 0,
+      "infrastructure_levels": 0,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          2,
+          2,
+          3
+        ],
+        "guardian": [
+          1,
+          1,
+          1
+        ],
+        "merchant": [
+          2,
+          2,
+          3
+        ],
+        "scientist": [
+          1,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "turn": 30,
+      "colonies": 28,
+      "technology": 16,
+      "fleet": 16,
+      "upgraded_colonies": 0,
+      "infrastructure_levels": 0,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          3,
+          3,
+          4
+        ],
+        "guardian": [
+          1,
+          1,
+          1
+        ],
+        "merchant": [
+          3,
+          3,
+          4
+        ],
+        "scientist": [
+          1,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "turn": 40,
+      "colonies": 36,
+      "technology": 22,
+      "fleet": 20,
+      "upgraded_colonies": 0,
+      "infrastructure_levels": 0,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          4,
+          4,
+          6
+        ],
+        "guardian": [
+          1,
+          1,
+          1
+        ],
+        "merchant": [
+          3,
+          4,
+          6
+        ],
+        "scientist": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "turn": 50,
+      "colonies": 48,
+      "technology": 26,
+      "fleet": 24,
+      "upgraded_colonies": 0,
+      "infrastructure_levels": 0,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          5,
+          5,
+          8
+        ],
+        "guardian": [
+          1,
+          1,
+          2
+        ],
+        "merchant": [
+          5,
+          5,
+          8
+        ],
+        "scientist": [
+          2,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "turn": 60,
+      "colonies": 53,
+      "technology": 38,
+      "fleet": 34,
+      "upgraded_colonies": 0,
+      "infrastructure_levels": 0,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          6,
+          7,
+          8
+        ],
+        "guardian": [
+          1,
+          1,
+          2
+        ],
+        "merchant": [
+          6,
+          6,
+          8
+        ],
+        "scientist": [
+          2,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "turn": 120,
+      "colonies": 67,
+      "technology": 101,
+      "fleet": 88,
+      "upgraded_colonies": 0,
+      "infrastructure_levels": 0,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          8,
+          8,
+          8
+        ],
+        "guardian": [
+          1,
+          1,
+          3
+        ],
+        "merchant": [
+          8,
+          8,
+          8
+        ],
+        "scientist": [
+          4,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "turn": 240,
+      "colonies": 89,
+      "technology": 184,
+      "fleet": 248,
+      "upgraded_colonies": 0,
+      "infrastructure_levels": 0,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          8,
+          8,
+          8
+        ],
+        "guardian": [
+          4,
+          5,
+          8
+        ],
+        "merchant": [
+          8,
+          8,
+          8
+        ],
+        "scientist": [
+          8,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "turn": 360,
+      "colonies": 96,
+      "technology": 214,
+      "fleet": 444,
+      "upgraded_colonies": 0,
+      "infrastructure_levels": 0,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          8,
+          8,
+          8
+        ],
+        "guardian": [
+          8,
+          8,
+          8
+        ],
+        "merchant": [
+          8,
+          8,
+          8
+        ],
+        "scientist": [
+          8,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "new_009": [
+    {
+      "turn": 0,
+      "colonies": 12,
+      "technology": 0,
+      "fleet": 12,
+      "upgraded_colonies": 0,
+      "infrastructure_levels": 0,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          1,
+          1,
+          1
+        ],
+        "guardian": [
+          1,
+          1,
+          1
+        ],
+        "merchant": [
+          1,
+          1,
+          1
+        ],
+        "scientist": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "turn": 10,
+      "colonies": 12,
+      "technology": 13,
+      "fleet": 15,
+      "upgraded_colonies": 6,
+      "infrastructure_levels": 6,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          1,
+          1,
+          1
+        ],
+        "guardian": [
+          1,
+          1,
+          1
+        ],
+        "merchant": [
+          1,
+          1,
+          1
+        ],
+        "scientist": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "turn": 20,
+      "colonies": 12,
+      "technology": 15,
+      "fleet": 16,
+      "upgraded_colonies": 6,
+      "infrastructure_levels": 6,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          1,
+          1,
+          1
+        ],
+        "guardian": [
+          1,
+          1,
+          1
+        ],
+        "merchant": [
+          1,
+          1,
+          1
+        ],
+        "scientist": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "turn": 30,
+      "colonies": 13,
+      "technology": 17,
+      "fleet": 16,
+      "upgraded_colonies": 8,
+      "infrastructure_levels": 8,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          1,
+          1,
+          2
+        ],
+        "guardian": [
+          1,
+          1,
+          1
+        ],
+        "merchant": [
+          1,
+          1,
+          1
+        ],
+        "scientist": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "turn": 40,
+      "colonies": 14,
+      "technology": 18,
+      "fleet": 16,
+      "upgraded_colonies": 9,
+      "infrastructure_levels": 10,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          1,
+          1,
+          2
+        ],
+        "guardian": [
+          1,
+          1,
+          1
+        ],
+        "merchant": [
+          1,
+          1,
+          2
+        ],
+        "scientist": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "turn": 50,
+      "colonies": 15,
+      "technology": 18,
+      "fleet": 18,
+      "upgraded_colonies": 11,
+      "infrastructure_levels": 12,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          1,
+          1,
+          3
+        ],
+        "guardian": [
+          1,
+          1,
+          1
+        ],
+        "merchant": [
+          1,
+          1,
+          2
+        ],
+        "scientist": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "turn": 60,
+      "colonies": 16,
+      "technology": 20,
+      "fleet": 19,
+      "upgraded_colonies": 13,
+      "infrastructure_levels": 18,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          1,
+          1,
+          3
+        ],
+        "guardian": [
+          1,
+          1,
+          1
+        ],
+        "merchant": [
+          1,
+          2,
+          2
+        ],
+        "scientist": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "turn": 120,
+      "colonies": 22,
+      "technology": 36,
+      "fleet": 34,
+      "upgraded_colonies": 20,
+      "infrastructure_levels": 39,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          1,
+          2,
+          3
+        ],
+        "guardian": [
+          1,
+          1,
+          2
+        ],
+        "merchant": [
+          2,
+          2,
+          2
+        ],
+        "scientist": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "turn": 240,
+      "colonies": 24,
+      "technology": 88,
+      "fleet": 77,
+      "upgraded_colonies": 22,
+      "infrastructure_levels": 62,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          2,
+          3,
+          3
+        ],
+        "guardian": [
+          1,
+          1,
+          2
+        ],
+        "merchant": [
+          2,
+          2,
+          2
+        ],
+        "scientist": [
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "turn": 360,
+      "colonies": 24,
+      "technology": 127,
+      "fleet": 105,
+      "upgraded_colonies": 22,
+      "infrastructure_levels": 64,
+      "protected_claimed": 0,
+      "by_style": {
+        "expansionist": [
+          2,
+          3,
+          3
+        ],
+        "guardian": [
+          1,
+          1,
+          2
+        ],
+        "merchant": [
+          2,
+          2,
+          2
+        ],
+        "scientist": [
+          2,
+          2,
+          2
+        ]
+      }
+    }
+  ],
+  "policy": {
+    "standard_colonies": 2,
+    "expansionist_colonies": 3,
+    "world_colony_limit": 24,
+    "expansion_interval_ticks": 12,
+    "max_new_colonies_per_tick": 1,
+    "max_infrastructure_level": 3
+  },
+  "tests": 256
+}
