@@ -1,0 +1,66 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://addons/pulsarark_visuals/assets/pa_station_observatory.glb" id="1"]
+[ext_resource type="PackedScene" path="res://addons/pulsarark_visuals/assets/pa_station_logistics_hub.glb" id="2"]
+[ext_resource type="PackedScene" path="res://addons/pulsarark_visuals/assets/pa_station_shipyard.glb" id="3"]
+[ext_resource type="Script" path="res://addons/pulsarark_visuals/station_gallery.gd" id="4"]
+
+[sub_resource type="Environment" id="Environment_space"]
+background_mode = 1
+background_color = Color(0.008, 0.012, 0.026, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.28, 0.35, 0.49, 1)
+ambient_light_energy = 0.65
+
+[node name="StationGallery" type="Node3D"]
+script = ExtResource("4")
+
+[node name="Environment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_space")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -32, 0)
+light_color = Color(0.82, 0.9, 1, 1)
+light_energy = 1.8
+
+[node name="RimLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-28, 145, 0)
+light_color = Color(0.43, 0.71, 1, 1)
+light_energy = 0.9
+
+[node name="Observatory" parent="." instance=ExtResource("1")]
+position = Vector3(-12, 0, 0)
+
+[node name="Logistics" parent="." instance=ExtResource("2")]
+
+[node name="Shipyard" parent="." instance=ExtResource("3")]
+position = Vector3(12, 0, 0)
+
+[node name="Camera" type="Camera3D" parent="."]
+current = true
+projection = 1
+size = 37.0
+
+[node name="ObservatoryLabel" type="Label3D" parent="."]
+position = Vector3(-12, -3, 5)
+text = "01 / SPECTRAL OBSERVATORY"
+font_size = 48
+pixel_size = 0.025
+billboard = 1
+modulate = Color(0.58, 0.72, 1, 1)
+
+[node name="LogisticsLabel" type="Label3D" parent="."]
+position = Vector3(0, -3, 5)
+text = "02 / LOGISTICS HUB"
+font_size = 48
+pixel_size = 0.025
+billboard = 1
+modulate = Color(0.4, 0.95, 0.8, 1)
+
+[node name="ShipyardLabel" type="Label3D" parent="."]
+position = Vector3(12, -3, 5)
+text = "03 / ORBITAL SHIPYARD"
+font_size = 48
+pixel_size = 0.025
+billboard = 1
+modulate = Color(1, 0.72, 0.35, 1)

@@ -1,0 +1,84 @@
+{
+  "scenario": "local SQLite simulation, logical ticks, not game days",
+  "contact": {
+    "id": "ai-41abdffbd04e36d377e7ed32",
+    "name": "NOVA-8320E9",
+    "style": "expansionist",
+    "trait": "амбициозный",
+    "identity_version": 1,
+    "relation": 0,
+    "pact_until": 0,
+    "pact_active": false
+  },
+  "contracts": [
+    {
+      "contract": "contract-8fd137ec9b91c0d8c1e7f6fee08a731c",
+      "android": "ai-41abdffbd04e36d377e7ed32",
+      "delivered": 40,
+      "relation": 30
+    },
+    {
+      "contract": "contract-a25198384466dd7eeb0e1c40d63ab052",
+      "android": "ai-41abdffbd04e36d377e7ed32",
+      "delivered": 40,
+      "relation": 60
+    }
+  ],
+  "pact_expires": 42,
+  "options_after_pact": [
+    "trade",
+    "decline"
+  ],
+  "player_ore_after_contracts": 920,
+  "timeline": [
+    {
+      "turn": 60,
+      "ai_colonies": 16,
+      "events": {
+        "contact": 51,
+        "rivalry": 9
+      },
+      "active_ai_pacts": 0,
+      "rival_pairs": 9,
+      "protected_claimed": 0
+    },
+    {
+      "turn": 120,
+      "ai_colonies": 22,
+      "events": {
+        "agreement": 24,
+        "contact": 80,
+        "rivalry": 16
+      },
+      "active_ai_pacts": 9,
+      "rival_pairs": 9,
+      "protected_claimed": 0
+    },
+    {
+      "turn": 240,
+      "ai_colonies": 24,
+      "events": {
+        "agreement": 94,
+        "contact": 111,
+        "relief": 3,
+        "rivalry": 32
+      },
+      "active_ai_pacts": 21,
+      "rival_pairs": 9,
+      "protected_claimed": 0
+    },
+    {
+      "turn": 360,
+      "ai_colonies": 24,
+      "events": {
+        "agreement": 179,
+        "contact": 111,
+        "relief": 22,
+        "rivalry": 48
+      },
+      "active_ai_pacts": 22,
+      "rival_pairs": 9,
+      "protected_claimed": 0
+    }
+  ]
+}

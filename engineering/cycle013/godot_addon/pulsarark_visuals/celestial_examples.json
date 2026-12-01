@@ -1,0 +1,392 @@
+[
+  {
+    "body_id": "gallery-rocky",
+    "family": "rocky",
+    "matter": "solid",
+    "operations": "surface",
+    "activities": [
+      "survey",
+      "mining",
+      "ruins"
+    ],
+    "material": {
+      "id": "mat-75c41c4b0950936c8f2640ee0ed672824082959bc78180fca1219947d723d8ae",
+      "family": "rocky",
+      "base": [
+        0.3147,
+        0.2547,
+        0.1435
+      ],
+      "accent": [
+        0.6332,
+        0.4722,
+        0.4072
+      ],
+      "noise_seed": 2473365286,
+      "roughness": 0.426,
+      "bands": 3,
+      "emission": 0.0
+    },
+    "visual_variant": 6,
+    "climate_variant": 4,
+    "hazard_grade": 1,
+    "profile_version": 1
+  },
+  {
+    "body_id": "gallery-ice",
+    "family": "ice",
+    "matter": "solid",
+    "operations": "surface",
+    "activities": [
+      "ice_cores",
+      "survey",
+      "rescue"
+    ],
+    "material": {
+      "id": "mat-fc3821fae469f8d60fd4268845db8500eba3280dcf47309c2b9e8e8024e61a14",
+      "family": "ice",
+      "base": [
+        0.2032,
+        0.3107,
+        0.4685
+      ],
+      "accent": [
+        0.9299,
+        1.0,
+        0.9647
+      ],
+      "noise_seed": 4174778324,
+      "roughness": 0.354,
+      "bands": 3,
+      "emission": 0.0
+    },
+    "visual_variant": 13,
+    "climate_variant": 6,
+    "hazard_grade": 2,
+    "profile_version": 1
+  },
+  {
+    "body_id": "gallery-gas",
+    "family": "gas",
+    "matter": "gas",
+    "operations": "orbital",
+    "activities": [
+      "atmosphere",
+      "harvest",
+      "storm"
+    ],
+    "material": {
+      "id": "mat-238ae5bea6f30e497824d6377eb71a5f07eb7c8d235bfdec5393af66932e28f5",
+      "family": "gas",
+      "base": [
+        0.3847,
+        0.2541,
+        0.1507
+      ],
+      "accent": [
+        1.0,
+        0.8059,
+        0.567
+      ],
+      "noise_seed": 239695908,
+      "roughness": 0.837,
+      "bands": 7,
+      "emission": 0.0
+    },
+    "visual_variant": 13,
+    "climate_variant": 1,
+    "hazard_grade": 3,
+    "profile_version": 1
+  },
+  {
+    "body_id": "gallery-ocean",
+    "family": "ocean",
+    "matter": "liquid",
+    "operations": "platform",
+    "activities": [
+      "survey",
+      "rescue",
+      "ocean_samples"
+    ],
+    "material": {
+      "id": "mat-ec6fc44d70c1737cd16291b4225a5782f81069ebc34bdfdab023b5eb57f6038f",
+      "family": "ocean",
+      "base": [
+        0.0234,
+        0.1559,
+        0.3876
+      ],
+      "accent": [
+        0.2026,
+        0.6049,
+        0.7168
+      ],
+      "noise_seed": 1937559906,
+      "roughness": 0.648,
+      "bands": 13,
+      "emission": 0.0
+    },
+    "visual_variant": 4,
+    "climate_variant": 2,
+    "hazard_grade": 2,
+    "profile_version": 1
+  },
+  {
+    "body_id": "gallery-volcanic",
+    "family": "volcanic",
+    "matter": "solid",
+    "operations": "surface",
+    "activities": [
+      "thermal",
+      "mining",
+      "evacuate"
+    ],
+    "material": {
+      "id": "mat-e0b8b69af8c8e58cefc36554666ce1bdf7a9b299b69d62f8c43be0adadb974cc",
+      "family": "volcanic",
+      "base": [
+        0.1382,
+        0.0871,
+        0.0868
+      ],
+      "accent": [
+        1.0,
+        0.3329,
+        0.0445
+      ],
+      "noise_seed": 3851218883,
+      "roughness": 0.527,
+      "bands": 19,
+      "emission": 1.6
+    },
+    "visual_variant": 13,
+    "climate_variant": 1,
+    "hazard_grade": 3,
+    "profile_version": 1
+  },
+  {
+    "body_id": "gallery-star",
+    "family": "star",
+    "matter": "plasma",
+    "operations": "orbital",
+    "activities": [
+      "spectroscopy",
+      "flare_watch"
+    ],
+    "material": {
+      "id": "mat-85b3757b31ba641d0469dc047f535eaac2d570d1b04893887b53bdbe5c168111",
+      "family": "star",
+      "base": [
+        0.9078,
+        0.3783,
+        0.0787
+      ],
+      "accent": [
+        0.9929,
+        0.8243,
+        0.7096
+      ],
+      "noise_seed": 1679623273,
+      "roughness": 0.854,
+      "bands": 7,
+      "emission": 1.796
+    },
+    "visual_variant": 11,
+    "climate_variant": 5,
+    "hazard_grade": 3,
+    "profile_version": 1
+  },
+  {
+    "body_id": "gallery-pulsar",
+    "family": "pulsar",
+    "matter": "compact",
+    "operations": "orbital",
+    "activities": [
+      "timing",
+      "radiation_survey"
+    ],
+    "material": {
+      "id": "mat-9386abc3a8cf6e5393f551b252e7fd7a3e304641b0e6ffc298c81e6996739242",
+      "family": "pulsar",
+      "base": [
+        0.1237,
+        0.2525,
+        0.7478
+      ],
+      "accent": [
+        0.7188,
+        0.9572,
+        1.0
+      ],
+      "noise_seed": 1850971125,
+      "roughness": 0.472,
+      "bands": 11,
+      "emission": 1.443
+    },
+    "visual_variant": 5,
+    "climate_variant": 4,
+    "hazard_grade": 4,
+    "profile_version": 1
+  },
+  {
+    "body_id": "gallery-magnetar",
+    "family": "magnetar",
+    "matter": "compact",
+    "operations": "orbital",
+    "activities": [
+      "magnetic_survey",
+      "flare_watch"
+    ],
+    "material": {
+      "id": "mat-c614d55c93afd72608ae70ead538ab2c9b668a16aea989c60796577c44435da7",
+      "family": "magnetar",
+      "base": [
+        0.2776,
+        0.0665,
+        0.6805
+      ],
+      "accent": [
+        0.8971,
+        0.5668,
+        1.0
+      ],
+      "noise_seed": 3609594030,
+      "roughness": 0.557,
+      "bands": 16,
+      "emission": 2.471
+    },
+    "visual_variant": 3,
+    "climate_variant": 0,
+    "hazard_grade": 5,
+    "profile_version": 1
+  },
+  {
+    "body_id": "gallery-black_hole",
+    "family": "black_hole",
+    "matter": "compact",
+    "operations": "orbital",
+    "activities": [
+      "lensing",
+      "accretion_survey"
+    ],
+    "material": {
+      "id": "mat-e521cc4cde7705253d7bd404d62ab5f878f7c6959905d91caf3fa98e97384478",
+      "family": "black_hole",
+      "base": [
+        0.0232,
+        0.0085,
+        0.0336
+      ],
+      "accent": [
+        0.8273,
+        0.5512,
+        0.1184
+      ],
+      "noise_seed": 86326651,
+      "roughness": 0.832,
+      "bands": 7,
+      "emission": 2.478
+    },
+    "visual_variant": 6,
+    "climate_variant": 7,
+    "hazard_grade": 5,
+    "profile_version": 1
+  },
+  {
+    "body_id": "gallery-asteroid",
+    "family": "asteroid",
+    "matter": "solid",
+    "operations": "surface",
+    "activities": [
+      "mining",
+      "salvage"
+    ],
+    "material": {
+      "id": "mat-33b135fa47484837617419187e86315e2ff210b4c664a588531da0372664e818",
+      "family": "asteroid",
+      "base": [
+        0.176,
+        0.2048,
+        0.159
+      ],
+      "accent": [
+        0.6557,
+        0.483,
+        0.4473
+      ],
+      "noise_seed": 1211588980,
+      "roughness": 0.319,
+      "bands": 10,
+      "emission": 0.0
+    },
+    "visual_variant": 0,
+    "climate_variant": 4,
+    "hazard_grade": 1,
+    "profile_version": 1
+  },
+  {
+    "body_id": "gallery-comet",
+    "family": "comet",
+    "matter": "solid",
+    "operations": "orbital",
+    "activities": [
+      "volatile_sample",
+      "tracking"
+    ],
+    "material": {
+      "id": "mat-05410ee75f72ce8518de8e315ebe677c12d46b5899ff576ee6c675e891b4e91c",
+      "family": "comet",
+      "base": [
+        0.1616,
+        0.2886,
+        0.3288
+      ],
+      "accent": [
+        0.8485,
+        0.8541,
+        0.9788
+      ],
+      "noise_seed": 3464829150,
+      "roughness": 0.64,
+      "bands": 18,
+      "emission": 0.0
+    },
+    "visual_variant": 1,
+    "climate_variant": 4,
+    "hazard_grade": 2,
+    "profile_version": 1
+  },
+  {
+    "body_id": "gallery-moon",
+    "family": "moon",
+    "matter": "solid",
+    "operations": "surface",
+    "activities": [
+      "survey",
+      "ruins",
+      "mining"
+    ],
+    "material": {
+      "id": "mat-0c9d0737cf381d4dbb7699ad1a631157635d604723c8eed1462b23740a76914e",
+      "family": "moon",
+      "base": [
+        0.1801,
+        0.2406,
+        0.1946
+      ],
+      "accent": [
+        0.5672,
+        0.7311,
+        0.586
+      ],
+      "noise_seed": 491633526,
+      "roughness": 0.67,
+      "bands": 6,
+      "emission": 0.0
+    },
+    "visual_variant": 11,
+    "climate_variant": 7,
+    "hazard_grade": 1,
+    "profile_version": 1
+  }
+]

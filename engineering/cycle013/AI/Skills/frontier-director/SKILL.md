@@ -1,0 +1,2 @@
+# Frontier Director
+Generate contextual offers only from discovered, eligible objects and authoritative ownership. Preserve target identity, offer expiry, cooldown and revision. Give noncombat alternatives. Bound AI production and territory, use actual sites rather than counters, protect player starts, do not consume human seats. Persist outcomes and expose only the player's known objects. Treat logical ticks, costs, caps and AI weights as provisional balance. Verify solitary gameplay, concurrent claims and no double payouts. Never expose trusted methods as raw RPCs.
