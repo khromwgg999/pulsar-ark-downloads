@@ -1,0 +1,267 @@
+{
+  "cycle": 16,
+  "ruleset": 2,
+  "construction_trace": [
+    {
+      "event": "initial",
+      "tick": 0,
+      "credits": 260,
+      "energy": [
+        10,
+        0
+      ],
+      "completed": [
+        "hq"
+      ]
+    },
+    {
+      "event": "generator_started",
+      "tick": 0,
+      "credits": 220,
+      "energy": [
+        10,
+        0
+      ],
+      "completed": [
+        "hq"
+      ]
+    },
+    {
+      "event": "generator_completed_after_restore",
+      "tick": 2,
+      "credits": 220,
+      "energy": [
+        25,
+        0
+      ],
+      "completed": [
+        "generator",
+        "hq"
+      ]
+    },
+    {
+      "event": "refinery_started",
+      "tick": 2,
+      "credits": 160,
+      "energy": [
+        25,
+        0
+      ],
+      "completed": [
+        "generator",
+        "hq"
+      ]
+    },
+    {
+      "event": "refinery_completed",
+      "tick": 5,
+      "credits": 160,
+      "energy": [
+        25,
+        5
+      ],
+      "completed": [
+        "generator",
+        "hq",
+        "refinery"
+      ]
+    },
+    {
+      "event": "factory_started",
+      "tick": 5,
+      "credits": 75,
+      "energy": [
+        25,
+        5
+      ],
+      "completed": [
+        "generator",
+        "hq",
+        "refinery"
+      ]
+    },
+    {
+      "event": "factory_completed",
+      "tick": 9,
+      "credits": 75,
+      "energy": [
+        25,
+        13
+      ],
+      "completed": [
+        "factory",
+        "generator",
+        "hq",
+        "refinery"
+      ]
+    },
+    {
+      "event": "harvester_ordered",
+      "tick": 9,
+      "credits": 40,
+      "energy": [
+        25,
+        13
+      ],
+      "completed": [
+        "factory",
+        "generator",
+        "hq",
+        "refinery"
+      ]
+    },
+    {
+      "event": "legacy_style_mining_started",
+      "tick": 15,
+      "credits": 60,
+      "energy": [
+        25,
+        13
+      ],
+      "completed": [
+        "factory",
+        "generator",
+        "hq",
+        "refinery"
+      ]
+    }
+  ],
+  "mid_build_checkpoint_sha256": "07631b4688ff48fac5771547616e19cf0aeb2fe2a9807f744a7adaa79066363a",
+  "actual_shot_damage_by_armor": {
+    "scout": {
+      "light": 14,
+      "armored": 4,
+      "structure": 2
+    },
+    "rover": {
+      "light": 13,
+      "armored": 27,
+      "structure": 13
+    },
+    "warden": {
+      "light": 13,
+      "armored": 19,
+      "structure": 45
+    }
+  },
+  "persistent_manual_assist_auto": {
+    "ruleset": 2,
+    "restored_mid_build_exactly": true,
+    "mode_transitions": [
+      {
+        "from": "manual",
+        "to": "assist",
+        "tick": 1
+      },
+      {
+        "from": "assist",
+        "to": "auto",
+        "tick": 3
+      },
+      {
+        "from": "auto",
+        "to": "manual",
+        "tick": 15
+      },
+      {
+        "from": "manual",
+        "to": "auto",
+        "tick": 15
+      }
+    ],
+    "biome": "ice_ridges",
+    "ticks": 77,
+    "outcome": "lost",
+    "new_owner_is_player": false,
+    "credits": 20,
+    "result_frozen_after_restart": true
+  },
+  "rts_matches": [
+    {
+      "kind": "rocky",
+      "seed": 0,
+      "biome": "basalt_plateau",
+      "ruleset": 2,
+      "winner": "android",
+      "ticks": 93,
+      "player_credits": 16,
+      "android_credits": 20
+    },
+    {
+      "kind": "rocky",
+      "seed": 1,
+      "biome": "basalt_plateau",
+      "ruleset": 2,
+      "winner": "android",
+      "ticks": 93,
+      "player_credits": 11,
+      "android_credits": 25
+    },
+    {
+      "kind": "rocky",
+      "seed": 2,
+      "biome": "dust_highlands",
+      "ruleset": 2,
+      "winner": "android",
+      "ticks": 93,
+      "player_credits": 6,
+      "android_credits": 0
+    },
+    {
+      "kind": "rocky",
+      "seed": 3,
+      "biome": "basalt_plateau",
+      "ruleset": 2,
+      "winner": "android",
+      "ticks": 89,
+      "player_credits": 10,
+      "android_credits": 20
+    },
+    {
+      "kind": "ice",
+      "seed": 0,
+      "biome": "ice_ridges",
+      "ruleset": 2,
+      "winner": "android",
+      "ticks": 83,
+      "player_credits": 28,
+      "android_credits": 10
+    },
+    {
+      "kind": "ice",
+      "seed": 1,
+      "biome": "frozen_basin",
+      "ruleset": 2,
+      "winner": "android",
+      "ticks": 88,
+      "player_credits": 28,
+      "android_credits": 20
+    },
+    {
+      "kind": "ice",
+      "seed": 2,
+      "biome": "ice_ridges",
+      "ruleset": 2,
+      "winner": "android",
+      "ticks": 112,
+      "player_credits": 16,
+      "android_credits": 20
+    },
+    {
+      "kind": "ice",
+      "seed": 3,
+      "biome": "ice_ridges",
+      "ruleset": 2,
+      "winner": "android",
+      "ticks": 94,
+      "player_credits": 19,
+      "android_credits": 5
+    }
+  ],
+  "outcomes": {
+    "android": 8
+  },
+  "scope": "Deterministic reference-lab fixtures; new ruleset, not measured player balance or graphical acceptance.",
+  "next_economy_gap": "Mining still credits resources at the deposit; cargo, return and unloading are not implemented.",
+  "world_scope": "World direction documented; empire roster and Dark Galaxy generation are not implemented."
+}
