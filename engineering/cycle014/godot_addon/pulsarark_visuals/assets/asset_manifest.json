@@ -1,0 +1,57 @@
+{
+  "asset": "ARK-01 experimental original",
+  "units": "metres",
+  "orientation": "+Y up, -Z bow",
+  "meshes": [
+    {
+      "file": "ark_01_lod0.glb",
+      "triangles": 2224,
+      "mesh_groups": 5,
+      "bounds_m": [
+        [
+          -31.312591552734375,
+          -8.210369110107422,
+          -63.0
+        ],
+        [
+          31.312591552734375,
+          10.567111015319824,
+          66.19999694824219
+        ]
+      ],
+      "bytes": 58244
+    },
+    {
+      "file": "ark_01_lod1.glb",
+      "triangles": 520,
+      "mesh_groups": 5,
+      "bounds_m": [
+        [
+          -30.763139724731445,
+          -8.5,
+          -63.0
+        ],
+        [
+          30.763139724731445,
+          10.699999809265137,
+          66.19999694824219
+        ]
+      ],
+      "bytes": 17104
+    }
+  ],
+  "limitations": [
+    "proxy not production art",
+    "no rig",
+    "no authored UV atlas",
+    "no engine import test",
+    "LOD switch requires integration"
+  ],
+  "nebula": {
+    "file": "nebula_mask.png",
+    "width": 512,
+    "height": 512,
+    "channels": "RGBA",
+    "bytes": 309935
+  }
+}
