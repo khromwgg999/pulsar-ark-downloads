@@ -1,0 +1,116 @@
+{
+  "reports_byte_identical": true,
+  "bytes": 356281,
+  "sha256": "e3c02d4a4ef77076a15b487d8b61efa1a4cfd9c3f5f3f0c2cd264bf0d4c40789",
+  "refuse_existing_exit_code": 2,
+  "existing_output_unchanged": true,
+  "refusal_stderr": "usage: rts_base_demo.py [-h] [--output OUTPUT]\nrts_base_demo.py: error: output already exists: /workspace/scratch/3f084e955e0a/cycle019_base_final_first.json\n",
+  "source_sha256": "ecb0dfbe92922c6082ec7a1d4ab63912a65d466c8b603c3dfcc0994927fe04f9",
+  "persistent_checkpoint": {
+    "actual_restart_exact": true,
+    "cargo": {
+      "amount": 30,
+      "capacity": 30,
+      "queue_length": 1,
+      "queue_position": 1,
+      "refinery": "human-5",
+      "source": [
+        3,
+        3
+      ],
+      "state": "unloading",
+      "unload_remaining": 1
+    },
+    "compared_continuation_steps": 13,
+    "comparison": "Independent SQLite backup receives identical later ordinary commands and ticks.",
+    "continuation_exact": true,
+    "sha256": "8b38058c7cd53a14c865438c950292eb90c4692f683dbe724a3f4598da8a844b",
+    "tick": 26
+  },
+  "persistent_final": {
+    "checkpoint_sha256": "f7bbaaa0b52e12e18cc4628930f466d7c84f8afc67577a2f958b79d72a1de429",
+    "credits": 15,
+    "economy": {
+      "accounted_ore": 460,
+      "conserved": true,
+      "initial_ore": 460,
+      "remaining_ore": 305,
+      "sides": {
+        "android": {
+          "conserved": true,
+          "delivered": 60,
+          "extracted": 75,
+          "held": 15,
+          "lost": 0
+        },
+        "human": {
+          "conserved": true,
+          "delivered": 60,
+          "extracted": 80,
+          "held": 20,
+          "lost": 0
+        }
+      }
+    },
+    "final_owner": "ai-00bddd7cbcac9e6ed6a9ad11",
+    "frozen_after_tick_and_restart": true,
+    "geometry": {
+      "entities": 14,
+      "inside_map": true,
+      "no_entity_overlap": true,
+      "no_terrain_overlap": true,
+      "occupied_cells": 36
+    },
+    "initial_owner": "ai-00bddd7cbcac9e6ed6a9ad11",
+    "outcome": "lost",
+    "settlement_events": [
+      "battle_lost"
+    ],
+    "tick": 39,
+    "winner": "android"
+  },
+  "auto_outcomes": {
+    "human": 8
+  },
+  "auto_ticks": {
+    "auto014-rocky-0": 147,
+    "auto014-rocky-1": 149,
+    "auto014-rocky-2": 149,
+    "auto014-rocky-3": 149,
+    "auto014-ice-0": 149,
+    "auto014-ice-1": 149,
+    "auto014-ice-2": 133,
+    "auto014-ice-3": 133
+  },
+  "auto_all_four_types_both_sides": true,
+  "auto_invariant_tick_checks": 1158,
+  "blocked_factory_checkpoint": {
+    "compared_continuation_steps": 9,
+    "restored_exact": true,
+    "sha256": "2eaa46cf6d0e2a666adc9f14d17382d06fd9028a791bec49192fcadec8a4b1c2",
+    "tick": 14
+  },
+  "blocked_factory_free_pocket": {
+    "cell": [
+      2,
+      0
+    ],
+    "eligible_factory_exit": false,
+    "physically_free": true
+  },
+  "queue_final_credits": {
+    "two_arrivals_one_slot": 278,
+    "partial_unload_power_pause": 238,
+    "stop_head_then_return": 278
+  },
+  "legacy_018": {
+    "bytes": 221160,
+    "matches_published_018_report": true,
+    "rulesets": [
+      3,
+      4
+    ],
+    "scenario": "unchanged tools.rts_tactics_demo.run()",
+    "sha256": "d70195e956f0cf9aba945078b5846c1a9535bceb80dc29276d83cf1c0794f205"
+  }
+}
