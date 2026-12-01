@@ -1,0 +1,161 @@
+{
+  "space_switch": {
+    "initial": {
+      "enemy_hp": 48,
+      "enemy_max_hp": 48,
+      "fleet": "ark-demo",
+      "heat_limit": 80,
+      "hull_hp": 100,
+      "hull_max_hp": 100,
+      "id": "space-0901775c714ecbf1859791ba4d28f9c3",
+      "kind": "signal",
+      "revision": 0,
+      "reward": 0,
+      "shield": 0,
+      "state": "active",
+      "system": "s1-ca27878be03424e2f91407a2",
+      "temperature": 0
+    },
+    "manual": {
+      "id": "space-0901775c714ecbf1859791ba4d28f9c3",
+      "fleet": "ark-demo",
+      "system": "s1-ca27878be03424e2f91407a2",
+      "kind": "signal",
+      "state": "active",
+      "revision": 1,
+      "enemy_hp": 32,
+      "enemy_max_hp": 48,
+      "hull_hp": 91,
+      "hull_max_hp": 100,
+      "shield": 0,
+      "temperature": 2,
+      "heat_limit": 80,
+      "reward": 0
+    },
+    "auto": {
+      "battle": {
+        "id": "space-0901775c714ecbf1859791ba4d28f9c3",
+        "fleet": "ark-demo",
+        "system": "s1-ca27878be03424e2f91407a2",
+        "kind": "signal",
+        "state": "active",
+        "revision": 2,
+        "enemy_hp": 16,
+        "enemy_max_hp": 48,
+        "hull_hp": 82,
+        "hull_max_hp": 100,
+        "shield": 0,
+        "temperature": 4,
+        "heat_limit": 80,
+        "reward": 0
+      },
+      "policy": "balanced",
+      "steps": [
+        {
+          "stance": "attack",
+          "revision": 2,
+          "enemy_hp": 16,
+          "hull_hp": 82,
+          "shield": 0,
+          "temperature": 4,
+          "state": "active"
+        }
+      ]
+    },
+    "manual_finish": {
+      "id": "space-0901775c714ecbf1859791ba4d28f9c3",
+      "fleet": "ark-demo",
+      "system": "s1-ca27878be03424e2f91407a2",
+      "kind": "signal",
+      "state": "won",
+      "revision": 3,
+      "enemy_hp": 0,
+      "enemy_max_hp": 48,
+      "hull_hp": 82,
+      "hull_max_hp": 100,
+      "shield": 0,
+      "temperature": 6,
+      "heat_limit": 80,
+      "reward": 40
+    },
+    "balance_change": 40
+  },
+  "persistent_rts": {
+    "biome": "ice_ridges",
+    "ticks": 81,
+    "outcome": "won",
+    "new_owner_is_player": true,
+    "credits": 4
+  },
+  "rts_matches": [
+    {
+      "kind": "rocky",
+      "seed": 0,
+      "biome": "basalt_plateau",
+      "winner": "human",
+      "ticks": 67,
+      "player_credits": 5
+    },
+    {
+      "kind": "rocky",
+      "seed": 1,
+      "biome": "basalt_plateau",
+      "winner": "human",
+      "ticks": 107,
+      "player_credits": 4
+    },
+    {
+      "kind": "rocky",
+      "seed": 2,
+      "biome": "dust_highlands",
+      "winner": "human",
+      "ticks": 100,
+      "player_credits": 29
+    },
+    {
+      "kind": "rocky",
+      "seed": 3,
+      "biome": "basalt_plateau",
+      "winner": "android",
+      "ticks": 36,
+      "player_credits": 15
+    },
+    {
+      "kind": "ice",
+      "seed": 0,
+      "biome": "ice_ridges",
+      "winner": "human",
+      "ticks": 107,
+      "player_credits": 8
+    },
+    {
+      "kind": "ice",
+      "seed": 1,
+      "biome": "frozen_basin",
+      "winner": "android",
+      "ticks": 88,
+      "player_credits": 26
+    },
+    {
+      "kind": "ice",
+      "seed": 2,
+      "biome": "ice_ridges",
+      "winner": "android",
+      "ticks": 36,
+      "player_credits": 15
+    },
+    {
+      "kind": "ice",
+      "seed": 3,
+      "biome": "ice_ridges",
+      "winner": "human",
+      "ticks": 105,
+      "player_credits": 8
+    }
+  ],
+  "outcomes": {
+    "human": 5,
+    "android": 3
+  },
+  "scope": "synthetic local fixtures, not a balance sample of real users, no Godot runtime"
+}

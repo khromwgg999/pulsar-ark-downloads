@@ -1,0 +1,17 @@
+# Cycle 014 — dual-mode combat
+
+## Scope and owner requirements
+Manual and automatic combat, plus a reversible assistance mode. Retain the existing game's architecture and android expansion limits; no production changes. The executable reference is the cumulative cycle-013 Python/SQLite lab, not original Godot source. Godot UI is a desktop loopback preview.
+
+## Space
+- Shared `_project` implements exactly the version-1 combat transition. `_advance` persists hull, heat, shields, revision, battle and reward. The AI calls `_project` to compare legal actions, not to change state. Manual `act` retains its existing request format and result. `auto` uses the same receipt table and a distinct payload, with 1–8 turns in a single transaction. A request can be retried after termination without a second payout. A new request at a stale revision is rejected.
+- Balanced withdraws before projected hull reaches 25% of maximum, cautious 40%, aggressive at emergency 1 HP; immediate kill takes precedence. If the drive is unavailable it does not fabricate escape. AI chooses attack if useful, otherwise guard/vent to manage heat, survival and shields. These thresholds are provisional. Guard cannot create more shield energy than the original rules permit.
+- HUD: manual buttons, three policies, auto step, auto x8, foreground continuous one-turn requests, Take control. Pause stops future requests after the in-flight turn. Network errors stop autopilot and retain pending request ID for safe explicit retry. No always-on auto task, no offline space progression.
+
+## Planetary
+- `frontier_battle_control` is an additive table: old saves default to manual, old battle checkpoints remain intact. Mode changes use existing revision/idempotency receipts and count toward human per-tick command budget. Direct human orders in full auto are blocked except taking control; assist allows normal direct orders. A trusted scheduler runs AI with the remaining human budget before the existing android and tick; both sides use ordinary Operation APIs.
+- Assist issues move, attack and harvest to idle units only, preserving existing orders, no expenditure. Auto additionally builds, trains and repairs at the same prices and uses visible hostile targets. It prefers distinct capture cells and may redirect moving combatants to visible enemies. No special resources, extra turns, instant resolution or hidden attack targeting. Existing active orders remain on mode switch; manual can override them. This is a bounded heuristic, not a sophisticated tactical commander. No runtime guarantee of optimal pathfinding, victory or balance.
+- A persistent demo resolved one complete operation at turn 81 on ice_ridges, changed planet ownership through the existing settlement path. Eight deterministic map fixtures versus the old android controller produced five human-side victories and three android victories. This tiny synthetic comparison is not a real-world win rate or balance recommendation. Results are in `cycle014-control.json`.
+
+## Validation and blockers
+Run the full unittest suite; includes scope, legacy retry, rollback, concurrent same-revision commands, bounded auto, rewards, persisted modes, terminal settlement and localhost HTTP round-trips. No Godot editor or mobile runtime available. No original project integration, APK release, live server, PvP or real multiplayer performance testing. No background automations. Galaxy lifecycle and territorial limits unchanged.

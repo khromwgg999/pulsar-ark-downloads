@@ -1,0 +1,218 @@
+extends SubViewportContainer
+## Read-only 3D view of the same authorized RTS snapshot as the 2D command map.
+## Ground picking emits a grid cell; it never changes gameplay state locally.
+signal cell_clicked(cell: Vector2i)
+const ASSETS := {
+    "scout":preload("res://addons/pulsarark_visuals/assets/pa_scout.glb"),
+    "harvester":preload("res://addons/pulsarark_visuals/assets/pa_harvester.glb"),
+    "warden":preload("res://addons/pulsarark_visuals/assets/pa_warden.glb"),
+    "rover":preload("res://addons/pulsarark_visuals/assets/pa_scout.glb")
+}
+var viewport3d: SubViewport
+var world: Node3D
+var ground: Node3D
+var dynamic: Node3D
+var camera: Camera3D
+var nodes: Dictionary = {}
+var map_size: int = 0
+var map_key: String = ""
+var selected_marker: MeshInstance3D
+var group_markers: Array[MeshInstance3D] = []
+var cyan: StandardMaterial3D
+var red: StandardMaterial3D
+var dark: StandardMaterial3D
+var gold: StandardMaterial3D
+
+func material(c: Color, emissive: bool=false) -> StandardMaterial3D:
+    var m := StandardMaterial3D.new()
+    m.albedo_color=c
+    m.roughness=0.76
+    if emissive:
+        m.emission_enabled=true
+        m.emission=c*0.68
+    return m
+
+func mesh_at(parent: Node3D, mesh: Mesh, m: Material, p: Vector3) -> MeshInstance3D:
+    var n := MeshInstance3D.new()
+    n.mesh=mesh
+    n.material_override=m
+    parent.add_child(n)
+    n.position=p
+    return n
+
+func tile_mesh(s: Vector3) -> BoxMesh:
+    var b := BoxMesh.new()
+    b.size=s
+    return b
+
+func _ready() -> void:
+    stretch=true
+    viewport3d=SubViewport.new()
+    viewport3d.size=Vector2i(640,480)
+    viewport3d.own_world_3d=true
+    viewport3d.render_target_update_mode=SubViewport.UPDATE_WHEN_VISIBLE
+    add_child(viewport3d)
+    world=Node3D.new()
+    viewport3d.add_child(world)
+    ground=Node3D.new()
+    world.add_child(ground)
+    dynamic=Node3D.new()
+    world.add_child(dynamic)
+    cyan=material(Color(0.13,0.73,0.94),true)
+    red=material(Color(0.94,0.25,0.12),true)
+    gold=material(Color(0.85,0.55,0.18),true)
+    dark=material(Color(0.11,0.16,0.24))
+    var env := Environment.new()
+    env.background_mode=Environment.BG_COLOR
+    env.background_color=Color(0.012,0.022,0.04)
+    env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR
+    env.ambient_light_color=Color(0.45,0.53,0.65)
+    env.ambient_light_energy=0.48
+    var e := WorldEnvironment.new()
+    e.environment=env
+    world.add_child(e)
+    var sun := DirectionalLight3D.new()
+    world.add_child(sun)
+    sun.rotation_degrees=Vector3(-53,-32,0)
+    sun.light_energy=1.5
+    camera=Camera3D.new()
+    camera.projection=Camera3D.PROJECTION_ORTHOGONAL
+    camera.far=150
+    world.add_child(camera)
+    camera.make_current()
+    var sel := CylinderMesh.new()
+    sel.top_radius=0.47
+    sel.bottom_radius=0.47
+    sel.height=0.04
+    selected_marker=mesh_at(world,sel,cyan,Vector3.ZERO)
+    selected_marker.hide()
+    for i in range(8):
+        var mark := mesh_at(world,sel,cyan,Vector3.ZERO)
+        mark.hide()
+        group_markers.append(mark)
+
+func position_for(p: Array) -> Vector3:
+    return Vector3(float(p[0])+0.5,0.0,float(p[1])+0.5)
+
+func rebuild_map(snapshot: Dictionary) -> void:
+    for child in ground.get_children():
+        ground.remove_child(child)
+        child.queue_free()
+    map_size=int(snapshot.get("size",24))
+    var center:=Vector3(float(map_size)*0.5,0,float(map_size)*0.5)
+    var soil_color:=Color(0.16,0.20,0.26)
+    var rock_color:=Color(0.11,0.16,0.24)
+    match str(snapshot.get("biome","training")):
+        "ice_ridges", "frozen_basin":
+            soil_color=Color(0.28,0.43,0.51)
+            rock_color=Color(0.45,0.68,0.79)
+        "basalt_plateau":
+            soil_color=Color(0.26,0.15,0.13)
+            rock_color=Color(0.40,0.25,0.20)
+        "dust_highlands":
+            soil_color=Color(0.38,0.27,0.16)
+            rock_color=Color(0.56,0.42,0.27)
+    var soil:=material(soil_color)
+    var rock:=material(rock_color)
+    mesh_at(ground,tile_mesh(Vector3(map_size,0.20,map_size)),soil,center-Vector3(0,0.12,0))
+    var line:=material(Color(0.23,0.30,0.36))
+    for i in range(map_size+1):
+        mesh_at(ground,tile_mesh(Vector3(map_size,0.008,0.015)),line,Vector3(center.x,0.001,i))
+        mesh_at(ground,tile_mesh(Vector3(0.015,0.008,map_size)),line,Vector3(i,0.001,center.z))
+    for p in snapshot.get("blocked",[]):
+        mesh_at(ground,tile_mesh(Vector3(0.88,0.62,0.88)),rock,position_for(p)+Vector3(0,0.31,0))
+    for p in snapshot.get("deposits",[]):
+        var crystal:=PrismMesh.new()
+        crystal.size=Vector3(0.58,0.73,0.58)
+        mesh_at(ground,crystal,gold,position_for(p)+Vector3(0,0.35,0))
+    if snapshot.has("objective"):
+        var plate:=CylinderMesh.new()
+        plate.top_radius=0.79
+        plate.bottom_radius=0.79
+        plate.height=0.08
+        mesh_at(ground,plate,cyan,position_for(snapshot["objective"]))
+    camera.position=center+Vector3(0,map_size*1.17,map_size*0.86)
+    camera.look_at(center)
+    camera.size=float(map_size)*1.12
+
+func new_entity(info: Dictionary) -> Node3D:
+    var root:=Node3D.new()
+    dynamic.add_child(root)
+    var kind:=str(info["kind"])
+    var team:=cyan if info["side"]=="human" else red
+    var base:=CylinderMesh.new()
+    base.top_radius=0.39
+    base.bottom_radius=0.39
+    base.height=0.045
+    mesh_at(root,base,team,Vector3(0,0.028,0))
+    if ASSETS.has(kind):
+        var packed: PackedScene=ASSETS[kind]
+        var model:=packed.instantiate() as Node3D
+        root.add_child(model)
+        model.scale=Vector3.ONE*0.23
+        model.position.y=0.18
+    else:
+        mesh_at(root,tile_mesh(Vector3(0.72,0.53,0.72)),dark,Vector3(0,0.30,0))
+        mesh_at(root,tile_mesh(Vector3(0.50,0.11,0.50)),team,Vector3(0,0.62,0))
+        var tag:=Label3D.new()
+        tag.text=kind.to_upper()
+        tag.billboard=BaseMaterial3D.BILLBOARD_ENABLED
+        tag.pixel_size=0.0038
+        tag.font_size=24
+        tag.position.y=0.96
+        root.add_child(tag)
+    return root
+
+func sync(snapshot: Dictionary, selected: String, group: Array = []) -> void:
+    if not is_instance_valid(world) or snapshot.is_empty():return
+    var key:=JSON.stringify([snapshot.get("size"),snapshot.get("blocked"),snapshot.get("deposits"),snapshot.get("objective"),snapshot.get("biome")])
+    if key!=map_key:
+        map_key=key
+        rebuild_map(snapshot)
+    var present: Dictionary={}
+    for info in snapshot.get("entities",[]):
+        var id_value:=str(info["id"])
+        present[id_value]=true
+        var node: Node3D
+        if nodes.has(id_value):node=nodes[id_value]
+        else:
+            node=new_entity(info)
+            nodes[id_value]=node
+        var destination:=position_for(info["pos"])
+        if node.position.distance_to(destination)>0.01 and node.position!=Vector3.ZERO:
+            if ASSETS.has(str(info["kind"])):node.rotation.y=atan2(node.position.x-destination.x,node.position.z-destination.z)
+        node.position=destination
+    for id_value in nodes.keys():
+        if not present.has(id_value):
+            nodes[id_value].queue_free()
+            nodes.erase(id_value)
+    if nodes.has(selected):
+        selected_marker.position=nodes[selected].position+Vector3(0,0.055,0)
+        selected_marker.show()
+    else:selected_marker.hide()
+    for i in range(group_markers.size()):
+        var mark: MeshInstance3D=group_markers[i]
+        if i<group.size() and nodes.has(group[i]):
+            mark.position=nodes[group[i]].position+Vector3(0,0.055,0)
+            mark.show()
+        else:mark.hide()
+
+func _gui_input(event: InputEvent) -> void:
+    if not is_instance_valid(camera) or map_size==0:return
+    var p:=Vector2.ZERO
+    if event is InputEventMouseButton and event.pressed and event.button_index==MOUSE_BUTTON_LEFT:p=event.position
+    elif event is InputEventScreenTouch and event.pressed:p=event.position
+    else:return
+    if size.x<=0 or size.y<=0:return
+    var vp_size:=Vector2(viewport3d.size)
+    var screen:=p*vp_size/size
+    var origin:=camera.project_ray_origin(screen)
+    var ray:=camera.project_ray_normal(screen)
+    if absf(ray.y)<0.00001:return
+    var distance:=-origin.y/ray.y
+    if distance<0:return
+    var hit:=origin+ray*distance
+    var cell:=Vector2i(floori(hit.x),floori(hit.z))
+    if cell.x>=0 and cell.y>=0 and cell.x<map_size and cell.y<map_size:
+        cell_clicked.emit(cell)
+        accept_event()
