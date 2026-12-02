@@ -1,0 +1,3 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PULSAR_TRAFFIC_SMOKE_OK {"fabricated_simulation_state":false,"live_flow":{"assist_preserves_orders":true,"auto_manual_gate":true,"distinct_group_arrivals":true,"group_hold":true,"last_live_tick":22,"new_group_order_clears_wait":true,"paid_base":185,"paid_scouts":2,"remaining_credits_after_purchase":15,"shared_rally_occupied":true,"stop_clears_wait":true,"waiting_ticks_observed":1},"numeric_geometry":{"capture_cells":12,"core_cells":4,"exact_2d_tiles":true,"exact_3d_tiles":true,"ground_cache_includes_geometry":true,"shared_core_center":true},"rendered_pixels_verified":false,"ruleset":6}

@@ -1,0 +1,18 @@
+test_ai_rejects_a_legal_footprint_that_seals_the_only_external_corridor (tests.test_rts_base_ai019.BaseStrategy019Tests.test_ai_rejects_a_legal_footprint_that_seals_the_only_external_corridor) ... ok
+test_assist_keeps_the_newborn_rally_order_and_spends_nothing (tests.test_rts_base_ai019.BaseStrategy019Tests.test_assist_keeps_the_newborn_rally_order_and_spends_nothing) ... ok
+test_assist_preserves_stop_hold_and_returning_loaded_jobs (tests.test_rts_base_ai019.BaseStrategy019Tests.test_assist_preserves_stop_hold_and_returning_loaded_jobs) ... ok
+test_auto_keeps_a_preexisting_factory_rally (tests.test_rts_base_ai019.BaseStrategy019Tests.test_auto_keeps_a_preexisting_factory_rally) ... ok
+test_candidates_respect_whole_footprints_and_keep_deposits_clear (tests.test_rts_base_ai019.BaseStrategy019Tests.test_candidates_respect_whole_footprints_and_keep_deposits_clear) ... ok
+test_hidden_buildings_and_enemy_plans_do_not_change_base_decisions (tests.test_rts_base_ai019.BaseStrategy019Tests.test_hidden_buildings_and_enemy_plans_do_not_change_base_decisions) ... ok
+test_idle_assistance_uses_visible_enemy_footprint_for_firing_reach (tests.test_rts_base_ai019.BaseStrategy019Tests.test_idle_assistance_uses_visible_enemy_footprint_for_firing_reach) ... ok
+test_loaded_assistance_can_use_a_refinery_far_edge (tests.test_rts_base_ai019.BaseStrategy019Tests.test_loaded_assistance_can_use_a_refinery_far_edge) ... ok
+test_manual_zero_budget_and_invalid_inputs_do_not_mutate_state (tests.test_rts_base_ai019.BaseStrategy019Tests.test_manual_zero_budget_and_invalid_inputs_do_not_mutate_state) ... ok
+test_paid_auto_builds_working_bases_and_delivers_on_both_biomes (tests.test_rts_base_ai019.BaseStrategy019Tests.test_paid_auto_builds_working_bases_and_delivers_on_both_biomes) ... ok
+test_published_v1_to_v4_histories_and_both_views_stay_exact (tests.test_rts_base_ai019.BaseStrategy019Tests.test_published_v1_to_v4_histories_and_both_views_stay_exact) ... ok
+test_rally_is_an_ordinary_command_and_shares_the_purchase_budget (tests.test_rts_base_ai019.BaseStrategy019Tests.test_rally_is_an_ordinary_command_and_shares_the_purchase_budget) ... ok
+test_v5_objective_guard_keeps_the_v4_hold_policy (tests.test_rts_base_ai019.BaseStrategy019Tests.test_v5_objective_guard_keeps_the_v4_hold_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 3.541s
+
+OK

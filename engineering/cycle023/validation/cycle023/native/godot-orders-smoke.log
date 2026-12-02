@@ -1,0 +1,3 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PULSAR_ORDERS_SMOKE_OK {"assist_preserves_orders":true,"auto_manual_gate":true,"destination_hold":true,"draw_projection_only":true,"group_attack_move":true,"group_stop_hold":true,"hold_interrupts_route":true,"last_live_tick":31,"legacy_fallback":true,"mixed_group_gate":true,"own_order_panel":true,"ruleset":4,"single_attack_move":true,"stop_hold_preserve_cargo":true,"view_toggle":true}
