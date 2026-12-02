@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.godot/
+frontier*.db
+*.db-shm
+*.db-wal

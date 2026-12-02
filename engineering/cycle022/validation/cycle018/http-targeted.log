@@ -1,0 +1,13 @@
+test_group_http_orders_keep_selection_intent_and_distinct_destinations (tests.test_rts_preview018.TacticalPreview018Tests.test_group_http_orders_keep_selection_intent_and_distinct_destinations) ... ok
+test_http_draw_is_terminal_after_simultaneous_headquarters_loss (tests.test_rts_preview018.TacticalPreview018Tests.test_http_draw_is_terminal_after_simultaneous_headquarters_loss) ... ok
+test_http_orders_are_only_projected_for_owned_mobile_units (tests.test_rts_preview018.TacticalPreview018Tests.test_http_orders_are_only_projected_for_owned_mobile_units) ... ok
+test_http_rejects_client_targets_state_and_extra_fields (tests.test_rts_preview018.TacticalPreview018Tests.test_http_rejects_client_targets_state_and_extra_fields) ... ok
+test_legacy_http_keeps_old_projection_and_rejects_new_orders (tests.test_rts_preview018.TacticalPreview018Tests.test_legacy_http_keeps_old_projection_and_rejects_new_orders) ... ok
+test_loaded_harvester_stop_and_hold_keep_cargo_until_return (tests.test_rts_preview018.TacticalPreview018Tests.test_loaded_harvester_stop_and_hold_keep_cargo_until_return) ... ok
+test_paid_unit_http_stop_hold_attack_move_and_assistance (tests.test_rts_preview018.TacticalPreview018Tests.test_paid_unit_http_stop_hold_attack_move_and_assistance) ... ok
+test_persistent_http_retry_and_resume_preserve_hold_and_stop (tests.test_rts_preview018.TacticalPreview018Tests.test_persistent_http_retry_and_resume_preserve_hold_and_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 4.993s
+
+OK

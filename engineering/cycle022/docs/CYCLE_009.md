@@ -1,0 +1,14 @@
+# Cycle 009 — sparse living galaxy and colony development
+
+## Owner direction and implementation
+Reduce AI settlement proliferation, keeping meaningful PvE. Conservative prototype defaults: two colonies per scientist, merchant or guardian, three for expansionists; total AI cap = 2 × number of registered androids, including homes. The normal 12-AI galaxy has a 24-colony budget, not 96. One AI founding per world tick, minimum 12 logical ticks since the last founding or expansion; founding costs 160 abstract ore. The first 300 systems and 100 human slots are unchanged. Existing colonies above the new caps are retained and further expansion blocked. No actual AI attack on other owned colonies is implemented, so this is a limit on settlement, not a fully general conquest mechanic. There is no physical travel check yet.
+
+AI upgrades owned colonies to a maximum level of three, with ore costs 70 / 120 / 170. Each level adds one ore per tick for its current owner. Infrastructure rows are bound to galaxy and body rather than owner. Atomic settlement retains them after a win; no upgrades to a contested site. Humans have a trusted owner-checked, idempotent `upgrade_colony` operation with server-defined costs; the known-site overview includes the level. It is not exposed as a network RPC or integrated into Godot yet. Active, unexpired human founding offers temporarily reserve free sites from AI expansion. All modifications are additive to existing laboratory schema; no production migration.
+
+## Verification
+`python -m unittest discover -s tests -v`: 256/256 tests, including ten new regression tests. `python -m tools.benchmark_colonies` runs the deterministic fixed-seed scenario to 360 logical ticks. Same test inputs for old cycle 008 and new cycle 009: 300 systems, 12 androids, 1 human, 100 protected system indices. Both begin with 12 AI colonies. Tick 60: 53 old vs 16 new; tick 360: 96 old vs 24 new. No protected settlements taken by AI. At tick 360, 22 of 24 AI colonies improved; summed infrastructure levels 64; summed tech levels 127 and fleet counts 105. These are synthetic metrics, not live balance guarantees. See `cycle009-balance.json` for both trajectories. The previous report's 55 used a different galaxy ID, so the new controlled comparison reruns the baseline.
+
+## Next engineering gates
+- Balance AI personalities and military pressure in sparse worlds; global quota must also constrain any future AI-to-AI conquest and merged regions. Retain territorial histories, do not silently delete holdings. Consider exploration stations that don't occupy a colony slot, with explicit separate resource budgets.
+- Integrate player colony upgrade interface and costs with original Godot HUD. Actual source, server and engine build are still missing. Prototype prices and logical ticks need game-economy tuning.
+- Validate actual persistence / regional migration before deployment. No live service or paid infrastructure introduced.

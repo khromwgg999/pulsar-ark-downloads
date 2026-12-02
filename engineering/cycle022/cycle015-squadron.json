@@ -1,0 +1,623 @@
+{
+  "cycle": 15,
+  "squadron_switch": {
+    "initial": {
+      "battle": {
+        "active_ships": 3,
+        "enemy_hp": 96,
+        "enemy_max_hp": 96,
+        "fleet": "ark-demo",
+        "fleet_hull_hp": 300,
+        "fleet_hull_max_hp": 300,
+        "heat_limit": 80,
+        "hull_hp": 100,
+        "hull_max_hp": 100,
+        "id": "space-4d4379a95d7536ee64131b5f8dec6520",
+        "kind": "ion_cloud",
+        "revision": 0,
+        "reward": 0,
+        "rules_version": 2,
+        "shield": 0,
+        "ships": [
+          {
+            "damage": 0,
+            "disabled": false,
+            "flagship": true,
+            "heat_limit": 80,
+            "hp": 100,
+            "hull": "ark-scout",
+            "id": "flagship-26e9446d67a12a8fe707951cf97f3eec",
+            "max_hp": 100,
+            "shield": 0,
+            "stance": "ready",
+            "temperature": 0
+          },
+          {
+            "damage": 0,
+            "disabled": false,
+            "flagship": false,
+            "heat_limit": 80,
+            "hp": 100,
+            "hull": "ark-scout",
+            "id": "escort-2eeaa5fa2bd23d3e41065230e683ebf7",
+            "max_hp": 100,
+            "shield": 0,
+            "stance": "ready",
+            "temperature": 0
+          },
+          {
+            "damage": 0,
+            "disabled": false,
+            "flagship": false,
+            "heat_limit": 80,
+            "hp": 100,
+            "hull": "ark-scout",
+            "id": "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42",
+            "max_hp": 100,
+            "shield": 0,
+            "stance": "ready",
+            "temperature": 0
+          }
+        ],
+        "state": "active",
+        "system": "s1-b0ea13b6da9336b6dbfaa0ef",
+        "target": null,
+        "temperature": 0
+      },
+      "ship": {
+        "condition": {
+          "hp": 100,
+          "max_hp": 100,
+          "temperature": 0,
+          "revision": 0
+        },
+        "fleet": "ark-demo",
+        "hull": "ark-scout",
+        "slots": [
+          "core-I",
+          "drive-I",
+          "radiator-I",
+          "pulse",
+          "shield"
+        ],
+        "revision": 1,
+        "power_generation": 45,
+        "power_consumption": 33,
+        "offline_slots": [
+          4
+        ],
+        "heat_after_test_tick": 2
+      },
+      "roster": {
+        "fleet": "ark-demo",
+        "revision": 2,
+        "max_ships": 8,
+        "ships": [
+          {
+            "id": "flagship-26e9446d67a12a8fe707951cf97f3eec",
+            "hull": "ark-scout",
+            "slots": [
+              "core-I",
+              "drive-I",
+              "radiator-I",
+              "pulse",
+              "shield"
+            ],
+            "flagship": true,
+            "fitting_revision": 1,
+            "condition": {
+              "hp": 100,
+              "max_hp": 100,
+              "temperature": 0,
+              "revision": 0
+            },
+            "power_generation": 45,
+            "power_consumption": 33,
+            "offline_slots": [
+              4
+            ]
+          },
+          {
+            "id": "escort-2eeaa5fa2bd23d3e41065230e683ebf7",
+            "hull": "ark-scout",
+            "slots": [
+              "core-I",
+              "drive-I",
+              "radiator-I",
+              "pulse",
+              "shield"
+            ],
+            "flagship": false,
+            "fitting_revision": 1,
+            "condition": {
+              "hp": 100,
+              "max_hp": 100,
+              "temperature": 0,
+              "revision": 0
+            },
+            "power_generation": 45,
+            "power_consumption": 33,
+            "offline_slots": [
+              4
+            ]
+          },
+          {
+            "id": "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42",
+            "hull": "ark-scout",
+            "slots": [
+              "core-I",
+              "drive-I",
+              "radiator-I",
+              "pulse",
+              "shield"
+            ],
+            "flagship": false,
+            "fitting_revision": 1,
+            "condition": {
+              "hp": 100,
+              "max_hp": 100,
+              "temperature": 0,
+              "revision": 0
+            },
+            "power_generation": 45,
+            "power_consumption": 33,
+            "offline_slots": [
+              4
+            ]
+          }
+        ]
+      },
+      "credits": 800
+    },
+    "manual_selected": {
+      "active_ships": 3,
+      "enemy_hp": 80,
+      "enemy_max_hp": 96,
+      "fleet": "ark-demo",
+      "fleet_hull_hp": 293,
+      "fleet_hull_max_hp": 300,
+      "heat_limit": 80,
+      "hull_hp": 100,
+      "hull_max_hp": 100,
+      "id": "space-4d4379a95d7536ee64131b5f8dec6520",
+      "kind": "ion_cloud",
+      "revision": 1,
+      "reward": 0,
+      "rules_version": 2,
+      "shield": 8,
+      "ships": [
+        {
+          "damage": 0,
+          "disabled": false,
+          "flagship": true,
+          "heat_limit": 80,
+          "hp": 100,
+          "hull": "ark-scout",
+          "id": "flagship-26e9446d67a12a8fe707951cf97f3eec",
+          "max_hp": 100,
+          "shield": 8,
+          "stance": "guard",
+          "temperature": 5
+        },
+        {
+          "damage": 16,
+          "disabled": false,
+          "flagship": false,
+          "heat_limit": 80,
+          "hp": 100,
+          "hull": "ark-scout",
+          "id": "escort-2eeaa5fa2bd23d3e41065230e683ebf7",
+          "max_hp": 100,
+          "shield": 0,
+          "stance": "attack",
+          "temperature": 2
+        },
+        {
+          "damage": 0,
+          "disabled": false,
+          "flagship": false,
+          "heat_limit": 80,
+          "hp": 93,
+          "hull": "ark-scout",
+          "id": "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42",
+          "max_hp": 100,
+          "shield": 0,
+          "stance": "guard",
+          "temperature": 5
+        }
+      ],
+      "state": "active",
+      "system": "s1-b0ea13b6da9336b6dbfaa0ef",
+      "target": "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42",
+      "temperature": 5
+    },
+    "automatic": {
+      "battle": {
+        "id": "space-4d4379a95d7536ee64131b5f8dec6520",
+        "fleet": "ark-demo",
+        "system": "s1-b0ea13b6da9336b6dbfaa0ef",
+        "kind": "ion_cloud",
+        "rules_version": 2,
+        "state": "active",
+        "revision": 2,
+        "enemy_hp": 48,
+        "enemy_max_hp": 96,
+        "hull_hp": 100,
+        "hull_max_hp": 100,
+        "shield": 1,
+        "temperature": 10,
+        "heat_limit": 80,
+        "reward": 0,
+        "fleet_hull_hp": 293,
+        "fleet_hull_max_hp": 300,
+        "active_ships": 3,
+        "ships": [
+          {
+            "id": "flagship-26e9446d67a12a8fe707951cf97f3eec",
+            "hp": 100,
+            "temperature": 10,
+            "shield": 1,
+            "stance": "guard",
+            "damage": 0,
+            "disabled": false,
+            "hull": "ark-scout",
+            "flagship": true,
+            "max_hp": 100,
+            "heat_limit": 80
+          },
+          {
+            "id": "escort-2eeaa5fa2bd23d3e41065230e683ebf7",
+            "hp": 100,
+            "temperature": 4,
+            "shield": 0,
+            "stance": "attack",
+            "damage": 16,
+            "disabled": false,
+            "hull": "ark-scout",
+            "flagship": false,
+            "max_hp": 100,
+            "heat_limit": 80
+          },
+          {
+            "id": "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42",
+            "hp": 93,
+            "temperature": 7,
+            "shield": 0,
+            "stance": "attack",
+            "damage": 16,
+            "disabled": false,
+            "hull": "ark-scout",
+            "flagship": false,
+            "max_hp": 100,
+            "heat_limit": 80
+          }
+        ],
+        "target": "flagship-26e9446d67a12a8fe707951cf97f3eec"
+      },
+      "policy": "balanced",
+      "steps": [
+        {
+          "stance": "attack",
+          "revision": 2,
+          "enemy_hp": 48,
+          "hull_hp": 100,
+          "shield": 1,
+          "temperature": 10,
+          "state": "active",
+          "orders": {
+            "flagship-26e9446d67a12a8fe707951cf97f3eec": "guard",
+            "escort-2eeaa5fa2bd23d3e41065230e683ebf7": "attack",
+            "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42": "attack"
+          },
+          "reasons": {
+            "flagship-26e9446d67a12a8fe707951cf97f3eec": "shield_screen",
+            "escort-2eeaa5fa2bd23d3e41065230e683ebf7": "focused_fire",
+            "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42": "focused_fire"
+          },
+          "target": "flagship-26e9446d67a12a8fe707951cf97f3eec",
+          "fleet_hull_hp": 293,
+          "active_ships": 3
+        }
+      ]
+    },
+    "manual_finish": {
+      "active_ships": 3,
+      "enemy_hp": 0,
+      "enemy_max_hp": 96,
+      "fleet": "ark-demo",
+      "fleet_hull_hp": 293,
+      "fleet_hull_max_hp": 300,
+      "heat_limit": 80,
+      "hull_hp": 100,
+      "hull_max_hp": 100,
+      "id": "space-4d4379a95d7536ee64131b5f8dec6520",
+      "kind": "ion_cloud",
+      "revision": 3,
+      "reward": 90,
+      "rules_version": 2,
+      "shield": 1,
+      "ships": [
+        {
+          "damage": 16,
+          "disabled": false,
+          "flagship": true,
+          "heat_limit": 80,
+          "hp": 100,
+          "hull": "ark-scout",
+          "id": "flagship-26e9446d67a12a8fe707951cf97f3eec",
+          "max_hp": 100,
+          "shield": 1,
+          "stance": "attack",
+          "temperature": 12
+        },
+        {
+          "damage": 16,
+          "disabled": false,
+          "flagship": false,
+          "heat_limit": 80,
+          "hp": 100,
+          "hull": "ark-scout",
+          "id": "escort-2eeaa5fa2bd23d3e41065230e683ebf7",
+          "max_hp": 100,
+          "shield": 0,
+          "stance": "attack",
+          "temperature": 6
+        },
+        {
+          "damage": 16,
+          "disabled": false,
+          "flagship": false,
+          "heat_limit": 80,
+          "hp": 93,
+          "hull": "ark-scout",
+          "id": "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42",
+          "max_hp": 100,
+          "shield": 0,
+          "stance": "attack",
+          "temperature": 9
+        }
+      ],
+      "state": "won",
+      "system": "s1-b0ea13b6da9336b6dbfaa0ef",
+      "target": null,
+      "temperature": 12
+    },
+    "reward_credits": 90,
+    "repair": {
+      "fleet": "ark-demo",
+      "ship": {
+        "id": "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42",
+        "hull": "ark-scout",
+        "slots": [
+          "core-I",
+          "drive-I",
+          "radiator-I",
+          "pulse",
+          "shield"
+        ],
+        "flagship": false,
+        "fitting_revision": 1,
+        "condition": {
+          "hp": 100,
+          "max_hp": 100,
+          "temperature": 0,
+          "revision": 4
+        },
+        "power_generation": 45,
+        "power_consumption": 33,
+        "offline_slots": [
+          4
+        ]
+      },
+      "cost": 14
+    },
+    "frozen_history_preserved": true
+  },
+  "manual_auto_equivalence": {
+    "battle_equal": true,
+    "roster_equal": true,
+    "credits_equal": true,
+    "trace": [
+      {
+        "stance": "attack",
+        "revision": 1,
+        "enemy_hp": 48,
+        "hull_hp": 100,
+        "shield": 0,
+        "temperature": 2,
+        "state": "active",
+        "orders": {
+          "flagship-26e9446d67a12a8fe707951cf97f3eec": "attack",
+          "escort-2eeaa5fa2bd23d3e41065230e683ebf7": "attack",
+          "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42": "attack"
+        },
+        "reasons": {
+          "flagship-26e9446d67a12a8fe707951cf97f3eec": "focused_fire",
+          "escort-2eeaa5fa2bd23d3e41065230e683ebf7": "focused_fire",
+          "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42": "focused_fire"
+        },
+        "target": "escort-2eeaa5fa2bd23d3e41065230e683ebf7",
+        "fleet_hull_hp": 285,
+        "active_ships": 3
+      },
+      {
+        "stance": "attack",
+        "revision": 2,
+        "enemy_hp": 0,
+        "hull_hp": 100,
+        "shield": 0,
+        "temperature": 4,
+        "state": "won",
+        "orders": {
+          "flagship-26e9446d67a12a8fe707951cf97f3eec": "attack",
+          "escort-2eeaa5fa2bd23d3e41065230e683ebf7": "attack",
+          "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42": "attack"
+        },
+        "reasons": {
+          "flagship-26e9446d67a12a8fe707951cf97f3eec": "finishing_volley",
+          "escort-2eeaa5fa2bd23d3e41065230e683ebf7": "finishing_volley",
+          "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42": "finishing_volley"
+        },
+        "target": null,
+        "fleet_hull_hp": 285,
+        "active_ships": 3
+      }
+    ],
+    "result": {
+      "id": "space-4d4379a95d7536ee64131b5f8dec6520",
+      "fleet": "ark-demo",
+      "system": "s1-b0ea13b6da9336b6dbfaa0ef",
+      "kind": "ion_cloud",
+      "rules_version": 2,
+      "state": "won",
+      "revision": 2,
+      "enemy_hp": 0,
+      "enemy_max_hp": 96,
+      "hull_hp": 100,
+      "hull_max_hp": 100,
+      "shield": 0,
+      "temperature": 4,
+      "heat_limit": 80,
+      "reward": 90,
+      "fleet_hull_hp": 285,
+      "fleet_hull_max_hp": 300,
+      "active_ships": 3,
+      "ships": [
+        {
+          "id": "flagship-26e9446d67a12a8fe707951cf97f3eec",
+          "hp": 100,
+          "temperature": 4,
+          "shield": 0,
+          "stance": "attack",
+          "damage": 16,
+          "disabled": false,
+          "hull": "ark-scout",
+          "flagship": true,
+          "max_hp": 100,
+          "heat_limit": 80
+        },
+        {
+          "id": "escort-2eeaa5fa2bd23d3e41065230e683ebf7",
+          "hp": 85,
+          "temperature": 4,
+          "shield": 0,
+          "stance": "attack",
+          "damage": 16,
+          "disabled": false,
+          "hull": "ark-scout",
+          "flagship": false,
+          "max_hp": 100,
+          "heat_limit": 80
+        },
+        {
+          "id": "escort-a00742d7a9650ea8bd9d5dfe2e8f4b42",
+          "hp": 100,
+          "temperature": 4,
+          "shield": 0,
+          "stance": "attack",
+          "damage": 16,
+          "disabled": false,
+          "hull": "ark-scout",
+          "flagship": false,
+          "max_hp": 100,
+          "heat_limit": 80
+        }
+      ],
+      "target": null
+    }
+  },
+  "persistent_rts": {
+    "biome": "ice_ridges",
+    "ticks": 81,
+    "outcome": "won",
+    "new_owner_is_player": true,
+    "credits": 2
+  },
+  "rts_matches": [
+    {
+      "kind": "rocky",
+      "seed": 0,
+      "biome": "basalt_plateau",
+      "winner": "human",
+      "ticks": 67,
+      "player_credits": 30,
+      "cycle014_winner": "human",
+      "cycle014_ticks": 67
+    },
+    {
+      "kind": "rocky",
+      "seed": 1,
+      "biome": "basalt_plateau",
+      "winner": "human",
+      "ticks": 108,
+      "player_credits": 9,
+      "cycle014_winner": "human",
+      "cycle014_ticks": 107
+    },
+    {
+      "kind": "rocky",
+      "seed": 2,
+      "biome": "dust_highlands",
+      "winner": "human",
+      "ticks": 100,
+      "player_credits": 4,
+      "cycle014_winner": "human",
+      "cycle014_ticks": 100
+    },
+    {
+      "kind": "rocky",
+      "seed": 3,
+      "biome": "basalt_plateau",
+      "winner": "android",
+      "ticks": 36,
+      "player_credits": 15,
+      "cycle014_winner": "android",
+      "cycle014_ticks": 36
+    },
+    {
+      "kind": "ice",
+      "seed": 0,
+      "biome": "ice_ridges",
+      "winner": "human",
+      "ticks": 108,
+      "player_credits": 1,
+      "cycle014_winner": "human",
+      "cycle014_ticks": 107
+    },
+    {
+      "kind": "ice",
+      "seed": 1,
+      "biome": "frozen_basin",
+      "winner": "human",
+      "ticks": 98,
+      "player_credits": 2,
+      "cycle014_winner": "android",
+      "cycle014_ticks": 88
+    },
+    {
+      "kind": "ice",
+      "seed": 2,
+      "biome": "ice_ridges",
+      "winner": "android",
+      "ticks": 36,
+      "player_credits": 15,
+      "cycle014_winner": "android",
+      "cycle014_ticks": 36
+    },
+    {
+      "kind": "ice",
+      "seed": 3,
+      "biome": "ice_ridges",
+      "winner": "human",
+      "ticks": 105,
+      "player_credits": 8,
+      "cycle014_winner": "human",
+      "cycle014_ticks": 105
+    }
+  ],
+  "outcomes": {
+    "human": 6,
+    "android": 2
+  },
+  "scope": "Deterministic laboratory fixtures, same eight RTS map IDs/opponent as cycle014; not a player win-rate study."
+}
