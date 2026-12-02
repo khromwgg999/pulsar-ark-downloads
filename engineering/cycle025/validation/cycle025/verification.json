@@ -1,0 +1,54 @@
+{
+  "cycle": 25,
+  "base_commit": "5c08becdcd9f59876a85e90c87c99d3d037bb933",
+  "status": "passed",
+  "python": {
+    "tests": 883,
+    "returncode": 0,
+    "runner_seconds": 98.183,
+    "source_unchanged": true
+  },
+  "native": {
+    "version": "4.7.2.stable.official.ed1daf0bf",
+    "stages": 16,
+    "http_scenarios": 10,
+    "scripts": 13,
+    "shader_resources": 12,
+    "scenes": 6,
+    "new_checks": {
+      "gestures": 23,
+      "selection": 32,
+      "presentation": 31,
+      "live_controls": 37
+    }
+  },
+  "source_evidence": {
+    "source_sha256": {
+      "count": 121,
+      "matches": true
+    },
+    "harness_sha256": {
+      "count": 18,
+      "matches": true
+    },
+    "python_sha256": {
+      "count": 55,
+      "matches": true
+    }
+  },
+  "preserved_authoritative_files": 56,
+  "preserved_art_scene_files": 108,
+  "master_prompt_sha256": "4791dd960fe1d8d0d8c12354b4eeae4e9c775a0ab4ba1dcaafc5c974931219cb",
+  "not_verified": [
+    "Godot rendered pixels or GPU shader compilation",
+    "Android build or device performance",
+    "100 real clients",
+    "integration into original released game"
+  ],
+  "evidence": {
+    "native": "native/godot-validation025.json",
+    "python": "full-python.json",
+    "compatibility": "a10-compatibility.json",
+    "microbenchmark": "motion-benchmark/results.json"
+  }
+}

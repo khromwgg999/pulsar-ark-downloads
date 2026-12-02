@@ -1,0 +1,8 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PULSAR_CONTROLS_HTTP_OK {"accepted_feedback":true,"actual_scheduler_movement":true,"canceled_touch_post":false,"checks":37,"far_coordinate_group_command":true,"paid_army":false,"prepared_units":3,"real_server_rejection":true,"received_motion_presented":true,"rendered_pixels_verified":false,"saved_group_retained":true,"static_cache_retained":true}
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] run (res://controls_http_smoke.gd:41)

@@ -1,0 +1,34 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+CHECK_SCRIPT res://addons/pulsarark_visuals/army_selection.gd
+CHECK_SCRIPT res://addons/pulsarark_visuals/unit_motion.gd
+CHECK_SCRIPT res://addons/pulsarark_visuals/order_feedback.gd
+CHECK_SCRIPT res://addons/pulsarark_visuals/order_visuals.gd
+CHECK_SCRIPT res://addons/pulsarark_visuals/celestial_gallery.gd
+CHECK_SCRIPT res://addons/pulsarark_visuals/galaxy_preview.gd
+CHECK_SCRIPT res://addons/pulsarark_visuals/operation_preview.gd
+CHECK_SCRIPT res://addons/pulsarark_visuals/space_combat_preview.gd
+CHECK_SCRIPT res://addons/pulsarark_visuals/station_gallery.gd
+CHECK_SCRIPT res://addons/pulsarark_visuals/tactical_view.gd
+CHECK_SCRIPT res://addons/pulsarark_visuals/terrain_view.gd
+CHECK_SCRIPT res://addons/pulsarark_visuals/world_minimap.gd
+CHECK_SCRIPT res://addons/pulsarark_visuals/visual_preview.gd
+CHECK_SHADER res://addons/pulsarark_visuals/accretion_disc.gdshader
+CHECK_SHADER res://addons/pulsarark_visuals/atmosphere_rim.gdshader
+CHECK_SHADER res://addons/pulsarark_visuals/celestial_terrain.gdshader
+CHECK_SHADER res://addons/pulsarark_visuals/gas_bands.gdshader
+CHECK_SHADER res://addons/pulsarark_visuals/nebula_layers.gdshader
+CHECK_SHADER res://addons/pulsarark_visuals/planet_surface.gdshader
+CHECK_SHADER res://addons/pulsarark_visuals/planetary_ring.gdshader
+CHECK_SHADER res://addons/pulsarark_visuals/pulsar_surface.gdshader
+CHECK_SHADER res://addons/pulsarark_visuals/stellar_plasma.gdshader
+CHECK_SHADER res://addons/pulsarark_visuals/shaders/ground_surface.gdshader
+CHECK_SHADER res://addons/pulsarark_visuals/shaders/liquid_surface.gdshader
+CHECK_SHADER res://addons/pulsarark_visuals/shaders/foliage_wind.gdshader
+CHECK_SCENE res://addons/pulsarark_visuals/celestial_gallery.tscn
+CHECK_SCENE res://addons/pulsarark_visuals/galaxy_preview.tscn
+CHECK_SCENE res://addons/pulsarark_visuals/operation_preview.tscn
+CHECK_SCENE res://addons/pulsarark_visuals/space_combat_preview.tscn
+CHECK_SCENE res://addons/pulsarark_visuals/station_gallery.tscn
+CHECK_SCENE res://addons/pulsarark_visuals/visual_preview.tscn
+PULSAR_ALL_ADDON_LOAD_OK {"scenes":6,"scripts":13,"shader_resources":12}

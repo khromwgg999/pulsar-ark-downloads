@@ -1,0 +1,30 @@
+{
+  "base": "5c08becdcd9f59876a85e90c87c99d3d037bb933",
+  "changed": [
+    "AGENTS.md",
+    "README.md",
+    "docs/BLOCKERS.md",
+    "godot_addon/pulsarark_visuals/operation_preview.gd",
+    "godot_addon/pulsarark_visuals/tactical_view.gd",
+    "godot_addon/pulsarark_visuals/world_minimap.gd",
+    "tools/godot_validation/recon_smoke.gd",
+    "tools/godot_validation/validate_addon.gd",
+    "tools/validate_godot_preview.py"
+  ],
+  "added": [
+    "docs/CONTROL_CONTRACT_025.md",
+    "docs/CYCLE_025.md",
+    "docs/RESEARCH_025.md",
+    "godot_addon/pulsarark_visuals/army_selection.gd",
+    "godot_addon/pulsarark_visuals/order_feedback.gd",
+    "godot_addon/pulsarark_visuals/order_visuals.gd",
+    "godot_addon/pulsarark_visuals/unit_motion.gd",
+    "tools/godot_validation/controls_http_smoke.gd",
+    "tools/godot_validation/controls_selection_spy.gd",
+    "tools/godot_validation/gestures_control_smoke.gd",
+    "tools/godot_validation/presentation_control_smoke.gd",
+    "tools/godot_validation/selection_control_smoke.gd"
+  ],
+  "removed": [],
+  "historical_packages_modified": false
+}

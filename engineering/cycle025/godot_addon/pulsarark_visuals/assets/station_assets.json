@@ -1,0 +1,27 @@
+{
+  "origin": "original procedural reference meshes",
+  "limitations": [
+    "proxy art, no authored UV atlas",
+    "Godot import and mobile performance unverified"
+  ],
+  "assets": [
+    {
+      "file": "pa_station_observatory.glb",
+      "triangles": 1320,
+      "materials": 4,
+      "bytes": 33908
+    },
+    {
+      "file": "pa_station_logistics_hub.glb",
+      "triangles": 920,
+      "materials": 4,
+      "bytes": 21680
+    },
+    {
+      "file": "pa_station_shipyard.glb",
+      "triangles": 456,
+      "materials": 4,
+      "bytes": 12992
+    }
+  ]
+}

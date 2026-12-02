@@ -1,0 +1,5 @@
+{
+  "source_sha256": "818d974da89a47b3d4a58c2298983a0d8c1870e1495c6b6517af4ede786b4274",
+  "comparison": "Scratch-only alternative skips settled _apply after node validity/ID checks; no repository edits.",
+  "scope": "Synthetic Node3D motion helper CPU, not rendered FPS/Android/full scene/network."
+}

@@ -1,0 +1,89 @@
+{
+  "engine": {
+    "build": "official",
+    "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+    "hex": 263938,
+    "major": 4,
+    "minor": 7,
+    "patch": 2,
+    "status": "stable",
+    "string": "4.7.2-stable (official)",
+    "timestamp": 0
+  },
+  "results": [
+    {
+      "original": {
+        "median_us_per_advance": 251.697,
+        "positions_intact": true,
+        "sample_count": 5,
+        "settled_frames_per_sample": 1000,
+        "sorted_samples_us": [
+          237.814,
+          243.323,
+          251.697,
+          265.516,
+          271.372
+        ],
+        "units": 128
+      },
+      "skip_settled": {
+        "median_us_per_advance": 98.663,
+        "positions_intact": true,
+        "sample_count": 5,
+        "settled_frames_per_sample": 1000,
+        "sorted_samples_us": [
+          97.254,
+          97.503,
+          98.663,
+          99.013,
+          152.669
+        ],
+        "units": 128
+      }
+    },
+    {
+      "original": {
+        "median_us_per_advance": 1024.967,
+        "positions_intact": true,
+        "sample_count": 5,
+        "settled_frames_per_sample": 1000,
+        "sorted_samples_us": [
+          989.125,
+          993.092,
+          1024.967,
+          1033.23,
+          1042.43
+        ],
+        "units": 512
+      },
+      "skip_settled": {
+        "median_us_per_advance": 411.523,
+        "positions_intact": true,
+        "sample_count": 5,
+        "settled_frames_per_sample": 1000,
+        "sorted_samples_us": [
+          388.625,
+          403.187,
+          411.523,
+          427.447,
+          483.231
+        ],
+        "units": 512
+      }
+    }
+  ],
+  "scope": "Synthetic Node3D helper CPU only; no actual rendering, full scene, Android or network.",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "os": "Linux",
+  "sources": {
+    "original_motion.gd": "818d974da89a47b3d4a58c2298983a0d8c1870e1495c6b6517af4ede786b4274",
+    "skip_motion.gd": "2a97a7632151265ac8a30e6896cb646cd455246a0c25d90a0d81c0bfd104acf4",
+    "bench.gd": "bd56e9846e901330ccf87848ebf16fd86f61966aef1229b6cea0c9f19be255c6"
+  },
+  "skip_candidate_helper_checks": {
+    "count": 28,
+    "failures": [],
+    "log": "check-skip.log"
+  },
+  "repository_edits": false
+}

@@ -1,0 +1,312 @@
+{
+  "scope": "Read-only byte comparison of authoritative Python module tree and 3 existing HTTP preview adapters. This is not an execution/balance/network/Android check.",
+  "baseline_commit": "5c08becdcd9f59876a85e90c87c99d3d037bb933",
+  "baseline_package": "cycle024",
+  "current_package": "cycle025",
+  "backend_file_count": 56,
+  "backend_all_equal": true,
+  "backend_files": [
+    {
+      "path": "pulsarark_lab/__init__.py",
+      "sha256": "c18163685b54949a4aa7a39f6336f2b69df3fccad3699bdeba1f8d60fb839a1c",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/android_policy.py",
+      "sha256": "55fc5b5ad9cb91eb20c7c3f34ae9453a16b1ce75daa3f5188893195f3927ce31",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/battle_state.py",
+      "sha256": "facb432c4b2ba24ad1532ad76513a6a33f9a7a16c3006025e02de7df785cd2b5",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/body_materials.py",
+      "sha256": "88e7006299adc1774d6862d8cbb36f3c292f7adc04578d9101aceceec9cfcf2a",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/celestial_profiles.py",
+      "sha256": "e93086420e2fdef4c8ba105e29501214be19705df86d1713106eb24a1849cdf6",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/colony_specialization.py",
+      "sha256": "f4e685036c8d6af70fb7dd36b0e91c6c9518e9270d275d81aee3c6fb6650d1ab",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/coordinates.py",
+      "sha256": "afe44e963608d2b39ae9301dec1019df070d93e2b16f48ba9baf2f46b32ca351",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/diplomacy.py",
+      "sha256": "f6195ee869a033e654419f391e7e484d5d04bf57ed1aa56a18a56d5f3aab803c",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/economy.py",
+      "sha256": "f8aceaad054a541ea6d1d92411718590be70f837e5881f307a3aca88c610d89f",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/expeditions.py",
+      "sha256": "e74695e7ba94685ea30d507d32c4ab097c6261a78cf387c2e815789fbeb53d87",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/exploration.py",
+      "sha256": "71f30d0c090933061ee8231f04a5634684bc3697e632e0e57b4ae9719aa406fe",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/fleet.py",
+      "sha256": "324caa6da9a76acc76540c2427c2ce97fa9f3c89f0a87387bbef83b31f3481bf",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/fleet_condition.py",
+      "sha256": "6dc24750dd1794550c6c9b99dcb74acc96758db969f6312e02ec2363e733a44f",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/fleet_fitting.py",
+      "sha256": "7d83aa6a2c4173072aab2cd773379978254355b995892ad0686482099a350b9d",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/fleet_roster.py",
+      "sha256": "b8ff495db4bb57111cbb00187476c9d01254cf1beff426840688d37af90e8168",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/fleet_roster_state.py",
+      "sha256": "b92f9e38930775a022b1249c814cd395773407cd992a852df80f6a161f9d2d61",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/frontier.py",
+      "sha256": "432f23133372f2654aacf8f62b4432d2b31ad3b065f88ab729d2ec9cbe57cba1",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/galaxy.py",
+      "sha256": "101e762bf5642c2b7b5d3c7e97517ca473fdc91bee62955ca2a1bf5718e2d1dc",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/lifecycle.py",
+      "sha256": "9f40b71a188194454549d7c4f724de9dd92968fd0c6c9f56659d815e9d2d811a",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/living_world.py",
+      "sha256": "e97f0d6ef5c7a7ecb04568554c6ddc2e59443736a1763665cef642e578eaa24a",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/merge_plan.py",
+      "sha256": "bc207fa626a0716bc47d23737df9ed3ffa5414093e3144d1c73c7963f579d017",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/merge_rehearsal.py",
+      "sha256": "f3bc584e855ac7527e0700c51d60126da55b742fc86068b998063859a190d71f",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/navigation.py",
+      "sha256": "0dc5da10165fd1e24170e61e827c61f0aef1f8c90e7a8776a0f14e68a5e8b340",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/orbital_stations.py",
+      "sha256": "a5fd07aebf9d05a2f264413a2bf5e210e77cceb0a8af7ec07ff1db38bfb16879",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/orbits.py",
+      "sha256": "b2d909cf19c24f65b91c82d9f7cfc8f1362914e81f7c2e9426b9f61856c05af1",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planet_rts.py",
+      "sha256": "f1a3f67cb5ece2e9e91ae5990bcc38324100695399bbad03c1ecd6e379f007f6",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planetary_autopilot.py",
+      "sha256": "fc267007141552f9b0924917d9d673910dc66afef537d75882eda991e4eba32c",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planetary_battlefield.py",
+      "sha256": "fb4902bc76794d09ee353b98c848407af2f476a5c9861deb57ca6155e157ffd6",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planetary_combat.py",
+      "sha256": "8c9dea98304336628da9be4500d8a29f281e5a6d7986701e4ab74c6ebbbc663b",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planetary_endgame.py",
+      "sha256": "6ba8b53a6854b05a114c6ed044c5f930b4fba3445ffdb12bb6a38d150fba1c87",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planetary_factions.py",
+      "sha256": "e45a0632c777a40558fa7a74eb9f04117dd023c82b4a90c44b744272d96e468d",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planetary_layout.py",
+      "sha256": "6ad6967051c00c678702b3259fe2c6fd7489da1c2acc05f94ef608bc5734d4de",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planetary_logistics.py",
+      "sha256": "6e7299d94f9d71aa120bcebf6d27096b5f93d5bd0b44e070436725f89b2c119c",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planetary_movement.py",
+      "sha256": "1038e41b9e9f1679e0deb10dc78b24e4e403bf39e066b112fc7ac23e62ac1f34",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planetary_operations.py",
+      "sha256": "936dc7050d58682ed933299b295bf4752474dbc3fa83b5a59fb82b9d5bade6bd",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planetary_recon.py",
+      "sha256": "ada931da0b98562dc96afe70b6b3130ff6640c9723c74afc1a20b8fc9995275a",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planetary_spatial.py",
+      "sha256": "ca140c4f6b65ec978f2b0a2713a1dfb403f4929517489684b4f1fe0a22c974b2",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planetary_tactics.py",
+      "sha256": "9ac143019627224dcbf3290565505cb68205cb40a31673fa1942c6236771d893",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/planetary_terrain.py",
+      "sha256": "67b7412531e399ac9773a43be526e6ead1089ffd555eb3cb0abf62eb8945c22e",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/production.py",
+      "sha256": "5a545efeb1162c071a6100f436387fc6dbce6e7561ff22d6cc03f936ab1a6963",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/quests.py",
+      "sha256": "b75f1157080b8e2c17b9411edab29c4e10d6921a31092543fab503adf96b56b8",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/refinery_service.py",
+      "sha256": "3866082f25774401fa1abd81329d950f35e3dc61c94b91374b2b77b4d26f1987",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/replication.py",
+      "sha256": "62da1df4ba5f6cb11c4d9d8c0bf744b3d0f0beb5dac5ae35640a4fd6f6e10f36",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/research.py",
+      "sha256": "664fbba9463f7560b91a364b43d77fa2019d5dab4ac5107696427eb9b6afc581",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/revision.py",
+      "sha256": "2b0e16dc0d40ffd86c4f80b0ed5b7600f879798d34798d2bfaa1ff717391e9e8",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/rts_objective_strategy.py",
+      "sha256": "0c02eaa72208340b1a4c9b8ed56bebf914bc6a671c5816b6304b7005ac948199",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/rts_rules.py",
+      "sha256": "abc159522525df0776a0e7bc267d591b7b82ebd9a9c0e255b1d6917e2a8a6120",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/rts_strategy.py",
+      "sha256": "eee1bc7900c0d0b444e145ac8df5834d46175a5015ed830f7157b13eaac6a029",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/ship_systems.py",
+      "sha256": "b55aed9050e41e3f26146d3a336e2f1535dba4e6284ca5c9749b2b20ff232a6e",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/space_combat.py",
+      "sha256": "ac8408b6cebc1762fa8598faeb7437fff4845a65e57f5a53e07f05f826a3e027",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/story.py",
+      "sha256": "4b44892f132286be80d7eadb7cbb16f22fc4d60c1d21bec2bff864c68de8bafe",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/tactical_groups.py",
+      "sha256": "1ca4e3dd03b83c7afd49feb9e9a93476f4bc26b503b99a6fa6702c4d73d2c8a6",
+      "equal": true
+    },
+    {
+      "path": "pulsarark_lab/universe.py",
+      "sha256": "8f85ccaa3f59c219156ac81b1c46dc2bf9ef93a8556f4fc3367503c88a25bfbd",
+      "equal": true
+    },
+    {
+      "path": "tools/frontier_demo.py",
+      "sha256": "b578748dd3ff93e35903f9a36f6e39dbc3286dd162b611710ed6a378665b38a2",
+      "equal": true
+    },
+    {
+      "path": "tools/operation_demo.py",
+      "sha256": "133f0f6326d47c07b82c10ef07ff7fecf93197e4f9ee3cbc1991a05b451c99c6",
+      "equal": true
+    },
+    {
+      "path": "tools/space_combat_demo.py",
+      "sha256": "1c5ef7f9250deea1e46cd25b2a373c9482f90f6641514abcb3499aaa55e65c76",
+      "equal": true
+    }
+  ],
+  "rulesets": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10
+  ],
+  "default_ruleset": 1,
+  "historical_tracked_changes": [],
+  "master_prompt": {
+    "sha256": "4791dd960fe1d8d0d8c12354b4eeae4e9c775a0ab4ba1dcaafc5c974931219cb",
+    "original_sha256": "4791dd960fe1d8d0d8c12354b4eeae4e9c775a0ab4ba1dcaafc5c974931219cb",
+    "exact_bytes_equal": true,
+    "bytes": 107726
+  },
+  "time_utc": "2026-12-02T16:40:15.672572+00:00",
+  "inherited_asset_scene_shader_count": 108,
+  "inherited_asset_scene_shader_changes": []
+}
