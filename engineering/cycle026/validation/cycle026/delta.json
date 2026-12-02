@@ -1,0 +1,38 @@
+{
+  "base_cycle": 25,
+  "current_cycle": 26,
+  "changed": [
+    "AGENTS.md",
+    "README.md",
+    "docs/BLOCKERS.md",
+    "godot_addon/pulsarark_visuals/operation_preview.gd",
+    "godot_addon/pulsarark_visuals/tactical_view.gd",
+    "godot_addon/pulsarark_visuals/world_minimap.gd",
+    "tools/godot_validation/base_smoke.gd",
+    "tools/godot_validation/controls_http_smoke.gd",
+    "tools/godot_validation/endgame_smoke.gd",
+    "tools/godot_validation/logistics_smoke.gd",
+    "tools/godot_validation/orders_smoke.gd",
+    "tools/godot_validation/recon_smoke.gd",
+    "tools/godot_validation/rts_smoke.gd",
+    "tools/godot_validation/selection_control_smoke.gd",
+    "tools/godot_validation/traffic_smoke.gd",
+    "tools/godot_validation/validate_addon.gd",
+    "tools/godot_validation/worlds_http_smoke.gd",
+    "tools/validate_godot_preview.py"
+  ],
+  "added": [
+    "docs/CYCLE_026.md",
+    "docs/HUD_CAPTURE_026.md",
+    "docs/HUD_CONTRACT_026.md",
+    "docs/RESEARCH_026.md",
+    "godot_addon/pulsarark_visuals/hud_layout.gd",
+    "tools/capture_hud.py",
+    "tools/godot_validation/capture_hud.gd",
+    "tools/godot_validation/hud_http_smoke.gd",
+    "tools/godot_validation/hud_layout_smoke.gd",
+    "tools/godot_validation/minimap_navigation_smoke.gd"
+  ],
+  "removed": [],
+  "historical_snapshot_modified": false
+}

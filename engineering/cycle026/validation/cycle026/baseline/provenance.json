@@ -1,0 +1,17 @@
+{
+  "base_commit": "6249cd77c277fbf94ea445ed7916b3871acaf595",
+  "godot_version": "4.7.2.stable.official.ed1daf0bf",
+  "scope": "Actual Godot Control rectangles, public prepared unpaid ControlsValidationSession snapshot. Headless, no rendered-pixel claim.",
+  "source_sha256": {
+    "godot_addon/pulsarark_visuals/operation_preview.gd": "ef601b8435c996a70444c6fcca433c0fa4eeeaf6ce3ae6fb76d650ff6d496380",
+    "godot_addon/pulsarark_visuals/world_minimap.gd": "ea5b5b38284c3a0ea4b4d7577bbd14b401d9c516fef0999e5f5202b08b86105f",
+    "tools/validate_godot_preview.py": "7460209ed3bf1c6acf30c102c161a9ae863a319ce02f2485b4aa55968a460628"
+  },
+  "fixture_sha256": "027be2a4504b8d0bcda1e3c4c3338748ffc22ad17841edb97e869859961b4dc0",
+  "graphics_probe": {
+    "command": "Xorg :101 -config /etc/X11/xorg.conf -nolisten tcp -noreset",
+    "result": "failed",
+    "reason": "Cannot establish any listening sockets",
+    "pixels_verified": false
+  }
+}

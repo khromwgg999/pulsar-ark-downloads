@@ -1,0 +1,12 @@
+{
+  "command": "python3 -m unittest discover -s tests -v",
+  "exit_code": 0,
+  "tests": 883,
+  "unittest_seconds": 95.492,
+  "wall_seconds": 96.189,
+  "source_count": 142,
+  "source_unchanged": true,
+  "changed_sources": [],
+  "runner_sha256": "4ba9632a29a0118ef00caa644725b478048ada38df3928d3f62c357bc343a22d",
+  "status": "passed"
+}

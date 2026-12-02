@@ -1,0 +1,22 @@
+{
+  "scope": "Packet comparison excluding validation outputs and disposable caches; capture tool and documents may still be authored by their owners.",
+  "inherited_files": 366,
+  "current_files": 372,
+  "changed": [
+    "AGENTS.md",
+    "godot_addon/pulsarark_visuals/operation_preview.gd",
+    "godot_addon/pulsarark_visuals/tactical_view.gd",
+    "godot_addon/pulsarark_visuals/world_minimap.gd",
+    "tools/godot_validation/validate_addon.gd",
+    "tools/validate_godot_preview.py"
+  ],
+  "removed": [],
+  "added": [
+    "docs/HUD_CONTRACT_026.md",
+    "docs/RESEARCH_026.md",
+    "godot_addon/pulsarark_visuals/hud_layout.gd",
+    "tools/godot_validation/hud_http_smoke.gd",
+    "tools/godot_validation/hud_layout_smoke.gd",
+    "tools/godot_validation/minimap_navigation_smoke.gd"
+  ]
+}

@@ -1,0 +1,8 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PULSAR_HUD_HTTP_OK {"actual_scheduler_movement":true,"automatic_polling_loop_tested":false,"checks":53,"inflight_get_selection_tested":true,"layout_navigation_posts":0,"ordinary_move_and_hold":true,"paid_army":false,"portrait_and_landscape_hud":true,"prepared_units":3,"rendered_pixels_verified":false,"saved_group_retained":true,"server_rejection":true,"static_cache_retained":true}
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] run (res://hud_http_smoke.gd:54)

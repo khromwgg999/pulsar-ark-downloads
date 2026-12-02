@@ -1,0 +1,922 @@
+{
+  "status": "passed",
+  "godot_version": "4.7.2.stable.official.ed1daf0bf",
+  "stages": [
+    {
+      "name": "godot-version",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.046,
+      "log": "godot-version.log"
+    },
+    {
+      "name": "godot-addon-import",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 9.996,
+      "log": "godot-addon-import.log"
+    },
+    {
+      "name": "godot-addon-load",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.695,
+      "log": "godot-addon-load.log"
+    },
+    {
+      "name": "godot-smoke",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.475,
+      "log": "godot-smoke.log"
+    },
+    {
+      "name": "godot-rts-smoke",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.831,
+      "log": "godot-rts-smoke.log"
+    },
+    {
+      "name": "godot-logistics-smoke",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 9.525,
+      "log": "godot-logistics-smoke.log"
+    },
+    {
+      "name": "godot-orders-smoke",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 11.459,
+      "log": "godot-orders-smoke.log"
+    },
+    {
+      "name": "godot-base-smoke",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 13.514,
+      "log": "godot-base-smoke.log"
+    },
+    {
+      "name": "godot-traffic-smoke",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 10.264,
+      "log": "godot-traffic-smoke.log"
+    },
+    {
+      "name": "godot-recon-smoke",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 4.837,
+      "log": "godot-recon-smoke.log"
+    },
+    {
+      "name": "godot-endgame-smoke",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.175,
+      "log": "godot-endgame-smoke.log"
+    },
+    {
+      "name": "godot-worlds-http",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 6.517,
+      "log": "godot-worlds-http.log"
+    },
+    {
+      "name": "godot-gesture_contract",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.469,
+      "log": "godot-gesture_contract.log"
+    },
+    {
+      "name": "godot-selection_contract",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.464,
+      "log": "godot-selection_contract.log"
+    },
+    {
+      "name": "godot-presentation_contract",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.375,
+      "log": "godot-presentation_contract.log"
+    },
+    {
+      "name": "godot-controls-http",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 1.314,
+      "log": "godot-controls-http.log"
+    },
+    {
+      "name": "godot-hud_layout_contract",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.792,
+      "log": "godot-hud_layout_contract.log"
+    },
+    {
+      "name": "godot-minimap_navigation_contract",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.303,
+      "log": "godot-minimap_navigation_contract.log"
+    },
+    {
+      "name": "godot-hud-http",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 2.054,
+      "log": "godot-hud-http.log"
+    }
+  ],
+  "scenario_selection": "all",
+  "scope": "Disposable addon project and local reference-lab database.",
+  "not_verified": [
+    "GPU shader compilation",
+    "Rendered visual appearance",
+    "Android export/device",
+    "Performance or network load"
+  ],
+  "source_sha256": {
+    "accretion_disc.gdshader": "3e8f056d065b566217b6be4393ea7cccd80747185f00d08b1d8d1b05293b9814",
+    "army_selection.gd": "531a0be7f3f3b05e9912385df778d5a65241cf1dd5d82758f12b2f9c4a5c439c",
+    "assets/ark_01_lod0.glb": "4b4246d7b23250a88a5d2d22a9568b453e951e35d3bf914384bd4b2019f12f69",
+    "assets/ark_01_lod1.glb": "19cb1906c1065c9bc85c05f936b95e634ab2f7e9eeb36f813bab5318dc7169a8",
+    "assets/nebula_mask.png": "db61a4352d8586f01035c7c5b38dfad471123cc81cbe483fa13de222385a7aca",
+    "assets/pa_harvester.glb": "1fb18f3533f9532b760eaab016fd69b7c1fc8e4d3d44e6260344117618890eb0",
+    "assets/pa_observatory.glb": "11af9d8c7e989fd0dad16fa5165dba3f28b81a6b4d2a9d569c09ff61d76dee02",
+    "assets/pa_scout.glb": "0dd69814d2580145c3a54dc0c1ca5f1b40e55be46bdcc54f925fd07890e4dc61",
+    "assets/pa_station_logistics_hub.glb": "6477574453be5617402701e6640c4e8f70d46fbb71ff670053966840c55b1be0",
+    "assets/pa_station_observatory.glb": "e15016f89d54b9b45dc1c0bc19630cc7d0460a21379a99501ebc535f07212a01",
+    "assets/pa_station_shipyard.glb": "e0cf8aed09457a07dc3c7d2811fa3233d6148591f679c57cfe8fd6aa1f01a6e1",
+    "assets/pa_warden.glb": "77743239500474d1f974a756c6295cb9614632d399b3f2449525f685b59d3809",
+    "assets/worlds/ark/factory.glb": "88ac8e73f3ccb0b31a51a2d1cad4790713e93a6456d5eba424548ded60ed1d84",
+    "assets/worlds/ark/generator.glb": "a5d8c7efbecc1b40b69400f6189c9509445c359f11331c7f5166dcd558e50d58",
+    "assets/worlds/ark/harvester.glb": "99e8e83fd0884836913e547e8b9126d5fcabc7f7aa7a300d82e95aea321e7545",
+    "assets/worlds/ark/hq.glb": "0f4d08afd79ad41ab5fab2b8ed458ef62166b961d23ed84809b6629f3a5ab1c2",
+    "assets/worlds/ark/refinery.glb": "ff020f3261f647dabdb393dde085b494175f5f60eee209d32ec0376285be8d90",
+    "assets/worlds/ark/rover.glb": "ab51be7739fa242b230f1c70dcfa46e5893d9f255209f5848b2bc3b70e240d93",
+    "assets/worlds/ark/scout.glb": "30a44c9223a73579ef83ba03963ab4813d56317b617481c5938bab0efbd1bc0a",
+    "assets/worlds/ark/warden.glb": "403d3df587b7b8a03513b4b01de1b38494095302738c2ce94a522313d8a2320f",
+    "assets/worlds/concord/factory.glb": "c24160e70e6577b335c8b4d61e7d64f74123957f01270bc5b18038061c4ab720",
+    "assets/worlds/concord/generator.glb": "28039b3fe198a9f332392cbbc74762cae79772a0ede3dee961fd490d619d407c",
+    "assets/worlds/concord/harvester.glb": "7e823f6a96bcffd4de9076e4eccf1a000eebfc5f9dafd5809dd9f7e810380684",
+    "assets/worlds/concord/hq.glb": "49cdd84c89e1390fa2939096d1b656b65ebf6fa91cc2882724bf57fbf0e8c43a",
+    "assets/worlds/concord/refinery.glb": "7ed5471ea4f03418de08409e5345ef6f6694143c13a236a06c2e2d5c301344a1",
+    "assets/worlds/concord/rover.glb": "d68bd75628a219288eafd143e6e3ed64add0e76f8a2558e4c7c5e76c10dd609c",
+    "assets/worlds/concord/scout.glb": "d8434fcd5c7dae6b2bb71c37189c6986f513c5b5f90daca8bc04f5bba5b1e64b",
+    "assets/worlds/concord/warden.glb": "0f28fd537b288734960ef8cc45b42b4f33f9052740e085ab516e888f2e5cd11d",
+    "assets/worlds/frontier/factory.glb": "acaac4d566b7bc1c43ac7ea1e86e5f23b4e8c976deeb13b61e689dac4998eda7",
+    "assets/worlds/frontier/generator.glb": "d1568b16c6ab17973d91202575b54b08bd2df00afa585b19d0c6e1c8ddd20d43",
+    "assets/worlds/frontier/harvester.glb": "ef4edbc86f713658bd41a5fcb478e12aa2b36cd33b87e9783f02c3ba4bc1f259",
+    "assets/worlds/frontier/hq.glb": "3602fa582cce7cca9022bad41a350aea4d232062c4d67d32660acf5cdfdba3db",
+    "assets/worlds/frontier/refinery.glb": "a002f1434118dee6981c38e1be18aae0cb738aede3a45d8c9f38302f96b6cde1",
+    "assets/worlds/frontier/rover.glb": "d579d98dc979def01c688fc773ee391a8127340adbcc18d599e19fa336877e88",
+    "assets/worlds/frontier/scout.glb": "acafc387be583bf95519eba8cc746b98bd839d0b2f28b99c528dae6b92949e26",
+    "assets/worlds/frontier/warden.glb": "9a1b0c517d7a9799f5aa4687c1e6934b7917803f57f389eeedc034262ac4eee8",
+    "assets/worlds/materials/basalt_albedo.png": "02a9655b3b7e697e5110a37241af6b37bfaa2029e411a682932d5214ef780477",
+    "assets/worlds/materials/basalt_normal.png": "93563aba92cdf45d2ab35b78d29ba643d91fe3a7d9232b5bbd94bef4d4452228",
+    "assets/worlds/materials/basalt_orm.png": "07ff9e16eb5d8ceec754407c6294231c6188cf9168f8989d15fae85f9434353a",
+    "assets/worlds/materials/concrete_albedo.png": "0a672059bce221aa9196624f70bd0c5be0d6ca33d87de5ed11b8cdcd28ba75ad",
+    "assets/worlds/materials/concrete_normal.png": "5de3232ba736867e2b0e5d5c5d1b9b233de9d041d6cb27913ad35e6b3abdd4a4",
+    "assets/worlds/materials/concrete_orm.png": "40f644a8278459ffce0e981258c23b592cea947488ece1800fb9670ea2a63a03",
+    "assets/worlds/materials/grass_albedo.png": "7bea63c33d47e39ba8d1e221260750d1f70dfbc53fb2071bd09cc3e9f26c928f",
+    "assets/worlds/materials/grass_normal.png": "5952843365a1538f97fdb0025d0883d2b717b25d6b4b638857ca20e5f32e1d6a",
+    "assets/worlds/materials/grass_orm.png": "5c3f57ce04c00cd3673a14c56a6bf72087d1cc4a0178fdeaefb6296db8de402b",
+    "assets/worlds/materials/ice_albedo.png": "54abf1e11415888e83146f666c02feee97a424a31347b9355525b2ff4fab0084",
+    "assets/worlds/materials/ice_normal.png": "7012aac12521fc09d7614c12d5a46adc16ed146f39ecc51b3a3fb8253d83b670",
+    "assets/worlds/materials/ice_orm.png": "516f1474f967ddd1634e1a1910758e03084e19a7081ba1bd0240c5f654183ae5",
+    "assets/worlds/materials/lava_albedo.png": "790a75293cfd7cb723a265728ea111d5c8a8d438d0b88152548c2d23b2960a34",
+    "assets/worlds/materials/lava_normal.png": "93563aba92cdf45d2ab35b78d29ba643d91fe3a7d9232b5bbd94bef4d4452228",
+    "assets/worlds/materials/lava_orm.png": "5f0e2a0375e7a3573e2998cc76a9bb570db00eef9c945ae5b40bffb0832186eb",
+    "assets/worlds/materials/metal_albedo.png": "79ef5a9d4ebaea52f6f67f163a998fe22a77a6717f60662b7030185bf86dd2af",
+    "assets/worlds/materials/metal_normal.png": "a9aa9d039fdcce2bf9d3fffa5343b823a644711e7d0d242eca0593bbbb57dbd2",
+    "assets/worlds/materials/metal_orm.png": "dd64b04c1158523f2ae7b8fee3f8b98a9b74fff0963c04c6e36519e2051ac1b7",
+    "assets/worlds/materials/regolith_albedo.png": "6c82795ef70e94b1d4d10d47108227d9203b7df0386d367c76d4d2ced444e01e",
+    "assets/worlds/materials/regolith_normal.png": "fcd5227e3e7d5cfb290e9098600449237e0dd1f4595449d6abcbacc395c50a17",
+    "assets/worlds/materials/regolith_orm.png": "b3d5fd27b83300ae9f86bf1ddd4e3a5f1d344f65452474593a8655119d64ef85",
+    "assets/worlds/materials/sand_albedo.png": "c545400b9e8031d5a65b72f9dcd0f543eb3e13413b3b4af14f38bcc4292a091e",
+    "assets/worlds/materials/sand_normal.png": "e71e3322824423416f09f33fba61d4799aee284bdab64890351eae15a938d121",
+    "assets/worlds/materials/sand_orm.png": "d47965183ae9c6ba1e933e3564156a1a13031ac87aaf5d2afaec9be39447c489",
+    "assets/worlds/materials/soil_albedo.png": "3a932fb6f8302755e6eb10a18e0a4826e7819f3a4d1fa59d11b6f600d9986f33",
+    "assets/worlds/materials/soil_normal.png": "608ba0189fddf890b9ffcc9fa93c4d621a6ddd406c400c52d02b7395475fc73a",
+    "assets/worlds/materials/soil_orm.png": "dfd5036848fab3976eb1290e2634c48852f5d97a6c7aba4284f63f297664a89e",
+    "assets/worlds/materials/water_albedo.png": "f5e2e1089c7f3c280528efef21dc64ffb5bb07d4da69c39e1426dd725e1ed801",
+    "assets/worlds/materials/water_normal.png": "98140a80f4a12295fb7bcd8c08f502872c65881e4b2721eeecc6c8d85914dd80",
+    "assets/worlds/materials/water_orm.png": "5d3b77567e82383eaea06c4f1778e64508159c93b15a210bf5fff91b8c435448",
+    "assets/worlds/meridian/factory.glb": "81bbf6d612065c89970401851ad8ac61ea1804d364867191703a37aeef844284",
+    "assets/worlds/meridian/generator.glb": "071182890b9ab522cc2ec3edba4893c65520983bcf447b606b14e40ee6300650",
+    "assets/worlds/meridian/harvester.glb": "c6dde2670df07b6402f5994c0d825999bd8e9c5cfde8533d931569b4b2a8a2c1",
+    "assets/worlds/meridian/hq.glb": "f05ab9b4473df778aece09609551f219b111ab3df91db9019cbfb83d28314303",
+    "assets/worlds/meridian/refinery.glb": "e676d589f4e48abf7f98fd120fcdece09c1dc634cb514c18beb9c03e551d6705",
+    "assets/worlds/meridian/rover.glb": "bb0e9e0f5f8683f4ab649c92f99a217ab44e16100d39f3ee800286a1d339cb24",
+    "assets/worlds/meridian/scout.glb": "41924f6535318770f28d9642322dbdf49f5e7f37dd945a7edd31a6c0226d339f",
+    "assets/worlds/meridian/warden.glb": "6610ec91242a848ad7d4e34589e9756a7788de51c8121f0040c1b99938dd5210",
+    "assets/worlds/mycel/factory.glb": "b0d808b0799ceeefd810adf5db6e244b00f07163793fd0d98ab929c3240a046d",
+    "assets/worlds/mycel/generator.glb": "e3fe426a9bca071a215ecf98879979e74d09be30d42cf7d15295eac385cadd5d",
+    "assets/worlds/mycel/harvester.glb": "0d977d573e34a01accfb665c848ea8f2f36fb7ec8e4f17c0773d7a909c61cd2d",
+    "assets/worlds/mycel/hq.glb": "e085498bf3f13e76bcb787ed2bbd31d3c437289a847b1241cb4d97246b1c95f0",
+    "assets/worlds/mycel/refinery.glb": "5650e317235e602f6d53cd160aaa42f06c0f223e96fabcb47eab2a64fdbae6fd",
+    "assets/worlds/mycel/rover.glb": "95bfaede3087934e0c1c8bf09520f735b63fea2909c5552004646c580dc2a05e",
+    "assets/worlds/mycel/scout.glb": "3dcf5a74776106b8e21f59ba8618e1ba82d8b45e59a2d77eab71939674f093d7",
+    "assets/worlds/mycel/warden.glb": "c1f8272166b1bcbb0a7cbcb7e07f490f7af0c49a7f0bc10b7f8112d6021f124f",
+    "assets/worlds/props/antenna.glb": "089a24ace43bc0033de6fe3e8dd083355a183ad3f735b22a1ab53165143ceadc",
+    "assets/worlds/props/basalt_spire.glb": "10b9e2e52c0df88c4230387d47f58b49343ec60f190044241d5b1bb3d3648a5b",
+    "assets/worlds/props/boulder.glb": "5799257d1c33703887859bd031236749f198e04f7e8603dd11cdd28699b5c737",
+    "assets/worlds/props/container.glb": "d5770887e4c5c272d23bc1039c7b6210c0e4a9bb3b6f87dd898b0e119f23d9f9",
+    "assets/worlds/props/habitat.glb": "a53d106b1009bd85a277db17c269049c855f6bb1fc50a7256ef6584d0df95102",
+    "assets/worlds/props/ice_spire.glb": "bdfe3e41450b067b2ff50a8a110d2564658ad3948387c1b329a30b9e2a412a86",
+    "assets/worlds/props/ruin.glb": "fc945cdc262b5687075105a00a5f85e281c1e628ddb50a496b1d03e2e741e0ac",
+    "assets/worlds/props/shrub.glb": "7f6eea3321d7c9537d82d3d9ad22ae16e165741bab63e0b121d9b89a309a1dce",
+    "assets/worlds/props/tree_broadleaf.glb": "69072026256e750a518d5c5f72118eb087411ab82ad304a97fbf3ddc9b080955",
+    "assets/worlds/props/tree_conifer.glb": "7ee9175e5fb81416dd2b4ea250f28c2f6927a411175dcfab0fae713cc5b89dc3",
+    "atmosphere_rim.gdshader": "2e38bbea8ccb4ee701f90231daebb6ffaec8803b4207c710c97e49d57ceeab77",
+    "celestial_gallery.gd": "9a3a295b042013daa4b71791a38d2d321e022fe02ced2c17b0c819725e777303",
+    "celestial_gallery.tscn": "88b6c67bb8dfc270b8b10fa94c588bb87c27d68b09df03550cce5a11a065393c",
+    "celestial_terrain.gdshader": "79f0b004e444cf417285bf180bb78eb5dbcbe56de3b8627ca748914052601fea",
+    "galaxy_preview.gd": "d387bc828cade9b5a2b0dde20115e31ca38e11ffa40934e2597cbc683ed7c019",
+    "galaxy_preview.tscn": "959998cdc454bc51f1672ee860b7a27b89303e0fb3232ac6ebf8d1094c99deed",
+    "gas_bands.gdshader": "71368985606314a3e90cad4d978d42fa929d83e32ab344972852f18d2031fc21",
+    "hud_layout.gd": "28adcb2c6df3f998c09dcde9cf78b65aaba1a68ad81009be1a8716539a9c6326",
+    "nebula_layers.gdshader": "1e3a196b55f0c0b7eb24a83a5ee1268e58a5fdbdaf388558e36cc4699a12b679",
+    "operation_preview.gd": "521e550e64b7c1c2d451b318a54ee4cb612f60e30bbfe951741c52d558323802",
+    "operation_preview.tscn": "9eadc87b0830f2d39c88ca7b40816bd2facf25c97832de23eea8b945a710170c",
+    "order_feedback.gd": "f4596b60997f0c4ba97bdf458fcc5cf1cf2c61bd081a0e0756d4e559c090b6e8",
+    "order_visuals.gd": "ae6f04cc63a946b6391544d93372a7ccf203e1697225051c678dc35d289716a9",
+    "planet_surface.gdshader": "3c928a59afb6b2f16efc043f7f4aa56f01faa6902450a2b26f610a7358ec029e",
+    "planetary_ring.gdshader": "c6e09e9e158ae032aed1ae4d9a9aa9664fc291c51c4604c3cc56ee9c4eca2fd3",
+    "pulsar_surface.gdshader": "ab14a673cff236bd66da8299e858b1c3a0522bde715dc31ed268e69282c5b9f4",
+    "shaders/foliage_wind.gdshader": "99a386ebab27f7069c547067efb21c641e772613484772287c97179bffa1dd3b",
+    "shaders/ground_surface.gdshader": "fa1ab3e271988246b52466a74ce3e2e06bc3aa54c6818fd9324c029d9a894912",
+    "shaders/liquid_surface.gdshader": "08d747f861c87306f360fe84d0d2b4b91fae57efcea2264eb032ecb9033a64a0",
+    "space_combat_preview.gd": "002d4df329110e0288fdbba1af0b9d0886a58836be4d71194feb6534b3f2a07f",
+    "space_combat_preview.tscn": "07f7f91ea7bafeffb4c1ab86feb9ccaa4e262d554319338cb4ea16eb09bb6a47",
+    "station_gallery.gd": "6b5733fa3b40fa27dd3f25187511f07a0e3b6be36b0fcede5dad46c63099096a",
+    "station_gallery.tscn": "c6154938378e4f46e0760599989f7d846f46d0a94746c04ec12e7cbbbbc50a79",
+    "stellar_plasma.gdshader": "f2a5164bc607f1ecbf6be5d05cf02d11758a9f6841f4d6fcb734d8419540cb04",
+    "tactical_view.gd": "3a6b23628867baa822d10a710f27da90a37cbebed2ec2270773261e92f4b1776",
+    "terrain_view.gd": "70cbd2e082146b5845dd6f3928ade4d0bde9168efb8d8a1687062686b99cd6a0",
+    "unit_motion.gd": "2a97a7632151265ac8a30e6896cb646cd455246a0c25d90a0d81c0bfd104acf4",
+    "visual_preview.gd": "b342eae4a43d8a38dbb4b4256be3de9be964410e01bd01d7c648128088364693",
+    "visual_preview.tscn": "b7d1b12b50281111c9366c4a71822c1803ddacc0a162b70ac089258584596585",
+    "world_minimap.gd": "aa9d3f2a48957855f2625ddcb6dec00770dcd1b86802976cfa2f39394eac2da7"
+  },
+  "harness_sha256": {
+    "tools/godot_validation/base_smoke.gd": "e35c951fa4f32098210631bf1f95681459088baea1769ca7f6aeeeed670fad81",
+    "tools/godot_validation/capture_hud.gd": "41fb19f15005c1bcb001af4ae555adc02f86a6ef020e5dcc30dfe9a93e5c8a67",
+    "tools/godot_validation/capture_worlds.gd": "2af954d1512e628d981518a10735dd44a1ae6c0eb51c6321ab3b114f15c071ec",
+    "tools/godot_validation/controls_http_smoke.gd": "05b59b032d587c3c9d2e054e7a7c91bc9ccce2392124d182b0cf5b65b3d8217e",
+    "tools/godot_validation/controls_selection_spy.gd": "dfaa3cb47d9711ddf0465d7c329f59926c52ed27b193abbfe5488f4fa529efed",
+    "tools/godot_validation/endgame_smoke.gd": "ec432275cba1a82660e341ff9d99df25ca280ae8061eb693457760efc3f5fd92",
+    "tools/godot_validation/gestures_control_smoke.gd": "8ed4ca8c983fde733dfc8ac29f2121f71aed2910686b8c9d40d07861df87a05d",
+    "tools/godot_validation/hud_http_smoke.gd": "c1434988e73978c2bee7bc7ad605bc4b4f25d0a6f03770df28d70f1d525956e6",
+    "tools/godot_validation/hud_layout_smoke.gd": "fa1e417d1ba12b13430e2bc058dd8d2dd7a6a03082b233cc8142294f6217f4f0",
+    "tools/godot_validation/logistics_smoke.gd": "aafd07aadece5307fca23196e6b1b8937d940641522912faef411d7acfd752df",
+    "tools/godot_validation/minimap_navigation_smoke.gd": "04265a056065763ca3580ce74ec9ec05f4b22dca5be882ae09eb839e8a0e7047",
+    "tools/godot_validation/orders_smoke.gd": "86673b73e3cde55fadc3c05e9d49ab980429562f1c6a9083a6fd696f341125b5",
+    "tools/godot_validation/presentation_control_smoke.gd": "07946c515f50fb15acf3eb6cb4fc5111cdef6c7c9412244033c6f661c2ab1486",
+    "tools/godot_validation/recon_smoke.gd": "6d4146fcaf61e6d46bfc90faa4b7ab7047dc3c4d64eecf9c946c8db8374aa9ba",
+    "tools/godot_validation/rts_smoke.gd": "13296cab722cc8523c503b78c5e5bb39009a09fc42c7d8d4bdc6737f80c9c9f3",
+    "tools/godot_validation/selection_control_smoke.gd": "0bbf1cd0f4c1a5920081d46f65e4796f0d5f6a284d2b3dadba32076535e4b1bd",
+    "tools/godot_validation/smoke.gd": "152e2ec0efb4401f58f8abbd30f8b6e340e27277259797a18441a677b5712af6",
+    "tools/godot_validation/traffic_smoke.gd": "9eda26b91119668e8aa2ca72c3c00ddcf009758cc3bae253f879a06aa2331cbc",
+    "tools/godot_validation/validate_addon.gd": "3afd857735e92bf828a07055b27552149068c03f23c19685e10e46f7a05e736b",
+    "tools/godot_validation/worlds_http_smoke.gd": "fbeed31fdbf579b420d5ea4b656fd985115627437a1c4d707cc719ddd6ca1eed",
+    "tools/godot_validation/worlds_smoke.gd": "eb9ce9124f49b8e8f806bb7dfabfe08a746daf1b7c75a1f85bc3b1f5adb15ab1",
+    "tools/validate_godot_preview.py": "4ba9632a29a0118ef00caa644725b478048ada38df3928d3f62c357bc343a22d"
+  },
+  "python_sha256": {
+    "pulsarark_lab/__init__.py": "c18163685b54949a4aa7a39f6336f2b69df3fccad3699bdeba1f8d60fb839a1c",
+    "pulsarark_lab/android_policy.py": "55fc5b5ad9cb91eb20c7c3f34ae9453a16b1ce75daa3f5188893195f3927ce31",
+    "pulsarark_lab/battle_state.py": "facb432c4b2ba24ad1532ad76513a6a33f9a7a16c3006025e02de7df785cd2b5",
+    "pulsarark_lab/body_materials.py": "88e7006299adc1774d6862d8cbb36f3c292f7adc04578d9101aceceec9cfcf2a",
+    "pulsarark_lab/celestial_profiles.py": "e93086420e2fdef4c8ba105e29501214be19705df86d1713106eb24a1849cdf6",
+    "pulsarark_lab/colony_specialization.py": "f4e685036c8d6af70fb7dd36b0e91c6c9518e9270d275d81aee3c6fb6650d1ab",
+    "pulsarark_lab/coordinates.py": "afe44e963608d2b39ae9301dec1019df070d93e2b16f48ba9baf2f46b32ca351",
+    "pulsarark_lab/diplomacy.py": "f6195ee869a033e654419f391e7e484d5d04bf57ed1aa56a18a56d5f3aab803c",
+    "pulsarark_lab/economy.py": "f8aceaad054a541ea6d1d92411718590be70f837e5881f307a3aca88c610d89f",
+    "pulsarark_lab/expeditions.py": "e74695e7ba94685ea30d507d32c4ab097c6261a78cf387c2e815789fbeb53d87",
+    "pulsarark_lab/exploration.py": "71f30d0c090933061ee8231f04a5634684bc3697e632e0e57b4ae9719aa406fe",
+    "pulsarark_lab/fleet.py": "324caa6da9a76acc76540c2427c2ce97fa9f3c89f0a87387bbef83b31f3481bf",
+    "pulsarark_lab/fleet_condition.py": "6dc24750dd1794550c6c9b99dcb74acc96758db969f6312e02ec2363e733a44f",
+    "pulsarark_lab/fleet_fitting.py": "7d83aa6a2c4173072aab2cd773379978254355b995892ad0686482099a350b9d",
+    "pulsarark_lab/fleet_roster.py": "b8ff495db4bb57111cbb00187476c9d01254cf1beff426840688d37af90e8168",
+    "pulsarark_lab/fleet_roster_state.py": "b92f9e38930775a022b1249c814cd395773407cd992a852df80f6a161f9d2d61",
+    "pulsarark_lab/frontier.py": "432f23133372f2654aacf8f62b4432d2b31ad3b065f88ab729d2ec9cbe57cba1",
+    "pulsarark_lab/galaxy.py": "101e762bf5642c2b7b5d3c7e97517ca473fdc91bee62955ca2a1bf5718e2d1dc",
+    "pulsarark_lab/lifecycle.py": "9f40b71a188194454549d7c4f724de9dd92968fd0c6c9f56659d815e9d2d811a",
+    "pulsarark_lab/living_world.py": "e97f0d6ef5c7a7ecb04568554c6ddc2e59443736a1763665cef642e578eaa24a",
+    "pulsarark_lab/merge_plan.py": "bc207fa626a0716bc47d23737df9ed3ffa5414093e3144d1c73c7963f579d017",
+    "pulsarark_lab/merge_rehearsal.py": "f3bc584e855ac7527e0700c51d60126da55b742fc86068b998063859a190d71f",
+    "pulsarark_lab/navigation.py": "0dc5da10165fd1e24170e61e827c61f0aef1f8c90e7a8776a0f14e68a5e8b340",
+    "pulsarark_lab/orbital_stations.py": "a5fd07aebf9d05a2f264413a2bf5e210e77cceb0a8af7ec07ff1db38bfb16879",
+    "pulsarark_lab/orbits.py": "b2d909cf19c24f65b91c82d9f7cfc8f1362914e81f7c2e9426b9f61856c05af1",
+    "pulsarark_lab/planet_rts.py": "f1a3f67cb5ece2e9e91ae5990bcc38324100695399bbad03c1ecd6e379f007f6",
+    "pulsarark_lab/planetary_autopilot.py": "fc267007141552f9b0924917d9d673910dc66afef537d75882eda991e4eba32c",
+    "pulsarark_lab/planetary_battlefield.py": "fb4902bc76794d09ee353b98c848407af2f476a5c9861deb57ca6155e157ffd6",
+    "pulsarark_lab/planetary_combat.py": "8c9dea98304336628da9be4500d8a29f281e5a6d7986701e4ab74c6ebbbc663b",
+    "pulsarark_lab/planetary_endgame.py": "6ba8b53a6854b05a114c6ed044c5f930b4fba3445ffdb12bb6a38d150fba1c87",
+    "pulsarark_lab/planetary_factions.py": "e45a0632c777a40558fa7a74eb9f04117dd023c82b4a90c44b744272d96e468d",
+    "pulsarark_lab/planetary_layout.py": "6ad6967051c00c678702b3259fe2c6fd7489da1c2acc05f94ef608bc5734d4de",
+    "pulsarark_lab/planetary_logistics.py": "6e7299d94f9d71aa120bcebf6d27096b5f93d5bd0b44e070436725f89b2c119c",
+    "pulsarark_lab/planetary_movement.py": "1038e41b9e9f1679e0deb10dc78b24e4e403bf39e066b112fc7ac23e62ac1f34",
+    "pulsarark_lab/planetary_operations.py": "936dc7050d58682ed933299b295bf4752474dbc3fa83b5a59fb82b9d5bade6bd",
+    "pulsarark_lab/planetary_recon.py": "ada931da0b98562dc96afe70b6b3130ff6640c9723c74afc1a20b8fc9995275a",
+    "pulsarark_lab/planetary_spatial.py": "ca140c4f6b65ec978f2b0a2713a1dfb403f4929517489684b4f1fe0a22c974b2",
+    "pulsarark_lab/planetary_tactics.py": "9ac143019627224dcbf3290565505cb68205cb40a31673fa1942c6236771d893",
+    "pulsarark_lab/planetary_terrain.py": "67b7412531e399ac9773a43be526e6ead1089ffd555eb3cb0abf62eb8945c22e",
+    "pulsarark_lab/production.py": "5a545efeb1162c071a6100f436387fc6dbce6e7561ff22d6cc03f936ab1a6963",
+    "pulsarark_lab/quests.py": "b75f1157080b8e2c17b9411edab29c4e10d6921a31092543fab503adf96b56b8",
+    "pulsarark_lab/refinery_service.py": "3866082f25774401fa1abd81329d950f35e3dc61c94b91374b2b77b4d26f1987",
+    "pulsarark_lab/replication.py": "62da1df4ba5f6cb11c4d9d8c0bf744b3d0f0beb5dac5ae35640a4fd6f6e10f36",
+    "pulsarark_lab/research.py": "664fbba9463f7560b91a364b43d77fa2019d5dab4ac5107696427eb9b6afc581",
+    "pulsarark_lab/revision.py": "2b0e16dc0d40ffd86c4f80b0ed5b7600f879798d34798d2bfaa1ff717391e9e8",
+    "pulsarark_lab/rts_objective_strategy.py": "0c02eaa72208340b1a4c9b8ed56bebf914bc6a671c5816b6304b7005ac948199",
+    "pulsarark_lab/rts_rules.py": "abc159522525df0776a0e7bc267d591b7b82ebd9a9c0e255b1d6917e2a8a6120",
+    "pulsarark_lab/rts_strategy.py": "eee1bc7900c0d0b444e145ac8df5834d46175a5015ed830f7157b13eaac6a029",
+    "pulsarark_lab/ship_systems.py": "b55aed9050e41e3f26146d3a336e2f1535dba4e6284ca5c9749b2b20ff232a6e",
+    "pulsarark_lab/space_combat.py": "ac8408b6cebc1762fa8598faeb7437fff4845a65e57f5a53e07f05f826a3e027",
+    "pulsarark_lab/story.py": "4b44892f132286be80d7eadb7cbb16f22fc4d60c1d21bec2bff864c68de8bafe",
+    "pulsarark_lab/tactical_groups.py": "1ca4e3dd03b83c7afd49feb9e9a93476f4bc26b503b99a6fa6702c4d73d2c8a6",
+    "pulsarark_lab/universe.py": "8f85ccaa3f59c219156ac81b1c46dc2bf9ef93a8556f4fc3367503c88a25bfbd",
+    "tools/operation_demo.py": "133f0f6326d47c07b82c10ef07ff7fecf93197e4f9ee3cbc1991a05b451c99c6",
+    "tools/space_combat_demo.py": "1c5ef7f9250deea1e46cd25b2a373c9482f90f6641514abcb3499aaa55e65c76"
+  },
+  "native_load_and_instantiate": {
+    "scenes": 6,
+    "scripts": 14,
+    "shader_resources": 12
+  },
+  "live_godot_to_python_http": {
+    "auto_manual_switch": true,
+    "frozen_report": true,
+    "individual_orders": true,
+    "revision": 3.0,
+    "selected_repair": true,
+    "ships": 3
+  },
+  "live_rts_godot_to_python_http": {
+    "catalogue_controls": true,
+    "cell_selection": true,
+    "construction_gates": true,
+    "control_modes": true,
+    "production_queue": true,
+    "role_armor": true,
+    "ruleset": 2,
+    "view_toggle": true
+  },
+  "live_logistics_godot_to_python_http": {
+    "cargo_projection": true,
+    "control_modes": true,
+    "delivery_tick": 15,
+    "legacy_fallback": true,
+    "partial_return": true,
+    "production_plan": true,
+    "returned_amount": 5,
+    "ruleset": 3,
+    "single_delivery": true,
+    "unload_before_credit": true,
+    "view_toggle": true
+  },
+  "live_tactical_orders_godot_to_python_http": {
+    "assist_preserves_orders": true,
+    "auto_manual_gate": true,
+    "destination_hold": true,
+    "draw_projection_only": true,
+    "group_attack_move": true,
+    "group_stop_hold": true,
+    "hold_interrupts_route": true,
+    "last_live_tick": 31,
+    "legacy_fallback": true,
+    "mixed_group_gate": true,
+    "own_order_panel": true,
+    "ruleset": 4,
+    "single_attack_move": true,
+    "stop_hold_preserve_cargo": true,
+    "view_toggle": true
+  },
+  "live_base_service_godot_to_python_http": {
+    "delivered_amount": 20,
+    "footprint_selection": true,
+    "geometry_2d": true,
+    "geometry_3d": true,
+    "last_live_tick": 30,
+    "legacy_fallback": true,
+    "live_refinery_queue": true,
+    "manual_assist_auto_gates": true,
+    "queue_position": true,
+    "rally_future_only": true,
+    "rally_marker": true,
+    "refinery_far_corner_return": true,
+    "ruleset": 5,
+    "single_delivery": true,
+    "size_preview": true,
+    "terminal_gate_projection_only": true,
+    "two_paid_harvesters": true
+  },
+  "live_traffic_godot_to_python_http": {
+    "fabricated_simulation_state": false,
+    "live_flow": {
+      "assist_preserves_orders": true,
+      "auto_manual_gate": true,
+      "distinct_group_arrivals": true,
+      "group_hold": true,
+      "last_live_tick": 22,
+      "new_group_order_clears_wait": true,
+      "paid_base": 185,
+      "paid_scouts": 2,
+      "remaining_credits_after_purchase": 15,
+      "shared_rally_occupied": true,
+      "stop_clears_wait": true,
+      "waiting_ticks_observed": 1
+    },
+    "numeric_geometry": {
+      "capture_cells": 12,
+      "core_cells": 4,
+      "exact_2d_tiles": true,
+      "exact_3d_tiles": true,
+      "ground_cache_includes_geometry": true,
+      "shared_core_center": true
+    },
+    "rendered_pixels_verified": false,
+    "ruleset": 6
+  },
+  "live_recon_godot_to_python_http": {
+    "fabricated_contact_or_client_response": false,
+    "live_http_flow": {
+      "actual_reacquisition": true,
+      "assist_preserves_explicit_order": true,
+      "auto_manual_gate": true,
+      "coordinate_investigate_button": true,
+      "last_live_tick": 11,
+      "last_seen_tick": 3,
+      "observe_withdraw_remember": true,
+      "stale_marker_group_investigate": true,
+      "stop_cancels_investigate": true
+    },
+    "prepared_fixture": {
+      "android_ai_disabled_for_fixture": true,
+      "own_harvesters": 1,
+      "own_scouts": 2,
+      "passive_enemy_scouts": 1,
+      "placement_prepared": true
+    },
+    "presentation": {
+      "authoritative_age": true,
+      "exact_2d_footprint": true,
+      "exact_3d_position": true,
+      "ghost_removed_on_reacquisition": true,
+      "separate_live_and_memory": true
+    },
+    "rendered_pixels_verified": false,
+    "ruleset": 8
+  },
+  "live_endgame_godot_to_python_http": {
+    "fabricated_terminal_response": false,
+    "live_http_flow": {
+      "accepted_active_control": true,
+      "final_tick": 1,
+      "initial_active_response": true,
+      "stable_repeated_result": true,
+      "terminal_reason": "economic_stalemate",
+      "trusted_economic_draw": true
+    },
+    "presentation": {
+      "all_mutating_controls_disabled": true,
+      "direct_action_gate": true,
+      "frozen_owner_display": true,
+      "persistent_result_panel": true,
+      "selection_and_2d_3d_retained": true
+    },
+    "rendered_pixels_verified": false,
+    "ruleset": 9,
+    "server_verification": {
+      "prepared_start": {
+        "headquarters": 2,
+        "armed_units": 0,
+        "credits_each": 20,
+        "ore": 0,
+        "cargo": 0,
+        "paid_queues": 0
+      },
+      "trusted_scheduler_resolved_draw": true,
+      "sqlite_reopened": true,
+      "complete_public_state_identical_after_resume": true,
+      "terminal_post_requests": 0,
+      "final_result": {
+        "owner_after": "ai-00bddd7cbcac9e6ed6a9ad11",
+        "owner_before": "ai-00bddd7cbcac9e6ed6a9ad11",
+        "reason": "economic_stalemate",
+        "state": "draw",
+        "tick": 1,
+        "winner": "draw"
+      },
+      "fabricated_terminal_response": false
+    }
+  },
+  "live_worlds_godot_to_python_http": {
+    "current_tick": 12.0,
+    "faction": "frontier",
+    "final_credits": 50.0,
+    "local_camera": true,
+    "minimap_input": true,
+    "paid_buildings": 3,
+    "paid_rover": true,
+    "profile": "earthlike_valley",
+    "rendered_pixels_verified": false,
+    "size": 128,
+    "static_cache_retained": true,
+    "surface_digest": "bf60f40bcac9d5ae42a86c44df3604a5af253106111b86a4b0ef854bd8a5b537"
+  },
+  "gesture_contract": {
+    "checks": 23,
+    "failures": [],
+    "pixels_verified": false
+  },
+  "selection_contract": {
+    "checks": 32,
+    "commands_from_selection": 0,
+    "filtered_groups": true,
+    "gesture_cancellation": true,
+    "scope_reset": true
+  },
+  "presentation_contract": {
+    "checks": 31,
+    "failures": []
+  },
+  "live_controls_godot_to_python_http": {
+    "accepted_feedback": true,
+    "actual_scheduler_movement": true,
+    "canceled_touch_post": false,
+    "checks": 37,
+    "far_coordinate_group_command": true,
+    "paid_army": false,
+    "prepared_units": 3,
+    "real_server_rejection": true,
+    "received_motion_presented": true,
+    "rendered_pixels_verified": false,
+    "saved_group_retained": true,
+    "static_cache_retained": true,
+    "server_verification": {
+      "prepared_start": {
+        "scouts": 3,
+        "paid_units": false,
+        "size": 128
+      },
+      "accepted_orders": [
+        {
+          "action": "group",
+          "kind": "move",
+          "target": [
+            85,
+            85
+          ],
+          "units": [
+            "human-3",
+            "human-4",
+            "human-5"
+          ]
+        },
+        {
+          "action": "group",
+          "kind": "hold",
+          "target": null,
+          "units": [
+            "human-3",
+            "human-4",
+            "human-5"
+          ]
+        }
+      ],
+      "rejected_requests": 1,
+      "rejected_checkpoint_unchanged": true,
+      "real_scheduler_movement": true,
+      "hidden_enemy_excluded": true,
+      "unexpected_selection_or_camera_requests": 0,
+      "fabricated_command_response": false
+    }
+  },
+  "hud_layout_contract": {
+    "actual_control_geometry": true,
+    "checks": 1819,
+    "groups_and_camera_retained": true,
+    "keyboard_focus_contract": true,
+    "layout_command_intents": 0,
+    "measurements": [
+      {
+        "deck": [
+          8.0,
+          412.0,
+          344.0,
+          220.0
+        ],
+        "portrait": true,
+        "reachable_button_visits": 64,
+        "safe": [
+          0.0,
+          0.0,
+          360.0,
+          640.0
+        ],
+        "text_scale": 1.0,
+        "viewport": [
+          360,
+          640
+        ],
+        "world": [
+          8.0,
+          166.0,
+          344.0,
+          240.0
+        ]
+      },
+      {
+        "deck": [
+          8.0,
+          527.8,
+          374.0,
+          308.2
+        ],
+        "portrait": true,
+        "reachable_button_visits": 64,
+        "safe": [
+          0.0,
+          0.0,
+          390.0,
+          844.0
+        ],
+        "text_scale": 1.0,
+        "viewport": [
+          390,
+          844
+        ],
+        "world": [
+          8.0,
+          166.0,
+          374.0,
+          355.8
+        ]
+      },
+      {
+        "deck": [
+          569.6,
+          12.0,
+          262.4,
+          366.0
+        ],
+        "portrait": false,
+        "reachable_button_visits": 64,
+        "safe": [
+          0.0,
+          0.0,
+          844.0,
+          390.0
+        ],
+        "text_scale": 1.0,
+        "viewport": [
+          844,
+          390
+        ],
+        "world": [
+          12.0,
+          170.0,
+          551.6,
+          208.0
+        ]
+      },
+      {
+        "deck": [
+          692.0,
+          12.0,
+          320.0,
+          744.0
+        ],
+        "portrait": false,
+        "reachable_button_visits": 64,
+        "safe": [
+          0.0,
+          0.0,
+          1024.0,
+          768.0
+        ],
+        "text_scale": 1.0,
+        "viewport": [
+          1024,
+          768
+        ],
+        "world": [
+          12.0,
+          170.0,
+          674.0,
+          586.0
+        ]
+      },
+      {
+        "deck": [
+          928.0,
+          12.0,
+          340.0,
+          696.0
+        ],
+        "portrait": false,
+        "reachable_button_visits": 64,
+        "safe": [
+          0.0,
+          0.0,
+          1280.0,
+          720.0
+        ],
+        "text_scale": 1.0,
+        "viewport": [
+          1280,
+          720
+        ],
+        "world": [
+          12.0,
+          170.0,
+          910.0,
+          538.0
+        ]
+      },
+      {
+        "deck": [
+          20.0,
+          538.44,
+          350.0,
+          269.56
+        ],
+        "portrait": true,
+        "reachable_button_visits": 64,
+        "safe": [
+          12.0,
+          32.0,
+          366.0,
+          784.0
+        ],
+        "text_scale": 1.3,
+        "viewport": [
+          390,
+          844
+        ],
+        "world": [
+          20.0,
+          222.0,
+          350.0,
+          310.44
+        ]
+      },
+      {
+        "deck": [
+          540.0,
+          24.0,
+          260.0,
+          342.0
+        ],
+        "portrait": false,
+        "reachable_button_visits": 64,
+        "safe": [
+          32.0,
+          12.0,
+          780.0,
+          366.0
+        ],
+        "text_scale": 1.3,
+        "viewport": [
+          844,
+          390
+        ],
+        "world": [
+          44.0,
+          206.0,
+          490.0,
+          160.0
+        ]
+      },
+      {
+        "deck": [
+          8.0,
+          408.9,
+          344.0,
+          223.1
+        ],
+        "portrait": true,
+        "reachable_button_visits": 64,
+        "safe": [
+          0.0,
+          0.0,
+          360.0,
+          640.0
+        ],
+        "text_scale": 1.0,
+        "viewport": [
+          360,
+          640
+        ],
+        "world": [
+          8.0,
+          147.0,
+          344.0,
+          255.9
+        ]
+      },
+      {
+        "deck": [
+          528.0,
+          32.0,
+          260.0,
+          326.0
+        ],
+        "portrait": false,
+        "reachable_button_visits": 64,
+        "safe": [
+          44.0,
+          20.0,
+          756.0,
+          350.0
+        ],
+        "text_scale": 1.3,
+        "viewport": [
+          844,
+          390
+        ],
+        "world": [
+          56.0,
+          189.0,
+          466.0,
+          169.0
+        ]
+      }
+    ],
+    "physical_safe_area_device_verified": false,
+    "prepared_public_snapshot": true,
+    "rendered_pixels_verified": false,
+    "safe_area_transform_contract": true,
+    "terminal_state_is_presentation_fixture": true
+  },
+  "minimap_navigation_contract": {
+    "checks": 41,
+    "failures": [],
+    "pixels_verified": false,
+    "prepared_public_fixture": true
+  },
+  "live_hud_godot_to_python_http": {
+    "actual_scheduler_movement": true,
+    "automatic_polling_loop_tested": false,
+    "checks": 53,
+    "inflight_get_selection_tested": true,
+    "layout_navigation_posts": 0,
+    "ordinary_move_and_hold": true,
+    "paid_army": false,
+    "portrait_and_landscape_hud": true,
+    "prepared_units": 3,
+    "rendered_pixels_verified": false,
+    "saved_group_retained": true,
+    "server_rejection": true,
+    "static_cache_retained": true,
+    "server_verification": {
+      "prepared_start": {
+        "scouts": 3,
+        "paid_units": false,
+        "size": 128
+      },
+      "accepted_orders": [
+        {
+          "action": "group",
+          "kind": "move",
+          "target": [
+            85,
+            85
+          ],
+          "units": [
+            "human-3",
+            "human-4",
+            "human-5"
+          ]
+        },
+        {
+          "action": "group",
+          "kind": "hold",
+          "target": null,
+          "units": [
+            "human-3",
+            "human-4",
+            "human-5"
+          ]
+        }
+      ],
+      "rejected_requests": 1,
+      "rejected_checkpoint_unchanged": true,
+      "real_scheduler_movement": true,
+      "hidden_enemy_excluded": true,
+      "unexpected_selection_or_camera_requests": 0,
+      "fabricated_command_response": false
+    }
+  }
+}

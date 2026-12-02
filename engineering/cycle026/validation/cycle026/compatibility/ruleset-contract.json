@@ -1,0 +1,29 @@
+{
+  "supported": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10
+  ],
+  "operation_default": 1,
+  "preview_default": 1,
+  "frontier_signature": "(economy, *, operation_ruleset=1, operation_profile=None, operation_size=None, operation_factions=None)",
+  "rejected_versions": [
+    {
+      "version": 7,
+      "rejected": true,
+      "error_type": "ValueError"
+    },
+    {
+      "version": 11,
+      "rejected": true,
+      "error_type": "ValueError"
+    }
+  ],
+  "scope": "Direct constructor/default and version guard inspection, combined with byte-identical authoritative code. No new trajectory rerun claim."
+}

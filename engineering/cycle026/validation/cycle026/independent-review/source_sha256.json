@@ -1,0 +1,16 @@
+{
+  "godot_addon/pulsarark_visuals/order_feedback.gd": "f4596b60997f0c4ba97bdf458fcc5cf1cf2c61bd081a0e0756d4e559c090b6e8",
+  "godot_addon/pulsarark_visuals/visual_preview.gd": "b342eae4a43d8a38dbb4b4256be3de9be964410e01bd01d7c648128088364693",
+  "godot_addon/pulsarark_visuals/station_gallery.gd": "6b5733fa3b40fa27dd3f25187511f07a0e3b6be36b0fcede5dad46c63099096a",
+  "godot_addon/pulsarark_visuals/order_visuals.gd": "ae6f04cc63a946b6391544d93372a7ccf203e1697225051c678dc35d289716a9",
+  "godot_addon/pulsarark_visuals/celestial_gallery.gd": "9a3a295b042013daa4b71791a38d2d321e022fe02ced2c17b0c819725e777303",
+  "godot_addon/pulsarark_visuals/world_minimap.gd": "aa9d3f2a48957855f2625ddcb6dec00770dcd1b86802976cfa2f39394eac2da7",
+  "godot_addon/pulsarark_visuals/tactical_view.gd": "3a6b23628867baa822d10a710f27da90a37cbebed2ec2270773261e92f4b1776",
+  "godot_addon/pulsarark_visuals/space_combat_preview.gd": "002d4df329110e0288fdbba1af0b9d0886a58836be4d71194feb6534b3f2a07f",
+  "godot_addon/pulsarark_visuals/operation_preview.gd": "521e550e64b7c1c2d451b318a54ee4cb612f60e30bbfe951741c52d558323802",
+  "godot_addon/pulsarark_visuals/hud_layout.gd": "28adcb2c6df3f998c09dcde9cf78b65aaba1a68ad81009be1a8716539a9c6326",
+  "godot_addon/pulsarark_visuals/galaxy_preview.gd": "d387bc828cade9b5a2b0dde20115e31ca38e11ffa40934e2597cbc683ed7c019",
+  "godot_addon/pulsarark_visuals/terrain_view.gd": "70cbd2e082146b5845dd6f3928ade4d0bde9168efb8d8a1687062686b99cd6a0",
+  "godot_addon/pulsarark_visuals/unit_motion.gd": "2a97a7632151265ac8a30e6896cb646cd455246a0c25d90a0d81c0bfd104acf4",
+  "godot_addon/pulsarark_visuals/army_selection.gd": "531a0be7f3f3b05e9912385df778d5a65241cf1dd5d82758f12b2f9c4a5c439c"
+}

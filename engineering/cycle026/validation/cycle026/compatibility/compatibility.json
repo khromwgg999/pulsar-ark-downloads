@@ -1,0 +1,974 @@
+{
+  "base_commit": "6249cd77c277fbf94ea445ed7916b3871acaf595",
+  "authoritative_sources": {
+    "count": 56,
+    "identical": true,
+    "changed": [],
+    "files": {
+      "pulsarark_lab/__init__.py": {
+        "before": "c18163685b54949a4aa7a39f6336f2b69df3fccad3699bdeba1f8d60fb839a1c",
+        "after": "c18163685b54949a4aa7a39f6336f2b69df3fccad3699bdeba1f8d60fb839a1c"
+      },
+      "pulsarark_lab/android_policy.py": {
+        "before": "55fc5b5ad9cb91eb20c7c3f34ae9453a16b1ce75daa3f5188893195f3927ce31",
+        "after": "55fc5b5ad9cb91eb20c7c3f34ae9453a16b1ce75daa3f5188893195f3927ce31"
+      },
+      "pulsarark_lab/battle_state.py": {
+        "before": "facb432c4b2ba24ad1532ad76513a6a33f9a7a16c3006025e02de7df785cd2b5",
+        "after": "facb432c4b2ba24ad1532ad76513a6a33f9a7a16c3006025e02de7df785cd2b5"
+      },
+      "pulsarark_lab/body_materials.py": {
+        "before": "88e7006299adc1774d6862d8cbb36f3c292f7adc04578d9101aceceec9cfcf2a",
+        "after": "88e7006299adc1774d6862d8cbb36f3c292f7adc04578d9101aceceec9cfcf2a"
+      },
+      "pulsarark_lab/celestial_profiles.py": {
+        "before": "e93086420e2fdef4c8ba105e29501214be19705df86d1713106eb24a1849cdf6",
+        "after": "e93086420e2fdef4c8ba105e29501214be19705df86d1713106eb24a1849cdf6"
+      },
+      "pulsarark_lab/colony_specialization.py": {
+        "before": "f4e685036c8d6af70fb7dd36b0e91c6c9518e9270d275d81aee3c6fb6650d1ab",
+        "after": "f4e685036c8d6af70fb7dd36b0e91c6c9518e9270d275d81aee3c6fb6650d1ab"
+      },
+      "pulsarark_lab/coordinates.py": {
+        "before": "afe44e963608d2b39ae9301dec1019df070d93e2b16f48ba9baf2f46b32ca351",
+        "after": "afe44e963608d2b39ae9301dec1019df070d93e2b16f48ba9baf2f46b32ca351"
+      },
+      "pulsarark_lab/diplomacy.py": {
+        "before": "f6195ee869a033e654419f391e7e484d5d04bf57ed1aa56a18a56d5f3aab803c",
+        "after": "f6195ee869a033e654419f391e7e484d5d04bf57ed1aa56a18a56d5f3aab803c"
+      },
+      "pulsarark_lab/economy.py": {
+        "before": "f8aceaad054a541ea6d1d92411718590be70f837e5881f307a3aca88c610d89f",
+        "after": "f8aceaad054a541ea6d1d92411718590be70f837e5881f307a3aca88c610d89f"
+      },
+      "pulsarark_lab/expeditions.py": {
+        "before": "e74695e7ba94685ea30d507d32c4ab097c6261a78cf387c2e815789fbeb53d87",
+        "after": "e74695e7ba94685ea30d507d32c4ab097c6261a78cf387c2e815789fbeb53d87"
+      },
+      "pulsarark_lab/exploration.py": {
+        "before": "71f30d0c090933061ee8231f04a5634684bc3697e632e0e57b4ae9719aa406fe",
+        "after": "71f30d0c090933061ee8231f04a5634684bc3697e632e0e57b4ae9719aa406fe"
+      },
+      "pulsarark_lab/fleet.py": {
+        "before": "324caa6da9a76acc76540c2427c2ce97fa9f3c89f0a87387bbef83b31f3481bf",
+        "after": "324caa6da9a76acc76540c2427c2ce97fa9f3c89f0a87387bbef83b31f3481bf"
+      },
+      "pulsarark_lab/fleet_condition.py": {
+        "before": "6dc24750dd1794550c6c9b99dcb74acc96758db969f6312e02ec2363e733a44f",
+        "after": "6dc24750dd1794550c6c9b99dcb74acc96758db969f6312e02ec2363e733a44f"
+      },
+      "pulsarark_lab/fleet_fitting.py": {
+        "before": "7d83aa6a2c4173072aab2cd773379978254355b995892ad0686482099a350b9d",
+        "after": "7d83aa6a2c4173072aab2cd773379978254355b995892ad0686482099a350b9d"
+      },
+      "pulsarark_lab/fleet_roster.py": {
+        "before": "b8ff495db4bb57111cbb00187476c9d01254cf1beff426840688d37af90e8168",
+        "after": "b8ff495db4bb57111cbb00187476c9d01254cf1beff426840688d37af90e8168"
+      },
+      "pulsarark_lab/fleet_roster_state.py": {
+        "before": "b92f9e38930775a022b1249c814cd395773407cd992a852df80f6a161f9d2d61",
+        "after": "b92f9e38930775a022b1249c814cd395773407cd992a852df80f6a161f9d2d61"
+      },
+      "pulsarark_lab/frontier.py": {
+        "before": "432f23133372f2654aacf8f62b4432d2b31ad3b065f88ab729d2ec9cbe57cba1",
+        "after": "432f23133372f2654aacf8f62b4432d2b31ad3b065f88ab729d2ec9cbe57cba1"
+      },
+      "pulsarark_lab/galaxy.py": {
+        "before": "101e762bf5642c2b7b5d3c7e97517ca473fdc91bee62955ca2a1bf5718e2d1dc",
+        "after": "101e762bf5642c2b7b5d3c7e97517ca473fdc91bee62955ca2a1bf5718e2d1dc"
+      },
+      "pulsarark_lab/lifecycle.py": {
+        "before": "9f40b71a188194454549d7c4f724de9dd92968fd0c6c9f56659d815e9d2d811a",
+        "after": "9f40b71a188194454549d7c4f724de9dd92968fd0c6c9f56659d815e9d2d811a"
+      },
+      "pulsarark_lab/living_world.py": {
+        "before": "e97f0d6ef5c7a7ecb04568554c6ddc2e59443736a1763665cef642e578eaa24a",
+        "after": "e97f0d6ef5c7a7ecb04568554c6ddc2e59443736a1763665cef642e578eaa24a"
+      },
+      "pulsarark_lab/merge_plan.py": {
+        "before": "bc207fa626a0716bc47d23737df9ed3ffa5414093e3144d1c73c7963f579d017",
+        "after": "bc207fa626a0716bc47d23737df9ed3ffa5414093e3144d1c73c7963f579d017"
+      },
+      "pulsarark_lab/merge_rehearsal.py": {
+        "before": "f3bc584e855ac7527e0700c51d60126da55b742fc86068b998063859a190d71f",
+        "after": "f3bc584e855ac7527e0700c51d60126da55b742fc86068b998063859a190d71f"
+      },
+      "pulsarark_lab/navigation.py": {
+        "before": "0dc5da10165fd1e24170e61e827c61f0aef1f8c90e7a8776a0f14e68a5e8b340",
+        "after": "0dc5da10165fd1e24170e61e827c61f0aef1f8c90e7a8776a0f14e68a5e8b340"
+      },
+      "pulsarark_lab/orbital_stations.py": {
+        "before": "a5fd07aebf9d05a2f264413a2bf5e210e77cceb0a8af7ec07ff1db38bfb16879",
+        "after": "a5fd07aebf9d05a2f264413a2bf5e210e77cceb0a8af7ec07ff1db38bfb16879"
+      },
+      "pulsarark_lab/orbits.py": {
+        "before": "b2d909cf19c24f65b91c82d9f7cfc8f1362914e81f7c2e9426b9f61856c05af1",
+        "after": "b2d909cf19c24f65b91c82d9f7cfc8f1362914e81f7c2e9426b9f61856c05af1"
+      },
+      "pulsarark_lab/planet_rts.py": {
+        "before": "f1a3f67cb5ece2e9e91ae5990bcc38324100695399bbad03c1ecd6e379f007f6",
+        "after": "f1a3f67cb5ece2e9e91ae5990bcc38324100695399bbad03c1ecd6e379f007f6"
+      },
+      "pulsarark_lab/planetary_autopilot.py": {
+        "before": "fc267007141552f9b0924917d9d673910dc66afef537d75882eda991e4eba32c",
+        "after": "fc267007141552f9b0924917d9d673910dc66afef537d75882eda991e4eba32c"
+      },
+      "pulsarark_lab/planetary_battlefield.py": {
+        "before": "fb4902bc76794d09ee353b98c848407af2f476a5c9861deb57ca6155e157ffd6",
+        "after": "fb4902bc76794d09ee353b98c848407af2f476a5c9861deb57ca6155e157ffd6"
+      },
+      "pulsarark_lab/planetary_combat.py": {
+        "before": "8c9dea98304336628da9be4500d8a29f281e5a6d7986701e4ab74c6ebbbc663b",
+        "after": "8c9dea98304336628da9be4500d8a29f281e5a6d7986701e4ab74c6ebbbc663b"
+      },
+      "pulsarark_lab/planetary_endgame.py": {
+        "before": "6ba8b53a6854b05a114c6ed044c5f930b4fba3445ffdb12bb6a38d150fba1c87",
+        "after": "6ba8b53a6854b05a114c6ed044c5f930b4fba3445ffdb12bb6a38d150fba1c87"
+      },
+      "pulsarark_lab/planetary_factions.py": {
+        "before": "e45a0632c777a40558fa7a74eb9f04117dd023c82b4a90c44b744272d96e468d",
+        "after": "e45a0632c777a40558fa7a74eb9f04117dd023c82b4a90c44b744272d96e468d"
+      },
+      "pulsarark_lab/planetary_layout.py": {
+        "before": "6ad6967051c00c678702b3259fe2c6fd7489da1c2acc05f94ef608bc5734d4de",
+        "after": "6ad6967051c00c678702b3259fe2c6fd7489da1c2acc05f94ef608bc5734d4de"
+      },
+      "pulsarark_lab/planetary_logistics.py": {
+        "before": "6e7299d94f9d71aa120bcebf6d27096b5f93d5bd0b44e070436725f89b2c119c",
+        "after": "6e7299d94f9d71aa120bcebf6d27096b5f93d5bd0b44e070436725f89b2c119c"
+      },
+      "pulsarark_lab/planetary_movement.py": {
+        "before": "1038e41b9e9f1679e0deb10dc78b24e4e403bf39e066b112fc7ac23e62ac1f34",
+        "after": "1038e41b9e9f1679e0deb10dc78b24e4e403bf39e066b112fc7ac23e62ac1f34"
+      },
+      "pulsarark_lab/planetary_operations.py": {
+        "before": "936dc7050d58682ed933299b295bf4752474dbc3fa83b5a59fb82b9d5bade6bd",
+        "after": "936dc7050d58682ed933299b295bf4752474dbc3fa83b5a59fb82b9d5bade6bd"
+      },
+      "pulsarark_lab/planetary_recon.py": {
+        "before": "ada931da0b98562dc96afe70b6b3130ff6640c9723c74afc1a20b8fc9995275a",
+        "after": "ada931da0b98562dc96afe70b6b3130ff6640c9723c74afc1a20b8fc9995275a"
+      },
+      "pulsarark_lab/planetary_spatial.py": {
+        "before": "ca140c4f6b65ec978f2b0a2713a1dfb403f4929517489684b4f1fe0a22c974b2",
+        "after": "ca140c4f6b65ec978f2b0a2713a1dfb403f4929517489684b4f1fe0a22c974b2"
+      },
+      "pulsarark_lab/planetary_tactics.py": {
+        "before": "9ac143019627224dcbf3290565505cb68205cb40a31673fa1942c6236771d893",
+        "after": "9ac143019627224dcbf3290565505cb68205cb40a31673fa1942c6236771d893"
+      },
+      "pulsarark_lab/planetary_terrain.py": {
+        "before": "67b7412531e399ac9773a43be526e6ead1089ffd555eb3cb0abf62eb8945c22e",
+        "after": "67b7412531e399ac9773a43be526e6ead1089ffd555eb3cb0abf62eb8945c22e"
+      },
+      "pulsarark_lab/production.py": {
+        "before": "5a545efeb1162c071a6100f436387fc6dbce6e7561ff22d6cc03f936ab1a6963",
+        "after": "5a545efeb1162c071a6100f436387fc6dbce6e7561ff22d6cc03f936ab1a6963"
+      },
+      "pulsarark_lab/quests.py": {
+        "before": "b75f1157080b8e2c17b9411edab29c4e10d6921a31092543fab503adf96b56b8",
+        "after": "b75f1157080b8e2c17b9411edab29c4e10d6921a31092543fab503adf96b56b8"
+      },
+      "pulsarark_lab/refinery_service.py": {
+        "before": "3866082f25774401fa1abd81329d950f35e3dc61c94b91374b2b77b4d26f1987",
+        "after": "3866082f25774401fa1abd81329d950f35e3dc61c94b91374b2b77b4d26f1987"
+      },
+      "pulsarark_lab/replication.py": {
+        "before": "62da1df4ba5f6cb11c4d9d8c0bf744b3d0f0beb5dac5ae35640a4fd6f6e10f36",
+        "after": "62da1df4ba5f6cb11c4d9d8c0bf744b3d0f0beb5dac5ae35640a4fd6f6e10f36"
+      },
+      "pulsarark_lab/research.py": {
+        "before": "664fbba9463f7560b91a364b43d77fa2019d5dab4ac5107696427eb9b6afc581",
+        "after": "664fbba9463f7560b91a364b43d77fa2019d5dab4ac5107696427eb9b6afc581"
+      },
+      "pulsarark_lab/revision.py": {
+        "before": "2b0e16dc0d40ffd86c4f80b0ed5b7600f879798d34798d2bfaa1ff717391e9e8",
+        "after": "2b0e16dc0d40ffd86c4f80b0ed5b7600f879798d34798d2bfaa1ff717391e9e8"
+      },
+      "pulsarark_lab/rts_objective_strategy.py": {
+        "before": "0c02eaa72208340b1a4c9b8ed56bebf914bc6a671c5816b6304b7005ac948199",
+        "after": "0c02eaa72208340b1a4c9b8ed56bebf914bc6a671c5816b6304b7005ac948199"
+      },
+      "pulsarark_lab/rts_rules.py": {
+        "before": "abc159522525df0776a0e7bc267d591b7b82ebd9a9c0e255b1d6917e2a8a6120",
+        "after": "abc159522525df0776a0e7bc267d591b7b82ebd9a9c0e255b1d6917e2a8a6120"
+      },
+      "pulsarark_lab/rts_strategy.py": {
+        "before": "eee1bc7900c0d0b444e145ac8df5834d46175a5015ed830f7157b13eaac6a029",
+        "after": "eee1bc7900c0d0b444e145ac8df5834d46175a5015ed830f7157b13eaac6a029"
+      },
+      "pulsarark_lab/ship_systems.py": {
+        "before": "b55aed9050e41e3f26146d3a336e2f1535dba4e6284ca5c9749b2b20ff232a6e",
+        "after": "b55aed9050e41e3f26146d3a336e2f1535dba4e6284ca5c9749b2b20ff232a6e"
+      },
+      "pulsarark_lab/space_combat.py": {
+        "before": "ac8408b6cebc1762fa8598faeb7437fff4845a65e57f5a53e07f05f826a3e027",
+        "after": "ac8408b6cebc1762fa8598faeb7437fff4845a65e57f5a53e07f05f826a3e027"
+      },
+      "pulsarark_lab/story.py": {
+        "before": "4b44892f132286be80d7eadb7cbb16f22fc4d60c1d21bec2bff864c68de8bafe",
+        "after": "4b44892f132286be80d7eadb7cbb16f22fc4d60c1d21bec2bff864c68de8bafe"
+      },
+      "pulsarark_lab/tactical_groups.py": {
+        "before": "1ca4e3dd03b83c7afd49feb9e9a93476f4bc26b503b99a6fa6702c4d73d2c8a6",
+        "after": "1ca4e3dd03b83c7afd49feb9e9a93476f4bc26b503b99a6fa6702c4d73d2c8a6"
+      },
+      "pulsarark_lab/universe.py": {
+        "before": "8f85ccaa3f59c219156ac81b1c46dc2bf9ef93a8556f4fc3367503c88a25bfbd",
+        "after": "8f85ccaa3f59c219156ac81b1c46dc2bf9ef93a8556f4fc3367503c88a25bfbd"
+      },
+      "tools/operation_demo.py": {
+        "before": "133f0f6326d47c07b82c10ef07ff7fecf93197e4f9ee3cbc1991a05b451c99c6",
+        "after": "133f0f6326d47c07b82c10ef07ff7fecf93197e4f9ee3cbc1991a05b451c99c6"
+      },
+      "tools/frontier_demo.py": {
+        "before": "b578748dd3ff93e35903f9a36f6e39dbc3286dd162b611710ed6a378665b38a2",
+        "after": "b578748dd3ff93e35903f9a36f6e39dbc3286dd162b611710ed6a378665b38a2"
+      },
+      "tools/space_combat_demo.py": {
+        "before": "1c5ef7f9250deea1e46cd25b2a373c9482f90f6641514abcb3499aaa55e65c76",
+        "after": "1c5ef7f9250deea1e46cd25b2a373c9482f90f6641514abcb3499aaa55e65c76"
+      }
+    }
+  },
+  "inherited_art_shaders_scenes": {
+    "count": 108,
+    "identical": true,
+    "changed": [],
+    "files": {
+      "godot_addon/pulsarark_visuals/accretion_disc.gdshader": {
+        "before": "3e8f056d065b566217b6be4393ea7cccd80747185f00d08b1d8d1b05293b9814",
+        "after": "3e8f056d065b566217b6be4393ea7cccd80747185f00d08b1d8d1b05293b9814"
+      },
+      "godot_addon/pulsarark_visuals/assets/ark_01_lod0.glb": {
+        "before": "4b4246d7b23250a88a5d2d22a9568b453e951e35d3bf914384bd4b2019f12f69",
+        "after": "4b4246d7b23250a88a5d2d22a9568b453e951e35d3bf914384bd4b2019f12f69"
+      },
+      "godot_addon/pulsarark_visuals/assets/ark_01_lod1.glb": {
+        "before": "19cb1906c1065c9bc85c05f936b95e634ab2f7e9eeb36f813bab5318dc7169a8",
+        "after": "19cb1906c1065c9bc85c05f936b95e634ab2f7e9eeb36f813bab5318dc7169a8"
+      },
+      "godot_addon/pulsarark_visuals/assets/nebula_mask.png": {
+        "before": "db61a4352d8586f01035c7c5b38dfad471123cc81cbe483fa13de222385a7aca",
+        "after": "db61a4352d8586f01035c7c5b38dfad471123cc81cbe483fa13de222385a7aca"
+      },
+      "godot_addon/pulsarark_visuals/assets/pa_harvester.glb": {
+        "before": "1fb18f3533f9532b760eaab016fd69b7c1fc8e4d3d44e6260344117618890eb0",
+        "after": "1fb18f3533f9532b760eaab016fd69b7c1fc8e4d3d44e6260344117618890eb0"
+      },
+      "godot_addon/pulsarark_visuals/assets/pa_observatory.glb": {
+        "before": "11af9d8c7e989fd0dad16fa5165dba3f28b81a6b4d2a9d569c09ff61d76dee02",
+        "after": "11af9d8c7e989fd0dad16fa5165dba3f28b81a6b4d2a9d569c09ff61d76dee02"
+      },
+      "godot_addon/pulsarark_visuals/assets/pa_scout.glb": {
+        "before": "0dd69814d2580145c3a54dc0c1ca5f1b40e55be46bdcc54f925fd07890e4dc61",
+        "after": "0dd69814d2580145c3a54dc0c1ca5f1b40e55be46bdcc54f925fd07890e4dc61"
+      },
+      "godot_addon/pulsarark_visuals/assets/pa_station_logistics_hub.glb": {
+        "before": "6477574453be5617402701e6640c4e8f70d46fbb71ff670053966840c55b1be0",
+        "after": "6477574453be5617402701e6640c4e8f70d46fbb71ff670053966840c55b1be0"
+      },
+      "godot_addon/pulsarark_visuals/assets/pa_station_observatory.glb": {
+        "before": "e15016f89d54b9b45dc1c0bc19630cc7d0460a21379a99501ebc535f07212a01",
+        "after": "e15016f89d54b9b45dc1c0bc19630cc7d0460a21379a99501ebc535f07212a01"
+      },
+      "godot_addon/pulsarark_visuals/assets/pa_station_shipyard.glb": {
+        "before": "e0cf8aed09457a07dc3c7d2811fa3233d6148591f679c57cfe8fd6aa1f01a6e1",
+        "after": "e0cf8aed09457a07dc3c7d2811fa3233d6148591f679c57cfe8fd6aa1f01a6e1"
+      },
+      "godot_addon/pulsarark_visuals/assets/pa_warden.glb": {
+        "before": "77743239500474d1f974a756c6295cb9614632d399b3f2449525f685b59d3809",
+        "after": "77743239500474d1f974a756c6295cb9614632d399b3f2449525f685b59d3809"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/ark/factory.glb": {
+        "before": "88ac8e73f3ccb0b31a51a2d1cad4790713e93a6456d5eba424548ded60ed1d84",
+        "after": "88ac8e73f3ccb0b31a51a2d1cad4790713e93a6456d5eba424548ded60ed1d84"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/ark/generator.glb": {
+        "before": "a5d8c7efbecc1b40b69400f6189c9509445c359f11331c7f5166dcd558e50d58",
+        "after": "a5d8c7efbecc1b40b69400f6189c9509445c359f11331c7f5166dcd558e50d58"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/ark/harvester.glb": {
+        "before": "99e8e83fd0884836913e547e8b9126d5fcabc7f7aa7a300d82e95aea321e7545",
+        "after": "99e8e83fd0884836913e547e8b9126d5fcabc7f7aa7a300d82e95aea321e7545"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/ark/hq.glb": {
+        "before": "0f4d08afd79ad41ab5fab2b8ed458ef62166b961d23ed84809b6629f3a5ab1c2",
+        "after": "0f4d08afd79ad41ab5fab2b8ed458ef62166b961d23ed84809b6629f3a5ab1c2"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/ark/refinery.glb": {
+        "before": "ff020f3261f647dabdb393dde085b494175f5f60eee209d32ec0376285be8d90",
+        "after": "ff020f3261f647dabdb393dde085b494175f5f60eee209d32ec0376285be8d90"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/ark/rover.glb": {
+        "before": "ab51be7739fa242b230f1c70dcfa46e5893d9f255209f5848b2bc3b70e240d93",
+        "after": "ab51be7739fa242b230f1c70dcfa46e5893d9f255209f5848b2bc3b70e240d93"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/ark/scout.glb": {
+        "before": "30a44c9223a73579ef83ba03963ab4813d56317b617481c5938bab0efbd1bc0a",
+        "after": "30a44c9223a73579ef83ba03963ab4813d56317b617481c5938bab0efbd1bc0a"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/ark/warden.glb": {
+        "before": "403d3df587b7b8a03513b4b01de1b38494095302738c2ce94a522313d8a2320f",
+        "after": "403d3df587b7b8a03513b4b01de1b38494095302738c2ce94a522313d8a2320f"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/concord/factory.glb": {
+        "before": "c24160e70e6577b335c8b4d61e7d64f74123957f01270bc5b18038061c4ab720",
+        "after": "c24160e70e6577b335c8b4d61e7d64f74123957f01270bc5b18038061c4ab720"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/concord/generator.glb": {
+        "before": "28039b3fe198a9f332392cbbc74762cae79772a0ede3dee961fd490d619d407c",
+        "after": "28039b3fe198a9f332392cbbc74762cae79772a0ede3dee961fd490d619d407c"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/concord/harvester.glb": {
+        "before": "7e823f6a96bcffd4de9076e4eccf1a000eebfc5f9dafd5809dd9f7e810380684",
+        "after": "7e823f6a96bcffd4de9076e4eccf1a000eebfc5f9dafd5809dd9f7e810380684"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/concord/hq.glb": {
+        "before": "49cdd84c89e1390fa2939096d1b656b65ebf6fa91cc2882724bf57fbf0e8c43a",
+        "after": "49cdd84c89e1390fa2939096d1b656b65ebf6fa91cc2882724bf57fbf0e8c43a"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/concord/refinery.glb": {
+        "before": "7ed5471ea4f03418de08409e5345ef6f6694143c13a236a06c2e2d5c301344a1",
+        "after": "7ed5471ea4f03418de08409e5345ef6f6694143c13a236a06c2e2d5c301344a1"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/concord/rover.glb": {
+        "before": "d68bd75628a219288eafd143e6e3ed64add0e76f8a2558e4c7c5e76c10dd609c",
+        "after": "d68bd75628a219288eafd143e6e3ed64add0e76f8a2558e4c7c5e76c10dd609c"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/concord/scout.glb": {
+        "before": "d8434fcd5c7dae6b2bb71c37189c6986f513c5b5f90daca8bc04f5bba5b1e64b",
+        "after": "d8434fcd5c7dae6b2bb71c37189c6986f513c5b5f90daca8bc04f5bba5b1e64b"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/concord/warden.glb": {
+        "before": "0f28fd537b288734960ef8cc45b42b4f33f9052740e085ab516e888f2e5cd11d",
+        "after": "0f28fd537b288734960ef8cc45b42b4f33f9052740e085ab516e888f2e5cd11d"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/frontier/factory.glb": {
+        "before": "acaac4d566b7bc1c43ac7ea1e86e5f23b4e8c976deeb13b61e689dac4998eda7",
+        "after": "acaac4d566b7bc1c43ac7ea1e86e5f23b4e8c976deeb13b61e689dac4998eda7"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/frontier/generator.glb": {
+        "before": "d1568b16c6ab17973d91202575b54b08bd2df00afa585b19d0c6e1c8ddd20d43",
+        "after": "d1568b16c6ab17973d91202575b54b08bd2df00afa585b19d0c6e1c8ddd20d43"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/frontier/harvester.glb": {
+        "before": "ef4edbc86f713658bd41a5fcb478e12aa2b36cd33b87e9783f02c3ba4bc1f259",
+        "after": "ef4edbc86f713658bd41a5fcb478e12aa2b36cd33b87e9783f02c3ba4bc1f259"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/frontier/hq.glb": {
+        "before": "3602fa582cce7cca9022bad41a350aea4d232062c4d67d32660acf5cdfdba3db",
+        "after": "3602fa582cce7cca9022bad41a350aea4d232062c4d67d32660acf5cdfdba3db"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/frontier/refinery.glb": {
+        "before": "a002f1434118dee6981c38e1be18aae0cb738aede3a45d8c9f38302f96b6cde1",
+        "after": "a002f1434118dee6981c38e1be18aae0cb738aede3a45d8c9f38302f96b6cde1"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/frontier/rover.glb": {
+        "before": "d579d98dc979def01c688fc773ee391a8127340adbcc18d599e19fa336877e88",
+        "after": "d579d98dc979def01c688fc773ee391a8127340adbcc18d599e19fa336877e88"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/frontier/scout.glb": {
+        "before": "acafc387be583bf95519eba8cc746b98bd839d0b2f28b99c528dae6b92949e26",
+        "after": "acafc387be583bf95519eba8cc746b98bd839d0b2f28b99c528dae6b92949e26"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/frontier/warden.glb": {
+        "before": "9a1b0c517d7a9799f5aa4687c1e6934b7917803f57f389eeedc034262ac4eee8",
+        "after": "9a1b0c517d7a9799f5aa4687c1e6934b7917803f57f389eeedc034262ac4eee8"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/basalt_albedo.png": {
+        "before": "02a9655b3b7e697e5110a37241af6b37bfaa2029e411a682932d5214ef780477",
+        "after": "02a9655b3b7e697e5110a37241af6b37bfaa2029e411a682932d5214ef780477"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/basalt_normal.png": {
+        "before": "93563aba92cdf45d2ab35b78d29ba643d91fe3a7d9232b5bbd94bef4d4452228",
+        "after": "93563aba92cdf45d2ab35b78d29ba643d91fe3a7d9232b5bbd94bef4d4452228"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/basalt_orm.png": {
+        "before": "07ff9e16eb5d8ceec754407c6294231c6188cf9168f8989d15fae85f9434353a",
+        "after": "07ff9e16eb5d8ceec754407c6294231c6188cf9168f8989d15fae85f9434353a"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/concrete_albedo.png": {
+        "before": "0a672059bce221aa9196624f70bd0c5be0d6ca33d87de5ed11b8cdcd28ba75ad",
+        "after": "0a672059bce221aa9196624f70bd0c5be0d6ca33d87de5ed11b8cdcd28ba75ad"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/concrete_normal.png": {
+        "before": "5de3232ba736867e2b0e5d5c5d1b9b233de9d041d6cb27913ad35e6b3abdd4a4",
+        "after": "5de3232ba736867e2b0e5d5c5d1b9b233de9d041d6cb27913ad35e6b3abdd4a4"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/concrete_orm.png": {
+        "before": "40f644a8278459ffce0e981258c23b592cea947488ece1800fb9670ea2a63a03",
+        "after": "40f644a8278459ffce0e981258c23b592cea947488ece1800fb9670ea2a63a03"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/grass_albedo.png": {
+        "before": "7bea63c33d47e39ba8d1e221260750d1f70dfbc53fb2071bd09cc3e9f26c928f",
+        "after": "7bea63c33d47e39ba8d1e221260750d1f70dfbc53fb2071bd09cc3e9f26c928f"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/grass_normal.png": {
+        "before": "5952843365a1538f97fdb0025d0883d2b717b25d6b4b638857ca20e5f32e1d6a",
+        "after": "5952843365a1538f97fdb0025d0883d2b717b25d6b4b638857ca20e5f32e1d6a"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/grass_orm.png": {
+        "before": "5c3f57ce04c00cd3673a14c56a6bf72087d1cc4a0178fdeaefb6296db8de402b",
+        "after": "5c3f57ce04c00cd3673a14c56a6bf72087d1cc4a0178fdeaefb6296db8de402b"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/ice_albedo.png": {
+        "before": "54abf1e11415888e83146f666c02feee97a424a31347b9355525b2ff4fab0084",
+        "after": "54abf1e11415888e83146f666c02feee97a424a31347b9355525b2ff4fab0084"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/ice_normal.png": {
+        "before": "7012aac12521fc09d7614c12d5a46adc16ed146f39ecc51b3a3fb8253d83b670",
+        "after": "7012aac12521fc09d7614c12d5a46adc16ed146f39ecc51b3a3fb8253d83b670"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/ice_orm.png": {
+        "before": "516f1474f967ddd1634e1a1910758e03084e19a7081ba1bd0240c5f654183ae5",
+        "after": "516f1474f967ddd1634e1a1910758e03084e19a7081ba1bd0240c5f654183ae5"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/lava_albedo.png": {
+        "before": "790a75293cfd7cb723a265728ea111d5c8a8d438d0b88152548c2d23b2960a34",
+        "after": "790a75293cfd7cb723a265728ea111d5c8a8d438d0b88152548c2d23b2960a34"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/lava_normal.png": {
+        "before": "93563aba92cdf45d2ab35b78d29ba643d91fe3a7d9232b5bbd94bef4d4452228",
+        "after": "93563aba92cdf45d2ab35b78d29ba643d91fe3a7d9232b5bbd94bef4d4452228"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/lava_orm.png": {
+        "before": "5f0e2a0375e7a3573e2998cc76a9bb570db00eef9c945ae5b40bffb0832186eb",
+        "after": "5f0e2a0375e7a3573e2998cc76a9bb570db00eef9c945ae5b40bffb0832186eb"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/metal_albedo.png": {
+        "before": "79ef5a9d4ebaea52f6f67f163a998fe22a77a6717f60662b7030185bf86dd2af",
+        "after": "79ef5a9d4ebaea52f6f67f163a998fe22a77a6717f60662b7030185bf86dd2af"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/metal_normal.png": {
+        "before": "a9aa9d039fdcce2bf9d3fffa5343b823a644711e7d0d242eca0593bbbb57dbd2",
+        "after": "a9aa9d039fdcce2bf9d3fffa5343b823a644711e7d0d242eca0593bbbb57dbd2"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/metal_orm.png": {
+        "before": "dd64b04c1158523f2ae7b8fee3f8b98a9b74fff0963c04c6e36519e2051ac1b7",
+        "after": "dd64b04c1158523f2ae7b8fee3f8b98a9b74fff0963c04c6e36519e2051ac1b7"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/regolith_albedo.png": {
+        "before": "6c82795ef70e94b1d4d10d47108227d9203b7df0386d367c76d4d2ced444e01e",
+        "after": "6c82795ef70e94b1d4d10d47108227d9203b7df0386d367c76d4d2ced444e01e"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/regolith_normal.png": {
+        "before": "fcd5227e3e7d5cfb290e9098600449237e0dd1f4595449d6abcbacc395c50a17",
+        "after": "fcd5227e3e7d5cfb290e9098600449237e0dd1f4595449d6abcbacc395c50a17"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/regolith_orm.png": {
+        "before": "b3d5fd27b83300ae9f86bf1ddd4e3a5f1d344f65452474593a8655119d64ef85",
+        "after": "b3d5fd27b83300ae9f86bf1ddd4e3a5f1d344f65452474593a8655119d64ef85"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/sand_albedo.png": {
+        "before": "c545400b9e8031d5a65b72f9dcd0f543eb3e13413b3b4af14f38bcc4292a091e",
+        "after": "c545400b9e8031d5a65b72f9dcd0f543eb3e13413b3b4af14f38bcc4292a091e"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/sand_normal.png": {
+        "before": "e71e3322824423416f09f33fba61d4799aee284bdab64890351eae15a938d121",
+        "after": "e71e3322824423416f09f33fba61d4799aee284bdab64890351eae15a938d121"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/sand_orm.png": {
+        "before": "d47965183ae9c6ba1e933e3564156a1a13031ac87aaf5d2afaec9be39447c489",
+        "after": "d47965183ae9c6ba1e933e3564156a1a13031ac87aaf5d2afaec9be39447c489"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/soil_albedo.png": {
+        "before": "3a932fb6f8302755e6eb10a18e0a4826e7819f3a4d1fa59d11b6f600d9986f33",
+        "after": "3a932fb6f8302755e6eb10a18e0a4826e7819f3a4d1fa59d11b6f600d9986f33"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/soil_normal.png": {
+        "before": "608ba0189fddf890b9ffcc9fa93c4d621a6ddd406c400c52d02b7395475fc73a",
+        "after": "608ba0189fddf890b9ffcc9fa93c4d621a6ddd406c400c52d02b7395475fc73a"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/soil_orm.png": {
+        "before": "dfd5036848fab3976eb1290e2634c48852f5d97a6c7aba4284f63f297664a89e",
+        "after": "dfd5036848fab3976eb1290e2634c48852f5d97a6c7aba4284f63f297664a89e"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/water_albedo.png": {
+        "before": "f5e2e1089c7f3c280528efef21dc64ffb5bb07d4da69c39e1426dd725e1ed801",
+        "after": "f5e2e1089c7f3c280528efef21dc64ffb5bb07d4da69c39e1426dd725e1ed801"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/water_normal.png": {
+        "before": "98140a80f4a12295fb7bcd8c08f502872c65881e4b2721eeecc6c8d85914dd80",
+        "after": "98140a80f4a12295fb7bcd8c08f502872c65881e4b2721eeecc6c8d85914dd80"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/materials/water_orm.png": {
+        "before": "5d3b77567e82383eaea06c4f1778e64508159c93b15a210bf5fff91b8c435448",
+        "after": "5d3b77567e82383eaea06c4f1778e64508159c93b15a210bf5fff91b8c435448"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/meridian/factory.glb": {
+        "before": "81bbf6d612065c89970401851ad8ac61ea1804d364867191703a37aeef844284",
+        "after": "81bbf6d612065c89970401851ad8ac61ea1804d364867191703a37aeef844284"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/meridian/generator.glb": {
+        "before": "071182890b9ab522cc2ec3edba4893c65520983bcf447b606b14e40ee6300650",
+        "after": "071182890b9ab522cc2ec3edba4893c65520983bcf447b606b14e40ee6300650"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/meridian/harvester.glb": {
+        "before": "c6dde2670df07b6402f5994c0d825999bd8e9c5cfde8533d931569b4b2a8a2c1",
+        "after": "c6dde2670df07b6402f5994c0d825999bd8e9c5cfde8533d931569b4b2a8a2c1"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/meridian/hq.glb": {
+        "before": "f05ab9b4473df778aece09609551f219b111ab3df91db9019cbfb83d28314303",
+        "after": "f05ab9b4473df778aece09609551f219b111ab3df91db9019cbfb83d28314303"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/meridian/refinery.glb": {
+        "before": "e676d589f4e48abf7f98fd120fcdece09c1dc634cb514c18beb9c03e551d6705",
+        "after": "e676d589f4e48abf7f98fd120fcdece09c1dc634cb514c18beb9c03e551d6705"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/meridian/rover.glb": {
+        "before": "bb0e9e0f5f8683f4ab649c92f99a217ab44e16100d39f3ee800286a1d339cb24",
+        "after": "bb0e9e0f5f8683f4ab649c92f99a217ab44e16100d39f3ee800286a1d339cb24"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/meridian/scout.glb": {
+        "before": "41924f6535318770f28d9642322dbdf49f5e7f37dd945a7edd31a6c0226d339f",
+        "after": "41924f6535318770f28d9642322dbdf49f5e7f37dd945a7edd31a6c0226d339f"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/meridian/warden.glb": {
+        "before": "6610ec91242a848ad7d4e34589e9756a7788de51c8121f0040c1b99938dd5210",
+        "after": "6610ec91242a848ad7d4e34589e9756a7788de51c8121f0040c1b99938dd5210"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/mycel/factory.glb": {
+        "before": "b0d808b0799ceeefd810adf5db6e244b00f07163793fd0d98ab929c3240a046d",
+        "after": "b0d808b0799ceeefd810adf5db6e244b00f07163793fd0d98ab929c3240a046d"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/mycel/generator.glb": {
+        "before": "e3fe426a9bca071a215ecf98879979e74d09be30d42cf7d15295eac385cadd5d",
+        "after": "e3fe426a9bca071a215ecf98879979e74d09be30d42cf7d15295eac385cadd5d"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/mycel/harvester.glb": {
+        "before": "0d977d573e34a01accfb665c848ea8f2f36fb7ec8e4f17c0773d7a909c61cd2d",
+        "after": "0d977d573e34a01accfb665c848ea8f2f36fb7ec8e4f17c0773d7a909c61cd2d"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/mycel/hq.glb": {
+        "before": "e085498bf3f13e76bcb787ed2bbd31d3c437289a847b1241cb4d97246b1c95f0",
+        "after": "e085498bf3f13e76bcb787ed2bbd31d3c437289a847b1241cb4d97246b1c95f0"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/mycel/refinery.glb": {
+        "before": "5650e317235e602f6d53cd160aaa42f06c0f223e96fabcb47eab2a64fdbae6fd",
+        "after": "5650e317235e602f6d53cd160aaa42f06c0f223e96fabcb47eab2a64fdbae6fd"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/mycel/rover.glb": {
+        "before": "95bfaede3087934e0c1c8bf09520f735b63fea2909c5552004646c580dc2a05e",
+        "after": "95bfaede3087934e0c1c8bf09520f735b63fea2909c5552004646c580dc2a05e"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/mycel/scout.glb": {
+        "before": "3dcf5a74776106b8e21f59ba8618e1ba82d8b45e59a2d77eab71939674f093d7",
+        "after": "3dcf5a74776106b8e21f59ba8618e1ba82d8b45e59a2d77eab71939674f093d7"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/mycel/warden.glb": {
+        "before": "c1f8272166b1bcbb0a7cbcb7e07f490f7af0c49a7f0bc10b7f8112d6021f124f",
+        "after": "c1f8272166b1bcbb0a7cbcb7e07f490f7af0c49a7f0bc10b7f8112d6021f124f"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/props/antenna.glb": {
+        "before": "089a24ace43bc0033de6fe3e8dd083355a183ad3f735b22a1ab53165143ceadc",
+        "after": "089a24ace43bc0033de6fe3e8dd083355a183ad3f735b22a1ab53165143ceadc"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/props/basalt_spire.glb": {
+        "before": "10b9e2e52c0df88c4230387d47f58b49343ec60f190044241d5b1bb3d3648a5b",
+        "after": "10b9e2e52c0df88c4230387d47f58b49343ec60f190044241d5b1bb3d3648a5b"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/props/boulder.glb": {
+        "before": "5799257d1c33703887859bd031236749f198e04f7e8603dd11cdd28699b5c737",
+        "after": "5799257d1c33703887859bd031236749f198e04f7e8603dd11cdd28699b5c737"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/props/container.glb": {
+        "before": "d5770887e4c5c272d23bc1039c7b6210c0e4a9bb3b6f87dd898b0e119f23d9f9",
+        "after": "d5770887e4c5c272d23bc1039c7b6210c0e4a9bb3b6f87dd898b0e119f23d9f9"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/props/habitat.glb": {
+        "before": "a53d106b1009bd85a277db17c269049c855f6bb1fc50a7256ef6584d0df95102",
+        "after": "a53d106b1009bd85a277db17c269049c855f6bb1fc50a7256ef6584d0df95102"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/props/ice_spire.glb": {
+        "before": "bdfe3e41450b067b2ff50a8a110d2564658ad3948387c1b329a30b9e2a412a86",
+        "after": "bdfe3e41450b067b2ff50a8a110d2564658ad3948387c1b329a30b9e2a412a86"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/props/ruin.glb": {
+        "before": "fc945cdc262b5687075105a00a5f85e281c1e628ddb50a496b1d03e2e741e0ac",
+        "after": "fc945cdc262b5687075105a00a5f85e281c1e628ddb50a496b1d03e2e741e0ac"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/props/shrub.glb": {
+        "before": "7f6eea3321d7c9537d82d3d9ad22ae16e165741bab63e0b121d9b89a309a1dce",
+        "after": "7f6eea3321d7c9537d82d3d9ad22ae16e165741bab63e0b121d9b89a309a1dce"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/props/tree_broadleaf.glb": {
+        "before": "69072026256e750a518d5c5f72118eb087411ab82ad304a97fbf3ddc9b080955",
+        "after": "69072026256e750a518d5c5f72118eb087411ab82ad304a97fbf3ddc9b080955"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/props/tree_conifer.glb": {
+        "before": "7ee9175e5fb81416dd2b4ea250f28c2f6927a411175dcfab0fae713cc5b89dc3",
+        "after": "7ee9175e5fb81416dd2b4ea250f28c2f6927a411175dcfab0fae713cc5b89dc3"
+      },
+      "godot_addon/pulsarark_visuals/atmosphere_rim.gdshader": {
+        "before": "2e38bbea8ccb4ee701f90231daebb6ffaec8803b4207c710c97e49d57ceeab77",
+        "after": "2e38bbea8ccb4ee701f90231daebb6ffaec8803b4207c710c97e49d57ceeab77"
+      },
+      "godot_addon/pulsarark_visuals/celestial_gallery.tscn": {
+        "before": "88b6c67bb8dfc270b8b10fa94c588bb87c27d68b09df03550cce5a11a065393c",
+        "after": "88b6c67bb8dfc270b8b10fa94c588bb87c27d68b09df03550cce5a11a065393c"
+      },
+      "godot_addon/pulsarark_visuals/celestial_terrain.gdshader": {
+        "before": "79f0b004e444cf417285bf180bb78eb5dbcbe56de3b8627ca748914052601fea",
+        "after": "79f0b004e444cf417285bf180bb78eb5dbcbe56de3b8627ca748914052601fea"
+      },
+      "godot_addon/pulsarark_visuals/galaxy_preview.tscn": {
+        "before": "959998cdc454bc51f1672ee860b7a27b89303e0fb3232ac6ebf8d1094c99deed",
+        "after": "959998cdc454bc51f1672ee860b7a27b89303e0fb3232ac6ebf8d1094c99deed"
+      },
+      "godot_addon/pulsarark_visuals/gas_bands.gdshader": {
+        "before": "71368985606314a3e90cad4d978d42fa929d83e32ab344972852f18d2031fc21",
+        "after": "71368985606314a3e90cad4d978d42fa929d83e32ab344972852f18d2031fc21"
+      },
+      "godot_addon/pulsarark_visuals/nebula_layers.gdshader": {
+        "before": "1e3a196b55f0c0b7eb24a83a5ee1268e58a5fdbdaf388558e36cc4699a12b679",
+        "after": "1e3a196b55f0c0b7eb24a83a5ee1268e58a5fdbdaf388558e36cc4699a12b679"
+      },
+      "godot_addon/pulsarark_visuals/operation_preview.tscn": {
+        "before": "9eadc87b0830f2d39c88ca7b40816bd2facf25c97832de23eea8b945a710170c",
+        "after": "9eadc87b0830f2d39c88ca7b40816bd2facf25c97832de23eea8b945a710170c"
+      },
+      "godot_addon/pulsarark_visuals/planet_surface.gdshader": {
+        "before": "3c928a59afb6b2f16efc043f7f4aa56f01faa6902450a2b26f610a7358ec029e",
+        "after": "3c928a59afb6b2f16efc043f7f4aa56f01faa6902450a2b26f610a7358ec029e"
+      },
+      "godot_addon/pulsarark_visuals/planetary_ring.gdshader": {
+        "before": "c6e09e9e158ae032aed1ae4d9a9aa9664fc291c51c4604c3cc56ee9c4eca2fd3",
+        "after": "c6e09e9e158ae032aed1ae4d9a9aa9664fc291c51c4604c3cc56ee9c4eca2fd3"
+      },
+      "godot_addon/pulsarark_visuals/pulsar_surface.gdshader": {
+        "before": "ab14a673cff236bd66da8299e858b1c3a0522bde715dc31ed268e69282c5b9f4",
+        "after": "ab14a673cff236bd66da8299e858b1c3a0522bde715dc31ed268e69282c5b9f4"
+      },
+      "godot_addon/pulsarark_visuals/shaders/foliage_wind.gdshader": {
+        "before": "99a386ebab27f7069c547067efb21c641e772613484772287c97179bffa1dd3b",
+        "after": "99a386ebab27f7069c547067efb21c641e772613484772287c97179bffa1dd3b"
+      },
+      "godot_addon/pulsarark_visuals/shaders/ground_surface.gdshader": {
+        "before": "fa1ab3e271988246b52466a74ce3e2e06bc3aa54c6818fd9324c029d9a894912",
+        "after": "fa1ab3e271988246b52466a74ce3e2e06bc3aa54c6818fd9324c029d9a894912"
+      },
+      "godot_addon/pulsarark_visuals/shaders/liquid_surface.gdshader": {
+        "before": "08d747f861c87306f360fe84d0d2b4b91fae57efcea2264eb032ecb9033a64a0",
+        "after": "08d747f861c87306f360fe84d0d2b4b91fae57efcea2264eb032ecb9033a64a0"
+      },
+      "godot_addon/pulsarark_visuals/space_combat_preview.tscn": {
+        "before": "07f7f91ea7bafeffb4c1ab86feb9ccaa4e262d554319338cb4ea16eb09bb6a47",
+        "after": "07f7f91ea7bafeffb4c1ab86feb9ccaa4e262d554319338cb4ea16eb09bb6a47"
+      },
+      "godot_addon/pulsarark_visuals/station_gallery.tscn": {
+        "before": "c6154938378e4f46e0760599989f7d846f46d0a94746c04ec12e7cbbbbc50a79",
+        "after": "c6154938378e4f46e0760599989f7d846f46d0a94746c04ec12e7cbbbbc50a79"
+      },
+      "godot_addon/pulsarark_visuals/stellar_plasma.gdshader": {
+        "before": "f2a5164bc607f1ecbf6be5d05cf02d11758a9f6841f4d6fcb734d8419540cb04",
+        "after": "f2a5164bc607f1ecbf6be5d05cf02d11758a9f6841f4d6fcb734d8419540cb04"
+      },
+      "godot_addon/pulsarark_visuals/visual_preview.tscn": {
+        "before": "b7d1b12b50281111c9366c4a71822c1803ddacc0a162b70ac089258584596585",
+        "after": "b7d1b12b50281111c9366c4a71822c1803ddacc0a162b70ac089258584596585"
+      }
+    }
+  },
+  "inherited_python_tests": {
+    "count": 63,
+    "identical": true,
+    "changed": [],
+    "files": {
+      "tests/test_ambition007.py": {
+        "before": "b11466a24ee2234a71e68655687582362aa921cd385ade3749982027ce976267",
+        "after": "b11466a24ee2234a71e68655687582362aa921cd385ade3749982027ce976267"
+      },
+      "tests/test_apk_inspect.py": {
+        "before": "79a9daa7ef33b29e5cb13254a66dd5be31ba3cd7b75de4721a89d62d2cb61daa",
+        "after": "79a9daa7ef33b29e5cb13254a66dd5be31ba3cd7b75de4721a89d62d2cb61daa"
+      },
+      "tests/test_autocombat014.py": {
+        "before": "f1fc4cc6d80727d3164e3aa4860a3a1e51e37f44bc2dddec40f481630ad423d9",
+        "after": "f1fc4cc6d80727d3164e3aa4860a3a1e51e37f44bc2dddec40f481630ad423d9"
+      },
+      "tests/test_battlefield024.py": {
+        "before": "a83026075b55ba212a35067d192829744c1743f79d47f1c21b04cd32060a72a0",
+        "after": "a83026075b55ba212a35067d192829744c1743f79d47f1c21b04cd32060a72a0"
+      },
+      "tests/test_colony_policy009.py": {
+        "before": "45477b2d771efa7463bd06754e5f10fceed6ec8df37fc886ceb20522f419b557",
+        "after": "45477b2d771efa7463bd06754e5f10fceed6ec8df37fc886ceb20522f419b557"
+      },
+      "tests/test_cycle003.py": {
+        "before": "f122f1e6b3799d17c63c833d52e7dd8b330af58e00e691c0f96e9289ee33d9c1",
+        "after": "f122f1e6b3799d17c63c833d52e7dd8b330af58e00e691c0f96e9289ee33d9c1"
+      },
+      "tests/test_cycle004.py": {
+        "before": "5bec78c938e91f764cd036cb25fb3b00846f7e3d2bfa75152d7041116c4755e0",
+        "after": "5bec78c938e91f764cd036cb25fb3b00846f7e3d2bfa75152d7041116c4755e0"
+      },
+      "tests/test_diplomacy010.py": {
+        "before": "7d900d6157e08410f2843165303311d60821168bdeef8a1d5b4677acab2594ea",
+        "after": "7d900d6157e08410f2843165303311d60821168bdeef8a1d5b4677acab2594ea"
+      },
+      "tests/test_factions024.py": {
+        "before": "f741786b3b17db77262cc881539d3a2c00502d89d3ca0b9c6bd181dfd3334ab4",
+        "after": "f741786b3b17db77262cc881539d3a2c00502d89d3ca0b9c6bd181dfd3334ab4"
+      },
+      "tests/test_fleet_roster015.py": {
+        "before": "2def2ad80d27088a17a9e20b5d949d4359f7dea222a10cd2805da050f52fa320",
+        "after": "2def2ad80d27088a17a9e20b5d949d4359f7dea222a10cd2805da050f52fa320"
+      },
+      "tests/test_frontier008.py": {
+        "before": "96e6482d68354f20ba325c7da031a8fdf69e1057c241b2ff03c8452e44796c0b",
+        "after": "96e6482d68354f20ba325c7da031a8fdf69e1057c241b2ff03c8452e44796c0b"
+      },
+      "tests/test_frontier_preview008.py": {
+        "before": "65e215dc926faaf9565b529356f5e2f132b67c226a6691ab16a1447086e52e00",
+        "after": "65e215dc926faaf9565b529356f5e2f132b67c226a6691ab16a1447086e52e00"
+      },
+      "tests/test_gameplay003.py": {
+        "before": "381db2d8a8e7457981b69e9a0b02d14ad3d89579f1a6440466663d733ebf296d",
+        "after": "381db2d8a8e7457981b69e9a0b02d14ad3d89579f1a6440466663d733ebf296d"
+      },
+      "tests/test_lab.py": {
+        "before": "f40152b172c52366888679b813840a25b6e42b42c3458bfd9f6e1521b018b448",
+        "after": "f40152b172c52366888679b813840a25b6e42b42c3458bfd9f6e1521b018b448"
+      },
+      "tests/test_lifecycle005.py": {
+        "before": "730f00d2a7f5ea3348b4b140316c7623ff6c04ce937c5b7fb12eedd0f4b274de",
+        "after": "730f00d2a7f5ea3348b4b140316c7623ff6c04ce937c5b7fb12eedd0f4b274de"
+      },
+      "tests/test_living006.py": {
+        "before": "fb114a3e34bbb5e69cb318845187c59960eca2d78d9145bdd4489fcc02237c42",
+        "after": "fb114a3e34bbb5e69cb318845187c59960eca2d78d9145bdd4489fcc02237c42"
+      },
+      "tests/test_merge_plan.py": {
+        "before": "68c3dca5977c209764e80e989c0d6275e6c5c6d0dd2640d11a9aa8c9ac7571b9",
+        "after": "68c3dca5977c209764e80e989c0d6275e6c5c6d0dd2640d11a9aa8c9ac7571b9"
+      },
+      "tests/test_preview007.py": {
+        "before": "a977e2bbebd7970f9f9e6b89d93020f7783b77752dc2487dd667b694b79b2b1f",
+        "after": "a977e2bbebd7970f9f9e6b89d93020f7783b77752dc2487dd667b694b79b2b1f"
+      },
+      "tests/test_research004.py": {
+        "before": "1aec0457df7e47c14fcf2dd371fa18e6d63b8a103da64e31c81de7b3b3a6e2f4",
+        "after": "1aec0457df7e47c14fcf2dd371fa18e6d63b8a103da64e31c81de7b3b3a6e2f4"
+      },
+      "tests/test_rts_ai020.py": {
+        "before": "1f1e36c16f5a8238024229dde5518fcdee996e53d19cbc5750af5da9299e2130",
+        "after": "1f1e36c16f5a8238024229dde5518fcdee996e53d19cbc5750af5da9299e2130"
+      },
+      "tests/test_rts_autopilot014.py": {
+        "before": "2d2cb8c6f8c8752f269a1f2fbe0f61549511a13f33b361603dd39028a9b677b6",
+        "after": "2d2cb8c6f8c8752f269a1f2fbe0f61549511a13f33b361603dd39028a9b677b6"
+      },
+      "tests/test_rts_autopilot016.py": {
+        "before": "5386fc092bc1f864f9d5fc3446d340fb3834f7ada9d312622a604d38c0175c4c",
+        "after": "5386fc092bc1f864f9d5fc3446d340fb3834f7ada9d312622a604d38c0175c4c"
+      },
+      "tests/test_rts_base_ai019.py": {
+        "before": "5c559b1f34eefb2bc072de01b025cfdf403383ec4b2d54ca69ab3e4db797ae3e",
+        "after": "5c559b1f34eefb2bc072de01b025cfdf403383ec4b2d54ca69ab3e4db797ae3e"
+      },
+      "tests/test_rts_combat018.py": {
+        "before": "e1398bb7c8f5a4ca7340a826215506ffc08297910159bd8ab9050e8d35dceae5",
+        "after": "e1398bb7c8f5a4ca7340a826215506ffc08297910159bd8ab9050e8d35dceae5"
+      },
+      "tests/test_rts_endgame023.py": {
+        "before": "d3fb3e122dcf02e353fae5a7feef0b63d3862b2b2f99659972ba2469d3f4421c",
+        "after": "d3fb3e122dcf02e353fae5a7feef0b63d3862b2b2f99659972ba2469d3f4421c"
+      },
+      "tests/test_rts_endgame_persistence023.py": {
+        "before": "7e05b7f82b6968a4241bb501c8856386ff0cc91b942250b48288ecb1efde4675",
+        "after": "7e05b7f82b6968a4241bb501c8856386ff0cc91b942250b48288ecb1efde4675"
+      },
+      "tests/test_rts_layout020.py": {
+        "before": "bf62bef25fb134478dd7e082130d3fc06e7605540be0db87dd7e036a19280536",
+        "after": "bf62bef25fb134478dd7e082130d3fc06e7605540be0db87dd7e036a19280536"
+      },
+      "tests/test_rts_logistics017.py": {
+        "before": "660a206cb76fad5e3b688532a7dc796f8d7490389863f492d8f8c6a1fafb293a",
+        "after": "660a206cb76fad5e3b688532a7dc796f8d7490389863f492d8f8c6a1fafb293a"
+      },
+      "tests/test_rts_movement016.py": {
+        "before": "bc9aa70bc64b3fb78c7de2297baad6c61077bc180a8077f3c37d8e2e6b015153",
+        "after": "bc9aa70bc64b3fb78c7de2297baad6c61077bc180a8077f3c37d8e2e6b015153"
+      },
+      "tests/test_rts_movement017.py": {
+        "before": "a78fbe3b21540c45440e4bc04c97d1992f90d132f42dfdee347a14512ef75348",
+        "after": "a78fbe3b21540c45440e4bc04c97d1992f90d132f42dfdee347a14512ef75348"
+      },
+      "tests/test_rts_objective018.py": {
+        "before": "4219be5537dcb4955557fd1bc42e0f050bfa06d5049635c61ab72e976301a942",
+        "after": "4219be5537dcb4955557fd1bc42e0f050bfa06d5049635c61ab72e976301a942"
+      },
+      "tests/test_rts_orders018.py": {
+        "before": "ce8951a51f8ad58d2d5dd691ada51b9217a6b40bba26aac07825f1e6255b0a30",
+        "after": "ce8951a51f8ad58d2d5dd691ada51b9217a6b40bba26aac07825f1e6255b0a30"
+      },
+      "tests/test_rts_persistence016.py": {
+        "before": "f9d3e8ca01643d842240be873dcbdb97dbce8f368e8236ea7592dce1f1f97e4c",
+        "after": "f9d3e8ca01643d842240be873dcbdb97dbce8f368e8236ea7592dce1f1f97e4c"
+      },
+      "tests/test_rts_persistence017.py": {
+        "before": "aff240fda85609cb7f3914ec9a022b781160c47d3e73d7b174303ad31e7c7c6d",
+        "after": "aff240fda85609cb7f3914ec9a022b781160c47d3e73d7b174303ad31e7c7c6d"
+      },
+      "tests/test_rts_persistence018.py": {
+        "before": "789df6301360ba4326bd8377243e6a12830606e5cf5aeff28567ed2a6284cd62",
+        "after": "789df6301360ba4326bd8377243e6a12830606e5cf5aeff28567ed2a6284cd62"
+      },
+      "tests/test_rts_persistence019.py": {
+        "before": "a92cc9c5fc561d32cf82f0449724e8beb5f8994f30e8f7c9c415cca923ffda9f",
+        "after": "a92cc9c5fc561d32cf82f0449724e8beb5f8994f30e8f7c9c415cca923ffda9f"
+      },
+      "tests/test_rts_persistence020.py": {
+        "before": "346bd18f8e5219fd8938b2aa79eeb62cbaa7495a92f3d2a9612524124e9b5071",
+        "after": "346bd18f8e5219fd8938b2aa79eeb62cbaa7495a92f3d2a9612524124e9b5071"
+      },
+      "tests/test_rts_preview016.py": {
+        "before": "0075d2304804087a7239f641001f3a51f28504eecaa39578c9e22ce4da098dab",
+        "after": "0075d2304804087a7239f641001f3a51f28504eecaa39578c9e22ce4da098dab"
+      },
+      "tests/test_rts_preview017.py": {
+        "before": "dd8bda300b8a46b701384afdd155cc3c2a29434bd578da987426fe586a192bf1",
+        "after": "dd8bda300b8a46b701384afdd155cc3c2a29434bd578da987426fe586a192bf1"
+      },
+      "tests/test_rts_preview018.py": {
+        "before": "ddded8392fe2e1cc86f9e8686a98518136f0077acee477d42e54b572f51b679c",
+        "after": "ddded8392fe2e1cc86f9e8686a98518136f0077acee477d42e54b572f51b679c"
+      },
+      "tests/test_rts_preview019.py": {
+        "before": "94f71a4e4711e2883327f9d3c5b81bb854c5d29291a32d770fac16843879dc18",
+        "after": "94f71a4e4711e2883327f9d3c5b81bb854c5d29291a32d770fac16843879dc18"
+      },
+      "tests/test_rts_preview020.py": {
+        "before": "7880708dad03eb484a80f1c8d000cbc03c28b26ac9bb789f84fee4f4dbb07093",
+        "after": "7880708dad03eb484a80f1c8d000cbc03c28b26ac9bb789f84fee4f4dbb07093"
+      },
+      "tests/test_rts_preview022.py": {
+        "before": "b3b381c94aac83d288fe997a71a45e22bdef723ec8800fa6a44747855244e095",
+        "after": "b3b381c94aac83d288fe997a71a45e22bdef723ec8800fa6a44747855244e095"
+      },
+      "tests/test_rts_preview023.py": {
+        "before": "9dbb1a14231a1eae92d71f414dae3b79468bdaf495936431782878a925922688",
+        "after": "9dbb1a14231a1eae92d71f414dae3b79468bdaf495936431782878a925922688"
+      },
+      "tests/test_rts_recon022.py": {
+        "before": "77a61aa44d68369c74e8e3cb730b03f957faa0283633943e55e062a1403594d5",
+        "after": "77a61aa44d68369c74e8e3cb730b03f957faa0283633943e55e062a1403594d5"
+      },
+      "tests/test_rts_recon_ai022.py": {
+        "before": "f80e6505a17240b6f5aa431d12f3556e33ed793a9a9212c91d1428d93a4b5a02",
+        "after": "f80e6505a17240b6f5aa431d12f3556e33ed793a9a9212c91d1428d93a4b5a02"
+      },
+      "tests/test_rts_recon_persistence022.py": {
+        "before": "7594954282c3fd483e7c1dfc13c81b3d286b579d0b429853eeb9e6cf700537d6",
+        "after": "7594954282c3fd483e7c1dfc13c81b3d286b579d0b429853eeb9e6cf700537d6"
+      },
+      "tests/test_rts_refinery019.py": {
+        "before": "7f2e66e703296e0ce9071758fc22a5d19e0b1f0826d311f665a633653f086a80",
+        "after": "7f2e66e703296e0ce9071758fc22a5d19e0b1f0826d311f665a633653f086a80"
+      },
+      "tests/test_rts_rules016.py": {
+        "before": "78760df3a3a5b3fd0aa2de58733630ea036b3a3646cd5453a64fd353197acbcc",
+        "after": "78760df3a3a5b3fd0aa2de58733630ea036b3a3646cd5453a64fd353197acbcc"
+      },
+      "tests/test_rts_spatial019.py": {
+        "before": "f12fcf953d2f8c37f483c90b07001694b9198418433972f53d4620ffdf684883",
+        "after": "f12fcf953d2f8c37f483c90b07001694b9198418433972f53d4620ffdf684883"
+      },
+      "tests/test_rts_strategy017.py": {
+        "before": "9416574ec4c7ad4e53b71a168707d14479e2b8a91d92c5424faec33dd7be8c59",
+        "after": "9416574ec4c7ad4e53b71a168707d14479e2b8a91d92c5424faec33dd7be8c59"
+      },
+      "tests/test_rts_tactics015.py": {
+        "before": "aa2d6d801d368bdad6b9c9a85a5a4b7fb463b18cd6ff370afd95ee74b191fd1e",
+        "after": "aa2d6d801d368bdad6b9c9a85a5a4b7fb463b18cd6ff370afd95ee74b191fd1e"
+      },
+      "tests/test_rts_traffic020.py": {
+        "before": "203de14659bb8d1036e4a630834fc46f9ad5739284562778811d179a143b247f",
+        "after": "203de14659bb8d1036e4a630834fc46f9ad5739284562778811d179a143b247f"
+      },
+      "tests/test_space_combat013.py": {
+        "before": "ac17178d1bca12b0502cbc2208903be203a236e9113d767bd55ae0a4813644de",
+        "after": "ac17178d1bca12b0502cbc2208903be203a236e9113d767bd55ae0a4813644de"
+      },
+      "tests/test_space_preview013.py": {
+        "before": "a5104b4f0b88dbb43f92791d942e692b646ac9fb773d164bde32c469e43497d4",
+        "after": "a5104b4f0b88dbb43f92791d942e692b646ac9fb773d164bde32c469e43497d4"
+      },
+      "tests/test_specialization_story011.py": {
+        "before": "568b5ca8ce3d01d355e87ea37c5e39182ea6a9ed6f49943346c94d443a067651",
+        "after": "568b5ca8ce3d01d355e87ea37c5e39182ea6a9ed6f49943346c94d443a067651"
+      },
+      "tests/test_squadron_combat015.py": {
+        "before": "6a2f78579c18f6ce10738eb588377ceae13e78ee96310465f528dfdcb49002d0",
+        "after": "6a2f78579c18f6ce10738eb588377ceae13e78ee96310465f528dfdcb49002d0"
+      },
+      "tests/test_squadron_preview015.py": {
+        "before": "34c3305180359c49696238adab05cd00909720cc6faa1147eab9b0a6ebedfe31",
+        "after": "34c3305180359c49696238adab05cd00909720cc6faa1147eab9b0a6ebedfe31"
+      },
+      "tests/test_stations012.py": {
+        "before": "fda60abf0c937ffb564641172bcf2f389040a37e928fc07384be9dd56e88017f",
+        "after": "fda60abf0c937ffb564641172bcf2f389040a37e928fc07384be9dd56e88017f"
+      },
+      "tests/test_surface_assets024.py": {
+        "before": "ba31c80d3b3b3eaa161618eb86f7622c027e191843c4ed05ba0dc20b48d6ceee",
+        "after": "ba31c80d3b3b3eaa161618eb86f7622c027e191843c4ed05ba0dc20b48d6ceee"
+      },
+      "tests/test_visual_artifacts.py": {
+        "before": "74b8f8a2055cbe0abf45c94740f07db80af487f80a48de209a4d707a94fb79ba",
+        "after": "74b8f8a2055cbe0abf45c94740f07db80af487f80a48de209a4d707a94fb79ba"
+      },
+      "tests/test_world_pathing024.py": {
+        "before": "38598f413b381d094936295d4a9b759b9508f0141a4be886479659511b528567",
+        "after": "38598f413b381d094936295d4a9b759b9508f0141a4be886479659511b528567"
+      },
+      "tests/test_world_persistence024.py": {
+        "before": "9fe04b682c0662eac6662bb1c31e70423334922b589c36624e6ac6f59234f112",
+        "after": "9fe04b682c0662eac6662bb1c31e70423334922b589c36624e6ac6f59234f112"
+      }
+    }
+  },
+  "master_sha256": "4791dd960fe1d8d0d8c12354b4eeae4e9c775a0ab4ba1dcaafc5c974931219cb",
+  "master_expected_sha256": "4791dd960fe1d8d0d8c12354b4eeae4e9c775a0ab4ba1dcaafc5c974931219cb",
+  "historical_tracked_diff": [],
+  "historical_staged_diff": [],
+  "untracked_cycle026_files": 376,
+  "untracked_deliverable_runtime_paths": [],
+  "secret_pattern_hits": [],
+  "scan_scope": "Filename hygiene plus private-key/GitHub-token/AWS-key patterns; not a complete secret audit. Cache files excluded by Git are not deliverables.",
+  "master_unchanged": true,
+  "inherited_asset_catalogues": {
+    "count": 6,
+    "identical": true,
+    "changed": [],
+    "files": {
+      "godot_addon/pulsarark_visuals/assets/asset_manifest.json": {
+        "before": "07d85632e5a8be72502dc9a3dde843d39607540c3e8ba02dcb8dada3185cb0dd",
+        "after": "07d85632e5a8be72502dc9a3dde843d39607540c3e8ba02dcb8dada3185cb0dd"
+      },
+      "godot_addon/pulsarark_visuals/assets/operation_assets.json": {
+        "before": "5d21bd1703a86172d90a3e842abcefb1c371c43cb00f5c7f232d08eea833fe9c",
+        "after": "5d21bd1703a86172d90a3e842abcefb1c371c43cb00f5c7f232d08eea833fe9c"
+      },
+      "godot_addon/pulsarark_visuals/assets/station_assets.json": {
+        "before": "70b5610186af3c27b7c04f57ea8277ec1fd73019e0395b5d9830aea75723bc38",
+        "after": "70b5610186af3c27b7c04f57ea8277ec1fd73019e0395b5d9830aea75723bc38"
+      },
+      "godot_addon/pulsarark_visuals/assets/worlds/surface_assets.json": {
+        "before": "398392a485162fe796507e3200477c4d80166fdb1b731e28b84e7cb5524e4c57",
+        "after": "398392a485162fe796507e3200477c4d80166fdb1b731e28b84e7cb5524e4c57"
+      },
+      "godot_addon/pulsarark_visuals/celestial_examples.json": {
+        "before": "a5411092146730d6edcbe2d302aa15f630e9c0421a77c432461d9b5ebcf07ce8",
+        "after": "a5411092146730d6edcbe2d302aa15f630e9c0421a77c432461d9b5ebcf07ce8"
+      },
+      "godot_addon/pulsarark_visuals/demo_galaxy.json": {
+        "before": "6e504ea76808963d5af982c128db137d84b811cde31bde9c0a33248e562b54d6",
+        "after": "6e504ea76808963d5af982c128db137d84b811cde31bde9c0a33248e562b54d6"
+      }
+    }
+  },
+  "checked_at_utc": "2026-12-02T17:22:08.438280+00:00",
+  "historical_packet_changes": []
+}

@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "branch": "engineering/pulsarark-cycle-026-hud",
+  "base_commit": "6249cd77c277fbf94ea445ed7916b3871acaf595",
+  "published_prerequisite": "5c08becdcd9f59876a85e90c87c99d3d037bb933",
+  "native_stages": 19,
+  "live_http_scenarios": 11,
+  "native_load": {
+    "scenes": 6,
+    "scripts": 14,
+    "shader_resources": 12
+  },
+  "native_source_proof": [
+    {
+      "section": "source_sha256",
+      "matched": 122
+    },
+    {
+      "section": "harness_sha256",
+      "matched": 22
+    },
+    {
+      "section": "python_sha256",
+      "matched": 55
+    }
+  ],
+  "python_tests": 883,
+  "python_evidence": "compatibility/full-python.json",
+  "authoritative_files_unchanged": 56,
+  "art_shader_scene_files_unchanged": 108,
+  "catalogue_json_files_unchanged": 6,
+  "hud_profiles": 9,
+  "hud_assertions": 1819,
+  "minimap_assertions": 41,
+  "live_hud_http_assertions": 53,
+  "independent_gui_assertions": 28,
+  "capture_contract_source_files_matched": 131,
+  "capture_images_created": 0,
+  "capture_status": "validation_passed_capture_not_run",
+  "final_publication": "blocked_by_automatic_approval_review",
+  "not_verified": [
+    "GPU shader compilation",
+    "Rendered visual appearance",
+    "Android export/device",
+    "Performance or network load",
+    "Original game integration",
+    "Device Safe Area and physical touch",
+    "Full automatic polling/retry lifecycle"
+  ]
+}

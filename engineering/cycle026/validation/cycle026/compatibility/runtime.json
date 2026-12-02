@@ -1,0 +1,6 @@
+{
+  "python": "3.12.16",
+  "implementation": "CPython",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "scope": "Environment metadata for reproducibility, not a performance comparison."
+}

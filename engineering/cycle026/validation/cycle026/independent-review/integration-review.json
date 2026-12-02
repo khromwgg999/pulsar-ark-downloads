@@ -1,0 +1,175 @@
+{
+  "checks": [
+    {
+      "detail": "Real mouse click selects Base tab (390, 844)",
+      "pass": true
+    },
+    {
+      "detail": "Tab change creates no command (390, 844)",
+      "pass": true
+    },
+    {
+      "detail": "Real mouse Hold click emits exactly one intent (390, 844)",
+      "pass": true
+    },
+    {
+      "detail": "Integrated minimap drag retains multiple cells (390, 844) picks=[[78, 64], [92, 64]]",
+      "pass": true
+    },
+    {
+      "detail": "Minimap drag does not scroll panel (390, 844)",
+      "pass": true
+    },
+    {
+      "detail": "Minimap drag sends no world command (390, 844)",
+      "pass": true
+    },
+    {
+      "detail": "Real routed pending touch is canceled by tab (390, 844)",
+      "pass": true
+    },
+    {
+      "detail": "Integrated UI preserves squad (390, 844)",
+      "pass": true
+    },
+    {
+      "detail": "Real mouse click selects Base tab (844, 390)",
+      "pass": true
+    },
+    {
+      "detail": "Tab change creates no command (844, 390)",
+      "pass": true
+    },
+    {
+      "detail": "Real mouse Hold click emits exactly one intent (844, 390)",
+      "pass": true
+    },
+    {
+      "detail": "Integrated minimap drag retains multiple cells (844, 390) picks=[[78, 64], [92, 64]]",
+      "pass": true
+    },
+    {
+      "detail": "Minimap drag does not scroll panel (844, 390)",
+      "pass": true
+    },
+    {
+      "detail": "Minimap drag sends no world command (844, 390)",
+      "pass": true
+    },
+    {
+      "detail": "Real routed pending touch is canceled by tab (844, 390)",
+      "pass": true
+    },
+    {
+      "detail": "Integrated UI preserves squad (844, 390)",
+      "pass": true
+    },
+    {
+      "full_minimap_visible": true,
+      "minimap": [
+        16.0,
+        497.0,
+        320.0,
+        127.0
+      ],
+      "profile": [
+        360,
+        640
+      ],
+      "scroll": [
+        16.0,
+        497.0,
+        328.0,
+        127.0
+      ]
+    },
+    {
+      "detail": "Whole minimap fits Overview viewport (360, 640)",
+      "pass": true
+    },
+    {
+      "full_minimap_visible": true,
+      "minimap": [
+        16.0,
+        648.799987792969,
+        350.0,
+        180.0
+      ],
+      "profile": [
+        390,
+        844
+      ],
+      "scroll": [
+        16.0,
+        612.799987792969,
+        358.0,
+        215.200012207031
+      ]
+    },
+    {
+      "detail": "Whole minimap fits Overview viewport (390, 844)",
+      "pass": true
+    },
+    {
+      "full_minimap_visible": true,
+      "minimap": [
+        577.599975585938,
+        190.0,
+        238.0,
+        180.0
+      ],
+      "profile": [
+        844,
+        390
+      ],
+      "scroll": [
+        577.599975585938,
+        97.0,
+        246.400024414062,
+        273.0
+      ]
+    },
+    {
+      "detail": "Whole minimap fits Overview viewport (844, 390)",
+      "pass": true
+    },
+    {
+      "detail": "Pure local selection during GET uses genuine send_action gate",
+      "pass": true
+    },
+    {
+      "detail": "Busy GET blocks mutation in mode command",
+      "pass": true
+    },
+    {
+      "detail": "Busy GET blocks mutation in mode generator",
+      "pass": true
+    },
+    {
+      "detail": "Busy GET blocks mutation in mode attack_move",
+      "pass": true
+    },
+    {
+      "detail": "Busy POST blocks re-selection and mutation",
+      "pass": true
+    },
+    {
+      "detail": "Hold is hidden on Base page",
+      "pass": true
+    },
+    {
+      "detail": "Clicking an old hidden-page coordinate cannot dispatch Hold",
+      "pass": true
+    },
+    {
+      "detail": "Font-scale change cancels real pending field touch",
+      "pass": true
+    },
+    {
+      "detail": "Safe Area changes are detected without resize or network response",
+      "pass": true
+    }
+  ],
+  "findings": [],
+  "scope": "Actual native GUI routing and public prepared fixture; no rendered pixels, network acceptance or Android."
+}
