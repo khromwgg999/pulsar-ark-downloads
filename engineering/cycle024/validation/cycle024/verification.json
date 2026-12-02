@@ -1,0 +1,112 @@
+{
+  "cycle": 24,
+  "base_commit": "8aba92edd43fe1f8ad396c4f4c168f0db1628ca4",
+  "ruleset": 10,
+  "status": "passed",
+  "python": {
+    "tests": 883,
+    "seconds": 104.37456085899976,
+    "source_unchanged": true,
+    "report": "python-test-run-final.json"
+  },
+  "legacy": {
+    "versions": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8",
+      "9"
+    ],
+    "all_match": true,
+    "checkpoints_per_version": 201,
+    "observer_views_per_version": 402,
+    "report": "legacy-compatibility.json"
+  },
+  "godot": {
+    "status": "passed",
+    "version": "4.7.2.stable.official.ed1daf0bf",
+    "stages": 12,
+    "scenes": 6,
+    "scripts": 9,
+    "shader_resources": 12,
+    "http_scenarios": 9,
+    "report": "native-all-final02/godot-validation024.json"
+  },
+  "worlds": {
+    "128": {
+      "status": "passed",
+      "report": "worlds-native-final/worlds-validation024.json"
+    },
+    "192": {
+      "status": "passed",
+      "report": "worlds-native-192/worlds-validation024.json"
+    }
+  },
+  "visual_review": {
+    "renderer": "Blender 4.3.2 Cycles CPU",
+    "images": 13,
+    "gallery": "blender-worlds-reviewed/gallery.html",
+    "report": "blender-worlds-reviewed/blender-render-evidence.json",
+    "godot_gpu_verified": false
+  },
+  "performance": {
+    "report": "worlds-pathing-after-final.json",
+    "scope": {
+      "ruleset": 10,
+      "body": "benchmark-world024",
+      "profile": "earthlike_valley",
+      "factions": {
+        "human": "ark",
+        "android": "meridian"
+      },
+      "mode": "ordinary auto for both sides; 16 command-unit budget each",
+      "clocks": "perf_counter wall time and process_time CPU; each size is measured once in listed order",
+      "units_or_credits_injected": false,
+      "rendering_measured": false,
+      "network_or_database_measured": false,
+      "limitations": "One deterministic opening per size; not match balance, late armies, FPS, Android or concurrent-client capacity."
+    },
+    "cases": [
+      {
+        "size": 64,
+        "ticks": 16,
+        "before_seconds": 2.3820496379985343,
+        "after_seconds": 0.5311875940014943,
+        "checkpoint_unchanged": true
+      },
+      {
+        "size": 128,
+        "ticks": 16,
+        "before_seconds": 9.069121592999181,
+        "after_seconds": 0.9640188379989922,
+        "checkpoint_unchanged": true
+      },
+      {
+        "size": 192,
+        "ticks": 16,
+        "before_seconds": 24.499052934997962,
+        "after_seconds": 1.4607325650003986,
+        "checkpoint_unchanged": true
+      }
+    ]
+  },
+  "fixed_findings": [
+    "Frontier coordinate limit beyond cell 63",
+    "null saved factions silently defaulted",
+    "biome/profile mismatch accepted",
+    "legacy Godot cache key received a new null field",
+    "MultiMesh transforms/bounds were not local to chunk",
+    "road marking stair-step artifact",
+    "faction gallery HQ caption clipping"
+  ],
+  "not_verified": [
+    "Original game/server integration",
+    "Godot rendered frame/GPU shaders",
+    "Android export/device FPS/thermals",
+    "Late mass armies and multiplayer load",
+    "Full five-faction balance or expanded infantry/air/tech roster"
+  ]
+}

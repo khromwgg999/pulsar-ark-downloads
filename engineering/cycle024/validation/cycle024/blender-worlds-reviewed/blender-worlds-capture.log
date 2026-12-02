@@ -1,0 +1,1369 @@
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node habitat
+17:11:43 | INFO: glTF import finished in 0.01s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node container
+17:11:43 | INFO: glTF import finished in 0.01s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node antenna
+17:11:43 | INFO: glTF import finished in 0.01s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node ruin
+17:11:43 | INFO: glTF import finished in 0.01s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node tree_broadleaf
+17:11:43 | INFO: glTF import finished in 0.01s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node tree_conifer
+17:11:43 | INFO: glTF import finished in 0.01s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node boulder
+17:11:43 | INFO: glTF import finished in 0.00s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node shrub
+17:11:43 | INFO: glTF import finished in 0.01s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node ark_hq
+17:11:43 | INFO: glTF import finished in 0.05s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node ark_generator
+17:11:43 | INFO: glTF import finished in 0.05s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node ark_refinery
+17:11:43 | INFO: glTF import finished in 0.05s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node ark_factory
+17:11:43 | INFO: glTF import finished in 0.05s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node ark_scout
+17:11:43 | INFO: glTF import finished in 0.05s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node ark_rover
+17:11:43 | INFO: glTF import finished in 0.05s
+17:11:43 | INFO: Data are loaded, start creating Blender stuff
+17:11:43 | INFO: Blender create Mesh node ark_harvester
+17:11:43 | INFO: glTF import finished in 0.05s
+17:11:44 | INFO: Data are loaded, start creating Blender stuff
+17:11:44 | INFO: Blender create Mesh node ark_warden
+17:11:44 | INFO: glTF import finished in 0.05s
+Blender 4.3.2
+Fra:1 Mem:62.15M (Peak 62.15M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Merged public terrain
+Fra:1 Mem:62.16M (Peak 62.16M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | habitat.001
+Fra:1 Mem:62.54M (Peak 62.54M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | container.001
+Fra:1 Mem:66.31M (Peak 66.31M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | antenna.001
+Fra:1 Mem:66.51M (Peak 66.51M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ruin.001
+Fra:1 Mem:66.87M (Peak 66.87M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tree_broadleaf.001
+Fra:1 Mem:66.93M (Peak 66.93M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tree_conifer.001
+Fra:1 Mem:66.95M (Peak 66.95M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | boulder.001
+Fra:1 Mem:66.97M (Peak 66.97M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | shrub.001
+Fra:1 Mem:67.88M (Peak 67.88M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_hq.001
+Fra:1 Mem:67.90M (Peak 67.90M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance
+Fra:1 Mem:68.70M (Peak 68.70M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance.001
+Fra:1 Mem:70.72M (Peak 70.72M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background.001
+Fra:1 Mem:70.72M (Peak 70.72M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background
+Fra:1 Mem:70.72M (Peak 70.72M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_warden.001
+Fra:1 Mem:70.54M (Peak 70.72M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_generator.001
+Fra:1 Mem:70.44M (Peak 70.72M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_refinery.001
+Fra:1 Mem:70.41M (Peak 70.72M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_harvester.001
+Fra:1 Mem:71.85M (Peak 71.85M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_rover.001
+Fra:1 Mem:72.01M (Peak 72.01M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_scout.001
+Fra:1 Mem:72.25M (Peak 72.25M) | Time:00:00.14 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_factory.001
+Fra:1 Mem:71.83M (Peak 72.58M) | Time:00:00.19 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:49.82M (Peak 72.58M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:49.82M (Peak 72.58M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:49.82M (Peak 72.58M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:49.82M (Peak 72.58M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:49.95M (Peak 72.58M) | Time:00:00.21 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:49.95M (Peak 72.58M) | Time:00:00.21 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:49.95M (Peak 72.58M) | Time:00:00.21 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:49.95M (Peak 72.58M) | Time:00:00.21 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:49.95M (Peak 72.58M) | Time:00:00.21 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:49.95M (Peak 72.58M) | Time:00:00.21 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:50.17M (Peak 72.58M) | Time:00:00.21 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:50.17M (Peak 72.58M) | Time:00:00.21 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:50.17M (Peak 72.58M) | Time:00:00.21 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:50.17M (Peak 72.58M) | Time:00:00.21 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:50.90M (Peak 72.58M) | Time:00:00.21 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:53.74M (Peak 72.58M) | Time:00:00.22 | Mem:0.26M, Peak:0.26M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:53.67M (Peak 72.58M) | Time:00:00.22 | Mem:3.03M, Peak:3.03M | Scene, ViewLayer | Updating Geometry BVH habitat 1/8 | Building BVH
+Fra:1 Mem:53.67M (Peak 72.58M) | Time:00:00.22 | Mem:3.03M, Peak:3.03M | Scene, ViewLayer | Updating Geometry BVH antenna 3/8 | Building BVH
+Fra:1 Mem:53.67M (Peak 72.58M) | Time:00:00.22 | Mem:3.04M, Peak:3.04M | Scene, ViewLayer | Updating Geometry BVH antenna 3/8 | Building BVH 0%
+Fra:1 Mem:53.67M (Peak 72.58M) | Time:00:00.22 | Mem:3.09M, Peak:3.10M | Scene, ViewLayer | Updating Geometry BVH ruin 4/8 | Building BVH
+Fra:1 Mem:53.67M (Peak 72.58M) | Time:00:00.22 | Mem:3.09M, Peak:3.10M | Scene, ViewLayer | Updating Geometry BVH tree_broadleaf 5/8 | Building BVH
+Fra:1 Mem:53.67M (Peak 72.58M) | Time:00:00.22 | Mem:3.09M, Peak:3.10M | Scene, ViewLayer | Updating Geometry BVH boulder 7/8 | Building BVH
+Fra:1 Mem:53.67M (Peak 72.58M) | Time:00:00.22 | Mem:3.13M, Peak:3.14M | Scene, ViewLayer | Updating Geometry BVH tree_conifer 6/8 | Building BVH
+Fra:1 Mem:53.67M (Peak 72.58M) | Time:00:00.22 | Mem:3.14M, Peak:3.15M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:53.68M (Peak 72.58M) | Time:00:00.22 | Mem:3.14M, Peak:3.15M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:53.68M (Peak 72.58M) | Time:00:00.24 | Mem:6.44M, Peak:7.87M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:53.68M (Peak 72.58M) | Time:00:00.24 | Mem:6.44M, Peak:7.87M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:56.17M (Peak 72.58M) | Time:00:00.24 | Mem:6.44M, Peak:7.87M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:56.17M (Peak 72.58M) | Time:00:00.24 | Mem:8.92M, Peak:8.92M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:56.17M (Peak 72.58M) | Time:00:00.24 | Mem:8.93M, Peak:8.93M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:56.17M (Peak 72.58M) | Time:00:00.24 | Mem:8.93M, Peak:8.93M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:56.17M (Peak 72.58M) | Time:00:00.24 | Mem:8.93M, Peak:8.93M | Scene, ViewLayer | Updating Images | Loading soil_normal.png
+Fra:1 Mem:56.17M (Peak 72.58M) | Time:00:00.24 | Mem:8.93M, Peak:8.93M | Scene, ViewLayer | Updating Images | Loading grass_albedo.png
+Fra:1 Mem:56.17M (Peak 72.58M) | Time:00:00.24 | Mem:8.93M, Peak:8.93M | Scene, ViewLayer | Updating Images | Loading sand_albedo.png
+Fra:1 Mem:60.18M (Peak 72.58M) | Time:00:00.25 | Mem:9.93M, Peak:9.93M | Scene, ViewLayer | Updating Images | Loading regolith_albedo.png
+Fra:1 Mem:61.18M (Peak 72.58M) | Time:00:00.25 | Mem:10.93M, Peak:10.93M | Scene, ViewLayer | Updating Images | Loading grass_orm.png
+Fra:1 Mem:62.18M (Peak 72.58M) | Time:00:00.25 | Mem:11.93M, Peak:11.93M | Scene, ViewLayer | Updating Images | Loading grass_normal.png
+Fra:1 Mem:63.18M (Peak 72.58M) | Time:00:00.25 | Mem:12.93M, Peak:12.93M | Scene, ViewLayer | Updating Images | Loading basalt_albedo.png
+Fra:1 Mem:64.18M (Peak 72.58M) | Time:00:00.25 | Mem:13.93M, Peak:13.93M | Scene, ViewLayer | Updating Images | Loading soil_orm.png
+Fra:1 Mem:65.18M (Peak 72.58M) | Time:00:00.26 | Mem:14.93M, Peak:14.93M | Scene, ViewLayer | Updating Images | Loading basalt_orm.png
+Fra:1 Mem:66.18M (Peak 72.58M) | Time:00:00.26 | Mem:15.93M, Peak:15.93M | Scene, ViewLayer | Updating Images | Loading basalt_normal.png
+Fra:1 Mem:67.18M (Peak 72.58M) | Time:00:00.26 | Mem:16.93M, Peak:16.93M | Scene, ViewLayer | Updating Images | Loading regolith_normal.png
+Fra:1 Mem:68.18M (Peak 72.58M) | Time:00:00.26 | Mem:17.93M, Peak:17.93M | Scene, ViewLayer | Updating Images | Loading ice_albedo.png
+Fra:1 Mem:69.18M (Peak 72.58M) | Time:00:00.27 | Mem:18.93M, Peak:18.93M | Scene, ViewLayer | Updating Images | Loading ice_orm.png
+Fra:1 Mem:70.18M (Peak 72.58M) | Time:00:00.27 | Mem:19.93M, Peak:19.93M | Scene, ViewLayer | Updating Images | Loading ice_normal.png
+Fra:1 Mem:71.18M (Peak 72.58M) | Time:00:00.27 | Mem:20.93M, Peak:20.93M | Scene, ViewLayer | Updating Images | Loading concrete_albedo.png
+Fra:1 Mem:72.18M (Peak 72.58M) | Time:00:00.27 | Mem:21.93M, Peak:21.93M | Scene, ViewLayer | Updating Images | Loading regolith_orm.png
+Fra:1 Mem:73.18M (Peak 73.18M) | Time:00:00.27 | Mem:22.93M, Peak:22.93M | Scene, ViewLayer | Updating Images | Loading concrete_orm.png
+Fra:1 Mem:74.18M (Peak 74.18M) | Time:00:00.28 | Mem:23.93M, Peak:23.93M | Scene, ViewLayer | Updating Images | Loading concrete_normal.png
+Fra:1 Mem:75.18M (Peak 75.18M) | Time:00:00.28 | Mem:24.93M, Peak:24.93M | Scene, ViewLayer | Updating Images | Loading metal_albedo.png
+Fra:1 Mem:76.18M (Peak 76.18M) | Time:00:00.28 | Mem:25.93M, Peak:25.93M | Scene, ViewLayer | Updating Images | Loading sand_normal.png
+Fra:1 Mem:77.18M (Peak 77.18M) | Time:00:00.28 | Mem:26.93M, Peak:26.93M | Scene, ViewLayer | Updating Images | Loading metal_orm.png
+Fra:1 Mem:78.18M (Peak 78.18M) | Time:00:00.29 | Mem:27.93M, Peak:27.93M | Scene, ViewLayer | Updating Images | Loading metal_normal.png
+Fra:1 Mem:79.18M (Peak 79.18M) | Time:00:00.29 | Mem:28.93M, Peak:28.93M | Scene, ViewLayer | Updating Images | Loading water_albedo.png
+Fra:1 Mem:80.18M (Peak 80.18M) | Time:00:00.29 | Mem:29.93M, Peak:29.93M | Scene, ViewLayer | Updating Images | Loading water_orm.png
+Fra:1 Mem:81.18M (Peak 81.18M) | Time:00:00.29 | Mem:30.93M, Peak:30.93M | Scene, ViewLayer | Updating Images | Loading sand_orm.png
+Fra:1 Mem:82.18M (Peak 82.18M) | Time:00:00.30 | Mem:31.93M, Peak:31.93M | Scene, ViewLayer | Updating Images | Loading water_normal.png
+Fra:1 Mem:83.18M (Peak 83.18M) | Time:00:00.30 | Mem:32.93M, Peak:32.93M | Scene, ViewLayer | Updating Images | Loading lava_albedo.png
+Fra:1 Mem:84.18M (Peak 84.18M) | Time:00:00.30 | Mem:33.93M, Peak:33.93M | Scene, ViewLayer | Updating Images | Loading lava_normal.png
+Fra:1 Mem:85.18M (Peak 85.18M) | Time:00:00.31 | Mem:34.93M, Peak:34.93M | Scene, ViewLayer | Updating Images | Loading lava_orm.png
+Fra:1 Mem:86.18M (Peak 86.18M) | Time:00:00.32 | Mem:38.93M, Peak:38.93M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:86.18M (Peak 86.18M) | Time:00:00.32 | Mem:38.93M, Peak:38.93M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:86.18M (Peak 86.18M) | Time:00:00.32 | Mem:39.02M, Peak:39.02M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:86.18M (Peak 86.18M) | Time:00:00.32 | Mem:39.02M, Peak:39.02M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:87.39M (Peak 92.09M) | Time:00:00.36 | Mem:40.22M, Peak:40.22M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:87.39M (Peak 92.09M) | Time:00:00.36 | Mem:40.22M, Peak:40.22M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:87.39M (Peak 92.09M) | Time:00:00.36 | Mem:40.14M, Peak:40.22M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:87.39M (Peak 92.09M) | Time:00:00.36 | Mem:40.23M, Peak:40.23M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:87.39M (Peak 92.09M) | Time:00:00.36 | Mem:40.23M, Peak:40.23M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:87.41M (Peak 92.09M) | Time:00:00.36 | Mem:40.23M, Peak:40.23M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:108.52M (Peak 108.52M) | Time:00:00.83 | Remaining:00:10.91 | Mem:61.33M, Peak:61.33M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:117.89M (Peak 136.64M) | Time:00:08.24 | Mem:61.33M, Peak:61.33M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:117.89M (Peak 136.64M) | Time:00:08.24 | Mem:61.33M, Peak:61.33M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/167d730eb638/pulsarark/engineering/cycle024/validation/cycle024/blender-worlds-reviewed/earthlike_valley.png'
+Time: 00:08.52 (Saving: 00:00.28)
+
+PULSAR_BLENDER_FRAME {"name": "earthlike_valley", "file": "earthlike_valley.png", "seconds": 9.963, "ground_quads": 16384, "instanced_props": 919, "public_entities": 8, "width": 960, "height": 640, "sha256": "42e091d35edc8924f4754ee94b9ef5c42d79d1d76a81391aab51907bea4ed428"}
+17:11:53 | INFO: Data are loaded, start creating Blender stuff
+17:11:53 | INFO: Blender create Mesh node basalt_spire
+17:11:53 | INFO: glTF import finished in 0.01s
+Fra:1 Mem:49.92M (Peak 49.92M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Merged public terrain
+Fra:1 Mem:51.10M (Peak 51.10M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | habitat.001
+Fra:1 Mem:51.36M (Peak 51.36M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | container.001
+Fra:1 Mem:51.66M (Peak 51.66M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | antenna.001
+Fra:1 Mem:51.73M (Peak 51.73M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ruin.001
+Fra:1 Mem:51.74M (Peak 51.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | shrub.001
+Fra:1 Mem:51.79M (Peak 51.79M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | basalt_spire.001
+Fra:1 Mem:51.75M (Peak 51.79M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | boulder.001
+Fra:1 Mem:52.20M (Peak 52.20M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_hq.001
+Fra:1 Mem:52.21M (Peak 52.21M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance
+Fra:1 Mem:52.32M (Peak 52.32M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_generator.001
+Fra:1 Mem:53.49M (Peak 53.49M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance.001
+Fra:1 Mem:53.37M (Peak 53.49M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_refinery.001
+Fra:1 Mem:53.61M (Peak 53.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_factory.001
+Fra:1 Mem:56.55M (Peak 56.60M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background.001
+Fra:1 Mem:56.77M (Peak 56.77M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background
+Fra:1 Mem:56.77M (Peak 56.77M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_warden.001
+Fra:1 Mem:56.99M (Peak 56.99M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_scout.001
+Fra:1 Mem:57.29M (Peak 57.29M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_rover.001
+Fra:1 Mem:57.83M (Peak 57.83M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_harvester.001
+Fra:1 Mem:57.29M (Peak 58.04M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:43.74M (Peak 58.04M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:43.74M (Peak 58.04M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:43.74M (Peak 58.04M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:43.74M (Peak 58.04M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:43.87M (Peak 58.04M) | Time:00:00.05 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:43.87M (Peak 58.04M) | Time:00:00.05 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:43.87M (Peak 58.04M) | Time:00:00.05 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:43.87M (Peak 58.04M) | Time:00:00.05 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:43.87M (Peak 58.04M) | Time:00:00.05 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:43.87M (Peak 58.04M) | Time:00:00.05 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:43.98M (Peak 58.04M) | Time:00:00.05 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:43.98M (Peak 58.04M) | Time:00:00.05 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:43.98M (Peak 58.04M) | Time:00:00.05 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:43.98M (Peak 58.04M) | Time:00:00.05 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:44.73M (Peak 58.04M) | Time:00:00.05 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:47.52M (Peak 58.04M) | Time:00:00.05 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:47.49M (Peak 58.04M) | Time:00:00.05 | Mem:2.92M, Peak:2.92M | Scene, ViewLayer | Updating Geometry BVH habitat 1/7 | Building BVH
+Fra:1 Mem:47.49M (Peak 58.04M) | Time:00:00.05 | Mem:2.92M, Peak:2.92M | Scene, ViewLayer | Updating Geometry BVH antenna 3/7 | Building BVH
+Fra:1 Mem:47.49M (Peak 58.04M) | Time:00:00.05 | Mem:2.92M, Peak:2.92M | Scene, ViewLayer | Updating Geometry BVH antenna 3/7 | Building BVH 0%
+Fra:1 Mem:47.49M (Peak 58.04M) | Time:00:00.05 | Mem:2.92M, Peak:2.92M | Scene, ViewLayer | Updating Geometry BVH boulder 7/7 | Building BVH
+Fra:1 Mem:47.49M (Peak 58.04M) | Time:00:00.05 | Mem:2.98M, Peak:2.98M | Scene, ViewLayer | Updating Geometry BVH shrub 5/7 | Building BVH
+Fra:1 Mem:47.49M (Peak 58.04M) | Time:00:00.05 | Mem:2.98M, Peak:2.99M | Scene, ViewLayer | Updating Geometry BVH basalt_spire 6/7 | Building BVH
+Fra:1 Mem:47.49M (Peak 58.04M) | Time:00:00.05 | Mem:3.01M, Peak:3.01M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:47.49M (Peak 58.04M) | Time:00:00.05 | Mem:3.01M, Peak:3.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:47.49M (Peak 58.04M) | Time:00:00.05 | Mem:6.21M, Peak:7.67M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:47.49M (Peak 58.04M) | Time:00:00.05 | Mem:6.21M, Peak:7.67M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:50.01M (Peak 58.04M) | Time:00:00.05 | Mem:6.21M, Peak:7.67M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:50.01M (Peak 58.04M) | Time:00:00.05 | Mem:8.73M, Peak:8.73M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:50.01M (Peak 58.04M) | Time:00:00.05 | Mem:8.73M, Peak:8.73M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:50.01M (Peak 58.04M) | Time:00:00.05 | Mem:8.73M, Peak:8.73M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:50.01M (Peak 58.04M) | Time:00:00.05 | Mem:8.73M, Peak:8.73M | Scene, ViewLayer | Updating Images | Loading grass_albedo.png
+Fra:1 Mem:51.01M (Peak 58.04M) | Time:00:00.05 | Mem:8.73M, Peak:8.73M | Scene, ViewLayer | Updating Images | Loading regolith_normal.png
+Fra:1 Mem:54.02M (Peak 58.04M) | Time:00:00.06 | Mem:9.73M, Peak:9.73M | Scene, ViewLayer | Updating Images | Loading soil_orm.png
+Fra:1 Mem:55.02M (Peak 58.04M) | Time:00:00.06 | Mem:10.73M, Peak:10.73M | Scene, ViewLayer | Updating Images | Loading grass_orm.png
+Fra:1 Mem:56.02M (Peak 58.04M) | Time:00:00.06 | Mem:11.73M, Peak:11.73M | Scene, ViewLayer | Updating Images | Loading sand_orm.png
+Fra:1 Mem:57.02M (Peak 58.04M) | Time:00:00.06 | Mem:12.73M, Peak:12.73M | Scene, ViewLayer | Updating Images | Loading regolith_orm.png
+Fra:1 Mem:58.02M (Peak 58.04M) | Time:00:00.06 | Mem:13.73M, Peak:13.73M | Scene, ViewLayer | Updating Images | Loading soil_normal.png
+Fra:1 Mem:59.02M (Peak 59.02M) | Time:00:00.06 | Mem:14.73M, Peak:14.73M | Scene, ViewLayer | Updating Images | Loading sand_normal.png
+Fra:1 Mem:60.02M (Peak 60.02M) | Time:00:00.06 | Mem:15.73M, Peak:15.73M | Scene, ViewLayer | Updating Images | Loading grass_normal.png
+Fra:1 Mem:61.02M (Peak 61.02M) | Time:00:00.07 | Mem:16.73M, Peak:16.73M | Scene, ViewLayer | Updating Images | Loading lava_normal.png
+Fra:1 Mem:62.02M (Peak 62.02M) | Time:00:00.07 | Mem:17.73M, Peak:17.73M | Scene, ViewLayer | Updating Images | Loading basalt_albedo.png
+Fra:1 Mem:63.02M (Peak 63.02M) | Time:00:00.07 | Mem:18.73M, Peak:18.73M | Scene, ViewLayer | Updating Images | Loading ice_albedo.png
+Fra:1 Mem:64.02M (Peak 64.02M) | Time:00:00.07 | Mem:19.73M, Peak:19.73M | Scene, ViewLayer | Updating Images | Loading concrete_albedo.png
+Fra:1 Mem:65.02M (Peak 65.02M) | Time:00:00.07 | Mem:20.73M, Peak:20.73M | Scene, ViewLayer | Updating Images | Loading basalt_orm.png
+Fra:1 Mem:66.02M (Peak 66.02M) | Time:00:00.07 | Mem:21.73M, Peak:21.73M | Scene, ViewLayer | Updating Images | Loading lava_orm.png
+Fra:1 Mem:67.02M (Peak 67.02M) | Time:00:00.08 | Mem:22.73M, Peak:22.73M | Scene, ViewLayer | Updating Images | Loading concrete_orm.png
+Fra:1 Mem:68.02M (Peak 68.02M) | Time:00:00.08 | Mem:23.73M, Peak:23.73M | Scene, ViewLayer | Updating Images | Loading ice_orm.png
+Fra:1 Mem:69.02M (Peak 69.02M) | Time:00:00.08 | Mem:24.73M, Peak:24.73M | Scene, ViewLayer | Updating Images | Loading lava_albedo.png
+Fra:1 Mem:70.02M (Peak 70.02M) | Time:00:00.08 | Mem:25.73M, Peak:25.73M | Scene, ViewLayer | Updating Images | Loading basalt_normal.png
+Fra:1 Mem:71.02M (Peak 71.02M) | Time:00:00.08 | Mem:26.73M, Peak:26.73M | Scene, ViewLayer | Updating Images | Loading concrete_normal.png
+Fra:1 Mem:72.02M (Peak 72.02M) | Time:00:00.08 | Mem:27.73M, Peak:27.73M | Scene, ViewLayer | Updating Images | Loading ice_normal.png
+Fra:1 Mem:73.02M (Peak 73.02M) | Time:00:00.08 | Mem:28.73M, Peak:28.73M | Scene, ViewLayer | Updating Images | Loading regolith_albedo.png
+Fra:1 Mem:74.02M (Peak 74.02M) | Time:00:00.09 | Mem:29.73M, Peak:29.73M | Scene, ViewLayer | Updating Images | Loading metal_albedo.png
+Fra:1 Mem:75.02M (Peak 75.02M) | Time:00:00.09 | Mem:30.73M, Peak:30.73M | Scene, ViewLayer | Updating Images | Loading water_albedo.png
+Fra:1 Mem:76.02M (Peak 76.02M) | Time:00:00.09 | Mem:31.73M, Peak:31.73M | Scene, ViewLayer | Updating Images | Loading water_normal.png
+Fra:1 Mem:77.02M (Peak 77.02M) | Time:00:00.09 | Mem:32.73M, Peak:32.73M | Scene, ViewLayer | Updating Images | Loading metal_orm.png
+Fra:1 Mem:78.02M (Peak 78.02M) | Time:00:00.09 | Mem:33.73M, Peak:33.73M | Scene, ViewLayer | Updating Images | Loading water_orm.png
+Fra:1 Mem:79.02M (Peak 79.02M) | Time:00:00.09 | Mem:34.73M, Peak:34.73M | Scene, ViewLayer | Updating Images | Loading metal_normal.png
+Fra:1 Mem:80.02M (Peak 80.02M) | Time:00:00.10 | Mem:38.73M, Peak:38.73M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:80.02M (Peak 80.02M) | Time:00:00.10 | Mem:38.73M, Peak:38.73M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:80.02M (Peak 80.02M) | Time:00:00.10 | Mem:38.81M, Peak:38.81M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:80.02M (Peak 80.02M) | Time:00:00.10 | Mem:38.81M, Peak:38.81M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:81.42M (Peak 86.25M) | Time:00:00.13 | Mem:40.21M, Peak:40.21M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:81.42M (Peak 86.25M) | Time:00:00.13 | Mem:40.21M, Peak:40.21M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:81.42M (Peak 86.25M) | Time:00:00.13 | Mem:40.13M, Peak:40.21M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:81.42M (Peak 86.25M) | Time:00:00.13 | Mem:40.21M, Peak:40.21M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:81.42M (Peak 86.25M) | Time:00:00.13 | Mem:40.21M, Peak:40.21M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:81.43M (Peak 86.25M) | Time:00:00.13 | Mem:40.21M, Peak:40.21M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:102.54M (Peak 102.54M) | Time:00:00.52 | Remaining:00:08.91 | Mem:61.32M, Peak:61.32M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:111.92M (Peak 130.67M) | Time:00:08.90 | Mem:61.32M, Peak:61.32M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:111.92M (Peak 130.67M) | Time:00:08.90 | Mem:61.32M, Peak:61.32M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/167d730eb638/pulsarark/engineering/cycle024/validation/cycle024/blender-worlds-reviewed/desert_badlands.png'
+Time: 00:09.00 (Saving: 00:00.10)
+
+PULSAR_BLENDER_FRAME {"name": "desert_badlands", "file": "desert_badlands.png", "seconds": 9.46, "ground_quads": 16384, "instanced_props": 451, "public_entities": 8, "width": 960, "height": 640, "sha256": "ab8deb46f713bc63201b2f49210269e16df6e7b87c3f53efe25ec3f445693f08"}
+Fra:1 Mem:64.93M (Peak 64.93M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Merged public terrain
+Fra:1 Mem:64.93M (Peak 64.93M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | habitat.001
+Fra:1 Mem:65.46M (Peak 65.46M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | container.001
+Fra:1 Mem:65.40M (Peak 65.46M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | antenna.001
+Fra:1 Mem:66.49M (Peak 66.53M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ruin.001
+Fra:1 Mem:66.49M (Peak 66.53M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | basalt_spire.001
+Fra:1 Mem:66.59M (Peak 66.59M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | boulder.001
+Fra:1 Mem:68.53M (Peak 68.53M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_hq.001
+Fra:1 Mem:68.54M (Peak 68.54M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_generator.001
+Fra:1 Mem:69.18M (Peak 69.18M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance
+Fra:1 Mem:71.05M (Peak 71.07M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance.001
+Fra:1 Mem:71.17M (Peak 71.17M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_refinery.001
+Fra:1 Mem:71.80M (Peak 71.80M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_factory.001
+Fra:1 Mem:72.43M (Peak 72.43M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background.001
+Fra:1 Mem:72.43M (Peak 72.43M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background
+Fra:1 Mem:72.43M (Peak 72.43M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_warden.001
+Fra:1 Mem:72.19M (Peak 72.43M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_harvester.001
+Fra:1 Mem:72.18M (Peak 72.43M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_scout.001
+Fra:1 Mem:72.90M (Peak 72.90M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_rover.001
+Fra:1 Mem:72.34M (Peak 73.84M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:52.86M (Peak 73.84M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:52.86M (Peak 73.84M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:52.86M (Peak 73.84M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:52.86M (Peak 73.84M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:52.99M (Peak 73.84M) | Time:00:00.07 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:52.99M (Peak 73.84M) | Time:00:00.07 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:52.99M (Peak 73.84M) | Time:00:00.07 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:52.99M (Peak 73.84M) | Time:00:00.07 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:52.99M (Peak 73.84M) | Time:00:00.07 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:52.99M (Peak 73.84M) | Time:00:00.07 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:53.18M (Peak 73.84M) | Time:00:00.07 | Mem:0.23M, Peak:0.23M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:53.18M (Peak 73.84M) | Time:00:00.07 | Mem:0.23M, Peak:0.23M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:53.18M (Peak 73.84M) | Time:00:00.07 | Mem:0.23M, Peak:0.23M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:53.18M (Peak 73.84M) | Time:00:00.07 | Mem:0.23M, Peak:0.23M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:53.92M (Peak 73.84M) | Time:00:00.07 | Mem:0.23M, Peak:0.23M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:56.74M (Peak 73.84M) | Time:00:00.07 | Mem:0.23M, Peak:0.23M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:56.68M (Peak 73.84M) | Time:00:00.07 | Mem:2.99M, Peak:2.99M | Scene, ViewLayer | Updating Geometry BVH container 2/6 | Building BVH
+Fra:1 Mem:56.68M (Peak 73.84M) | Time:00:00.07 | Mem:2.99M, Peak:2.99M | Scene, ViewLayer | Updating Geometry BVH antenna 3/6 | Building BVH
+Fra:1 Mem:56.68M (Peak 73.84M) | Time:00:00.07 | Mem:2.99M, Peak:2.99M | Scene, ViewLayer | Updating Geometry BVH boulder 6/6 | Building BVH
+Fra:1 Mem:56.68M (Peak 73.84M) | Time:00:00.07 | Mem:2.99M, Peak:2.99M | Scene, ViewLayer | Updating Geometry BVH boulder 6/6 | Building BVH 0%
+Fra:1 Mem:56.68M (Peak 73.84M) | Time:00:00.07 | Mem:2.99M, Peak:2.99M | Scene, ViewLayer | Updating Geometry BVH boulder 6/6 | Building BVH
+Fra:1 Mem:56.68M (Peak 73.84M) | Time:00:00.07 | Mem:3.00M, Peak:3.00M | Scene, ViewLayer | Updating Geometry BVH ruin 4/6 | Building BVH
+Fra:1 Mem:56.68M (Peak 73.84M) | Time:00:00.07 | Mem:3.06M, Peak:3.06M | Scene, ViewLayer | Updating Geometry BVH basalt_spire 5/6 | Building BVH
+Fra:1 Mem:56.68M (Peak 73.84M) | Time:00:00.07 | Mem:3.07M, Peak:3.07M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:56.69M (Peak 73.84M) | Time:00:00.07 | Mem:3.07M, Peak:3.07M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:56.69M (Peak 73.84M) | Time:00:00.08 | Mem:6.38M, Peak:7.83M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:56.69M (Peak 73.84M) | Time:00:00.08 | Mem:6.38M, Peak:7.83M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:59.17M (Peak 73.84M) | Time:00:00.08 | Mem:6.38M, Peak:7.83M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:59.17M (Peak 73.84M) | Time:00:00.08 | Mem:8.87M, Peak:8.87M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:59.17M (Peak 73.84M) | Time:00:00.08 | Mem:8.87M, Peak:8.87M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:59.18M (Peak 73.84M) | Time:00:00.08 | Mem:8.87M, Peak:8.87M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:59.18M (Peak 73.84M) | Time:00:00.08 | Mem:8.87M, Peak:8.87M | Scene, ViewLayer | Updating Images | Loading grass_albedo.png
+Fra:1 Mem:60.18M (Peak 73.84M) | Time:00:00.08 | Mem:8.87M, Peak:8.87M | Scene, ViewLayer | Updating Images | Loading sand_albedo.png
+Fra:1 Mem:63.19M (Peak 73.84M) | Time:00:00.08 | Mem:9.87M, Peak:9.87M | Scene, ViewLayer | Updating Images | Loading sand_orm.png
+Fra:1 Mem:64.19M (Peak 73.84M) | Time:00:00.08 | Mem:10.87M, Peak:10.87M | Scene, ViewLayer | Updating Images | Loading sand_normal.png
+Fra:1 Mem:65.19M (Peak 73.84M) | Time:00:00.09 | Mem:11.87M, Peak:11.87M | Scene, ViewLayer | Updating Images | Loading basalt_albedo.png
+Fra:1 Mem:66.19M (Peak 73.84M) | Time:00:00.09 | Mem:12.87M, Peak:12.87M | Scene, ViewLayer | Updating Images | Loading lava_orm.png
+Fra:1 Mem:67.19M (Peak 73.84M) | Time:00:00.09 | Mem:13.87M, Peak:13.87M | Scene, ViewLayer | Updating Images | Loading soil_orm.png
+Fra:1 Mem:68.19M (Peak 73.84M) | Time:00:00.09 | Mem:14.87M, Peak:14.87M | Scene, ViewLayer | Updating Images | Loading lava_albedo.png
+Fra:1 Mem:69.19M (Peak 73.84M) | Time:00:00.09 | Mem:15.87M, Peak:15.87M | Scene, ViewLayer | Updating Images | Loading basalt_orm.png
+Fra:1 Mem:70.19M (Peak 73.84M) | Time:00:00.09 | Mem:16.87M, Peak:16.87M | Scene, ViewLayer | Updating Images | Loading grass_orm.png
+Fra:1 Mem:71.19M (Peak 73.84M) | Time:00:00.09 | Mem:17.87M, Peak:17.87M | Scene, ViewLayer | Updating Images | Loading basalt_normal.png
+Fra:1 Mem:72.19M (Peak 73.84M) | Time:00:00.10 | Mem:18.87M, Peak:18.87M | Scene, ViewLayer | Updating Images | Loading regolith_albedo.png
+Fra:1 Mem:73.19M (Peak 73.84M) | Time:00:00.10 | Mem:19.87M, Peak:19.87M | Scene, ViewLayer | Updating Images | Loading concrete_normal.png
+Fra:1 Mem:74.19M (Peak 74.19M) | Time:00:00.10 | Mem:20.87M, Peak:20.87M | Scene, ViewLayer | Updating Images | Loading soil_normal.png
+Fra:1 Mem:75.19M (Peak 75.19M) | Time:00:00.10 | Mem:21.87M, Peak:21.87M | Scene, ViewLayer | Updating Images | Loading ice_albedo.png
+Fra:1 Mem:76.19M (Peak 76.19M) | Time:00:00.10 | Mem:22.87M, Peak:22.87M | Scene, ViewLayer | Updating Images | Loading metal_normal.png
+Fra:1 Mem:77.19M (Peak 77.19M) | Time:00:00.10 | Mem:23.87M, Peak:23.87M | Scene, ViewLayer | Updating Images | Loading grass_normal.png
+Fra:1 Mem:78.19M (Peak 78.19M) | Time:00:00.11 | Mem:24.87M, Peak:24.87M | Scene, ViewLayer | Updating Images | Loading ice_orm.png
+Fra:1 Mem:79.19M (Peak 79.19M) | Time:00:00.11 | Mem:25.87M, Peak:25.87M | Scene, ViewLayer | Updating Images | Loading ice_normal.png
+Fra:1 Mem:80.19M (Peak 80.19M) | Time:00:00.11 | Mem:26.87M, Peak:26.87M | Scene, ViewLayer | Updating Images | Loading water_normal.png
+Fra:1 Mem:81.19M (Peak 81.19M) | Time:00:00.11 | Mem:27.87M, Peak:27.87M | Scene, ViewLayer | Updating Images | Loading concrete_albedo.png
+Fra:1 Mem:82.19M (Peak 82.19M) | Time:00:00.11 | Mem:28.87M, Peak:28.87M | Scene, ViewLayer | Updating Images | Loading metal_albedo.png
+Fra:1 Mem:83.19M (Peak 83.19M) | Time:00:00.12 | Mem:29.87M, Peak:29.87M | Scene, ViewLayer | Updating Images | Loading concrete_orm.png
+Fra:1 Mem:84.19M (Peak 84.19M) | Time:00:00.12 | Mem:30.87M, Peak:30.87M | Scene, ViewLayer | Updating Images | Loading regolith_orm.png
+Fra:1 Mem:85.19M (Peak 85.19M) | Time:00:00.12 | Mem:31.87M, Peak:31.87M | Scene, ViewLayer | Updating Images | Loading water_albedo.png
+Fra:1 Mem:86.19M (Peak 86.19M) | Time:00:00.12 | Mem:32.87M, Peak:32.87M | Scene, ViewLayer | Updating Images | Loading regolith_normal.png
+Fra:1 Mem:87.19M (Peak 87.19M) | Time:00:00.12 | Mem:33.87M, Peak:33.87M | Scene, ViewLayer | Updating Images | Loading metal_orm.png
+Fra:1 Mem:88.19M (Peak 88.19M) | Time:00:00.12 | Mem:34.87M, Peak:34.87M | Scene, ViewLayer | Updating Images | Loading water_orm.png
+Fra:1 Mem:89.19M (Peak 89.19M) | Time:00:00.13 | Mem:38.87M, Peak:38.87M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:89.19M (Peak 89.19M) | Time:00:00.13 | Mem:38.87M, Peak:38.87M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:89.19M (Peak 89.19M) | Time:00:00.13 | Mem:38.96M, Peak:38.96M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:89.19M (Peak 89.19M) | Time:00:00.13 | Mem:38.96M, Peak:38.96M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:90.72M (Peak 95.52M) | Time:00:00.16 | Mem:40.49M, Peak:40.49M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:90.72M (Peak 95.52M) | Time:00:00.16 | Mem:40.49M, Peak:40.49M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:90.72M (Peak 95.52M) | Time:00:00.16 | Mem:40.40M, Peak:40.49M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:90.72M (Peak 95.52M) | Time:00:00.16 | Mem:40.49M, Peak:40.49M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:90.72M (Peak 95.52M) | Time:00:00.16 | Mem:40.49M, Peak:40.49M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:90.73M (Peak 95.52M) | Time:00:00.16 | Mem:40.49M, Peak:40.49M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:111.84M (Peak 111.84M) | Time:00:00.61 | Remaining:00:10.39 | Mem:61.60M, Peak:61.60M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:121.22M (Peak 139.97M) | Time:00:10.68 | Mem:61.60M, Peak:61.60M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:121.22M (Peak 139.97M) | Time:00:10.68 | Mem:61.60M, Peak:61.60M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/167d730eb638/pulsarark/engineering/cycle024/validation/cycle024/blender-worlds-reviewed/volcanic_caldera.png'
+Time: 00:10.84 (Saving: 00:00.15)
+
+PULSAR_BLENDER_FRAME {"name": "volcanic_caldera", "file": "volcanic_caldera.png", "seconds": 11.159, "ground_quads": 16384, "instanced_props": 786, "public_entities": 8, "width": 960, "height": 640, "sha256": "a8e4f23a68ea13b3900ec755feadc36052c349115cb66f380bcee2835060c69b"}
+17:12:13 | INFO: Data are loaded, start creating Blender stuff
+17:12:13 | INFO: Blender create Mesh node ice_spire
+17:12:13 | INFO: glTF import finished in 0.01s
+Fra:1 Mem:79.46M (Peak 79.46M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Merged public terrain
+Fra:1 Mem:79.46M (Peak 79.46M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | habitat.001
+Fra:1 Mem:80.75M (Peak 80.75M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | container.001
+Fra:1 Mem:81.01M (Peak 81.01M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | antenna.001
+Fra:1 Mem:81.27M (Peak 81.27M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ruin.001
+Fra:1 Mem:81.32M (Peak 81.32M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | boulder.001
+Fra:1 Mem:81.29M (Peak 81.32M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ice_spire.001
+Fra:1 Mem:85.02M (Peak 85.02M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance
+Fra:1 Mem:85.20M (Peak 85.20M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance.001
+Fra:1 Mem:85.45M (Peak 85.45M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_hq.001
+Fra:1 Mem:86.24M (Peak 86.24M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_generator.001
+Fra:1 Mem:86.25M (Peak 86.25M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_refinery.001
+Fra:1 Mem:86.53M (Peak 86.53M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background.001
+Fra:1 Mem:86.53M (Peak 86.53M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background
+Fra:1 Mem:86.53M (Peak 86.53M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_warden.001
+Fra:1 Mem:86.68M (Peak 86.68M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_factory.001
+Fra:1 Mem:87.28M (Peak 87.28M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_scout.001
+Fra:1 Mem:87.29M (Peak 87.29M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_rover.001
+Fra:1 Mem:87.21M (Peak 87.29M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_harvester.001
+Fra:1 Mem:86.91M (Peak 88.41M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:61.91M (Peak 88.41M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:61.91M (Peak 88.41M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:61.91M (Peak 88.41M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:61.91M (Peak 88.41M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:62.04M (Peak 88.41M) | Time:00:00.12 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:62.04M (Peak 88.41M) | Time:00:00.12 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:62.04M (Peak 88.41M) | Time:00:00.12 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:62.04M (Peak 88.41M) | Time:00:00.12 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:62.04M (Peak 88.41M) | Time:00:00.12 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:62.04M (Peak 88.41M) | Time:00:00.12 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:62.31M (Peak 88.41M) | Time:00:00.12 | Mem:0.30M, Peak:0.30M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:62.31M (Peak 88.41M) | Time:00:00.12 | Mem:0.30M, Peak:0.30M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:62.31M (Peak 88.41M) | Time:00:00.12 | Mem:0.30M, Peak:0.30M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:62.31M (Peak 88.41M) | Time:00:00.12 | Mem:0.30M, Peak:0.30M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:63.04M (Peak 88.41M) | Time:00:00.13 | Mem:0.30M, Peak:0.30M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:65.88M (Peak 88.41M) | Time:00:00.13 | Mem:0.30M, Peak:0.30M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:65.80M (Peak 88.41M) | Time:00:00.13 | Mem:3.06M, Peak:3.06M | Scene, ViewLayer | Updating Geometry BVH habitat 1/6 | Building BVH
+Fra:1 Mem:65.80M (Peak 88.41M) | Time:00:00.13 | Mem:3.06M, Peak:3.06M | Scene, ViewLayer | Updating Geometry BVH ice_spire 6/6 | Building BVH
+Fra:1 Mem:65.80M (Peak 88.41M) | Time:00:00.13 | Mem:3.08M, Peak:3.08M | Scene, ViewLayer | Updating Geometry BVH ice_spire 6/6 | Building BVH 0%
+Fra:1 Mem:65.80M (Peak 88.41M) | Time:00:00.13 | Mem:3.08M, Peak:3.08M | Scene, ViewLayer | Updating Geometry BVH ice_spire 6/6 | Building BVH
+Fra:1 Mem:65.80M (Peak 88.41M) | Time:00:00.13 | Mem:3.08M, Peak:3.08M | Scene, ViewLayer | Updating Geometry BVH ice_spire 6/6 | Building BVH 0%
+Fra:1 Mem:65.80M (Peak 88.41M) | Time:00:00.13 | Mem:3.09M, Peak:3.09M | Scene, ViewLayer | Updating Geometry BVH boulder 5/6 | Building BVH
+Fra:1 Mem:65.80M (Peak 88.41M) | Time:00:00.13 | Mem:3.13M, Peak:3.13M | Scene, ViewLayer | Updating Geometry BVH ruin 4/6 | Building BVH
+Fra:1 Mem:65.80M (Peak 88.41M) | Time:00:00.13 | Mem:3.14M, Peak:3.14M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:65.81M (Peak 88.41M) | Time:00:00.13 | Mem:3.14M, Peak:3.14M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:65.81M (Peak 88.41M) | Time:00:00.13 | Mem:6.52M, Peak:7.96M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:65.81M (Peak 88.41M) | Time:00:00.13 | Mem:6.52M, Peak:7.96M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:68.27M (Peak 88.41M) | Time:00:00.13 | Mem:6.52M, Peak:7.96M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:68.27M (Peak 88.41M) | Time:00:00.13 | Mem:8.98M, Peak:8.98M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:68.27M (Peak 88.41M) | Time:00:00.13 | Mem:8.99M, Peak:8.99M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:68.27M (Peak 88.41M) | Time:00:00.13 | Mem:8.99M, Peak:8.99M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:68.27M (Peak 88.41M) | Time:00:00.13 | Mem:8.99M, Peak:8.99M | Scene, ViewLayer | Updating Images | Loading grass_albedo.png
+Fra:1 Mem:68.27M (Peak 88.41M) | Time:00:00.13 | Mem:8.99M, Peak:8.99M | Scene, ViewLayer | Updating Images | Loading sand_albedo.png
+Fra:1 Mem:72.28M (Peak 88.41M) | Time:00:00.14 | Mem:9.99M, Peak:9.99M | Scene, ViewLayer | Updating Images | Loading sand_orm.png
+Fra:1 Mem:73.28M (Peak 88.41M) | Time:00:00.14 | Mem:10.99M, Peak:10.99M | Scene, ViewLayer | Updating Images | Loading grass_orm.png
+Fra:1 Mem:74.28M (Peak 88.41M) | Time:00:00.14 | Mem:11.99M, Peak:11.99M | Scene, ViewLayer | Updating Images | Loading lava_normal.png
+Fra:1 Mem:75.28M (Peak 88.41M) | Time:00:00.14 | Mem:12.99M, Peak:12.99M | Scene, ViewLayer | Updating Images | Loading soil_orm.png
+Fra:1 Mem:76.28M (Peak 88.41M) | Time:00:00.15 | Mem:13.99M, Peak:13.99M | Scene, ViewLayer | Updating Images | Loading sand_normal.png
+Fra:1 Mem:77.28M (Peak 88.41M) | Time:00:00.15 | Mem:14.99M, Peak:14.99M | Scene, ViewLayer | Updating Images | Loading grass_normal.png
+Fra:1 Mem:78.28M (Peak 88.41M) | Time:00:00.15 | Mem:15.99M, Peak:15.99M | Scene, ViewLayer | Updating Images | Loading regolith_orm.png
+Fra:1 Mem:79.28M (Peak 88.41M) | Time:00:00.15 | Mem:16.99M, Peak:16.99M | Scene, ViewLayer | Updating Images | Loading soil_normal.png
+Fra:1 Mem:80.28M (Peak 88.41M) | Time:00:00.15 | Mem:17.99M, Peak:17.99M | Scene, ViewLayer | Updating Images | Loading basalt_albedo.png
+Fra:1 Mem:81.28M (Peak 88.41M) | Time:00:00.15 | Mem:18.99M, Peak:18.99M | Scene, ViewLayer | Updating Images | Loading water_normal.png
+Fra:1 Mem:82.28M (Peak 88.41M) | Time:00:00.16 | Mem:19.99M, Peak:19.99M | Scene, ViewLayer | Updating Images | Loading ice_albedo.png
+Fra:1 Mem:83.28M (Peak 88.41M) | Time:00:00.16 | Mem:20.99M, Peak:20.99M | Scene, ViewLayer | Updating Images | Loading basalt_orm.png
+Fra:1 Mem:84.28M (Peak 88.41M) | Time:00:00.16 | Mem:21.99M, Peak:21.99M | Scene, ViewLayer | Updating Images | Loading lava_orm.png
+Fra:1 Mem:85.28M (Peak 88.41M) | Time:00:00.16 | Mem:22.99M, Peak:22.99M | Scene, ViewLayer | Updating Images | Loading concrete_albedo.png
+Fra:1 Mem:86.28M (Peak 88.41M) | Time:00:00.16 | Mem:23.99M, Peak:23.99M | Scene, ViewLayer | Updating Images | Loading basalt_normal.png
+Fra:1 Mem:87.28M (Peak 88.41M) | Time:00:00.16 | Mem:24.99M, Peak:24.99M | Scene, ViewLayer | Updating Images | Loading water_orm.png
+Fra:1 Mem:88.28M (Peak 88.41M) | Time:00:00.17 | Mem:25.99M, Peak:25.99M | Scene, ViewLayer | Updating Images | Loading ice_orm.png
+Fra:1 Mem:89.28M (Peak 89.28M) | Time:00:00.17 | Mem:26.99M, Peak:26.99M | Scene, ViewLayer | Updating Images | Loading concrete_orm.png
+Fra:1 Mem:90.28M (Peak 90.28M) | Time:00:00.17 | Mem:27.99M, Peak:27.99M | Scene, ViewLayer | Updating Images | Loading metal_normal.png
+Fra:1 Mem:91.28M (Peak 91.28M) | Time:00:00.17 | Mem:28.99M, Peak:28.99M | Scene, ViewLayer | Updating Images | Loading concrete_normal.png
+Fra:1 Mem:92.28M (Peak 92.28M) | Time:00:00.17 | Mem:29.99M, Peak:29.99M | Scene, ViewLayer | Updating Images | Loading ice_normal.png
+Fra:1 Mem:93.28M (Peak 93.28M) | Time:00:00.18 | Mem:30.99M, Peak:30.99M | Scene, ViewLayer | Updating Images | Loading lava_albedo.png
+Fra:1 Mem:94.28M (Peak 94.28M) | Time:00:00.18 | Mem:31.99M, Peak:31.99M | Scene, ViewLayer | Updating Images | Loading regolith_albedo.png
+Fra:1 Mem:95.28M (Peak 95.28M) | Time:00:00.18 | Mem:32.99M, Peak:32.99M | Scene, ViewLayer | Updating Images | Loading metal_albedo.png
+Fra:1 Mem:96.28M (Peak 96.28M) | Time:00:00.18 | Mem:33.99M, Peak:33.99M | Scene, ViewLayer | Updating Images | Loading metal_orm.png
+Fra:1 Mem:97.28M (Peak 97.28M) | Time:00:00.18 | Mem:34.99M, Peak:34.99M | Scene, ViewLayer | Updating Images | Loading water_albedo.png
+Fra:1 Mem:98.28M (Peak 98.28M) | Time:00:00.20 | Mem:38.99M, Peak:38.99M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:98.28M (Peak 98.28M) | Time:00:00.20 | Mem:38.99M, Peak:38.99M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:98.28M (Peak 98.28M) | Time:00:00.20 | Mem:39.07M, Peak:39.07M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:98.28M (Peak 98.28M) | Time:00:00.20 | Mem:39.07M, Peak:39.07M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:99.54M (Peak 104.28M) | Time:00:00.22 | Mem:40.33M, Peak:40.33M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:99.54M (Peak 104.28M) | Time:00:00.22 | Mem:40.33M, Peak:40.33M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:99.54M (Peak 104.28M) | Time:00:00.22 | Mem:40.25M, Peak:40.33M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:99.54M (Peak 104.28M) | Time:00:00.22 | Mem:40.33M, Peak:40.33M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:99.54M (Peak 104.28M) | Time:00:00.22 | Mem:40.33M, Peak:40.33M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:99.56M (Peak 104.28M) | Time:00:00.22 | Mem:40.33M, Peak:40.33M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:120.67M (Peak 120.67M) | Time:00:00.65 | Remaining:00:09.74 | Mem:61.44M, Peak:61.44M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:130.05M (Peak 148.80M) | Time:00:10.32 | Mem:61.44M, Peak:61.44M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:130.05M (Peak 148.80M) | Time:00:10.32 | Mem:61.44M, Peak:61.44M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/167d730eb638/pulsarark/engineering/cycle024/validation/cycle024/blender-worlds-reviewed/ice_shelf.png'
+Time: 00:10.45 (Saving: 00:00.12)
+
+PULSAR_BLENDER_FRAME {"name": "ice_shelf", "file": "ice_shelf.png", "seconds": 10.892, "ground_quads": 16384, "instanced_props": 1111, "public_entities": 8, "width": 960, "height": 640, "sha256": "d2b4178c5be587fe30e6629fd1571315f0f1521ebc669d732823c71642bfe49c"}
+Fra:1 Mem:42.54M (Peak 42.54M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Merged public terrain
+Fra:1 Mem:42.92M (Peak 42.92M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Infrastructure road markings
+Fra:1 Mem:43.71M (Peak 43.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | habitat.001
+Fra:1 Mem:43.97M (Peak 43.97M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | container.001
+Fra:1 Mem:44.09M (Peak 44.09M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance
+Fra:1 Mem:44.54M (Peak 44.54M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance.001
+Fra:1 Mem:44.85M (Peak 44.85M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background.001
+Fra:1 Mem:44.85M (Peak 44.85M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background
+Fra:1 Mem:44.85M (Peak 44.85M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_warden.001
+Fra:1 Mem:45.04M (Peak 45.04M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | antenna.001
+Fra:1 Mem:45.32M (Peak 45.32M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ruin.001
+Fra:1 Mem:45.17M (Peak 45.32M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_hq.001
+Fra:1 Mem:45.13M (Peak 45.32M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_harvester.001
+Fra:1 Mem:45.14M (Peak 45.32M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_generator.001
+Fra:1 Mem:46.18M (Peak 46.18M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_rover.001
+Fra:1 Mem:46.26M (Peak 46.26M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_scout.001
+Fra:1 Mem:46.32M (Peak 46.32M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_factory.001
+Fra:1 Mem:46.34M (Peak 46.34M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_refinery.001
+Fra:1 Mem:49.69M (Peak 50.44M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:44.15M (Peak 50.44M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:44.15M (Peak 50.44M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:44.15M (Peak 50.44M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:44.15M (Peak 50.44M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:44.28M (Peak 50.44M) | Time:00:00.12 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:44.28M (Peak 50.44M) | Time:00:00.12 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:44.28M (Peak 50.44M) | Time:00:00.12 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:44.28M (Peak 50.44M) | Time:00:00.12 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:44.28M (Peak 50.44M) | Time:00:00.12 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:44.28M (Peak 50.44M) | Time:00:00.12 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:44.29M (Peak 50.44M) | Time:00:00.12 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:44.29M (Peak 50.44M) | Time:00:00.12 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:44.29M (Peak 50.44M) | Time:00:00.12 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:44.29M (Peak 50.44M) | Time:00:00.12 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:45.02M (Peak 50.44M) | Time:00:00.12 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:47.78M (Peak 50.44M) | Time:00:00.12 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:47.77M (Peak 50.44M) | Time:00:00.12 | Mem:2.80M, Peak:2.80M | Scene, ViewLayer | Updating Geometry BVH habitat 1/4 | Building BVH
+Fra:1 Mem:47.77M (Peak 50.44M) | Time:00:00.12 | Mem:2.80M, Peak:2.80M | Scene, ViewLayer | Updating Geometry BVH container 2/4 | Building BVH
+Fra:1 Mem:47.77M (Peak 50.44M) | Time:00:00.12 | Mem:2.80M, Peak:2.80M | Scene, ViewLayer | Updating Geometry BVH ruin 4/4 | Building BVH
+Fra:1 Mem:47.77M (Peak 50.44M) | Time:00:00.12 | Mem:2.81M, Peak:2.81M | Scene, ViewLayer | Updating Geometry BVH ruin 4/4 | Building BVH 0%
+Fra:1 Mem:47.77M (Peak 50.44M) | Time:00:00.12 | Mem:2.83M, Peak:2.83M | Scene, ViewLayer | Updating Geometry BVH ruin 4/4 | Building BVH
+Fra:1 Mem:47.77M (Peak 50.44M) | Time:00:00.12 | Mem:2.83M, Peak:2.83M | Scene, ViewLayer | Updating Geometry BVH antenna 3/4 | Building BVH
+Fra:1 Mem:47.77M (Peak 50.44M) | Time:00:00.12 | Mem:2.86M, Peak:2.87M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:47.77M (Peak 50.44M) | Time:00:00.12 | Mem:2.86M, Peak:2.87M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:47.77M (Peak 50.44M) | Time:00:00.13 | Mem:5.90M, Peak:7.35M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:47.77M (Peak 50.44M) | Time:00:00.13 | Mem:5.90M, Peak:7.35M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:50.23M (Peak 50.44M) | Time:00:00.13 | Mem:5.90M, Peak:7.35M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:50.23M (Peak 50.44M) | Time:00:00.13 | Mem:8.35M, Peak:8.35M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:50.23M (Peak 50.44M) | Time:00:00.13 | Mem:8.35M, Peak:8.35M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:50.23M (Peak 50.44M) | Time:00:00.13 | Mem:8.35M, Peak:8.35M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:50.23M (Peak 50.44M) | Time:00:00.13 | Mem:8.35M, Peak:8.35M | Scene, ViewLayer | Updating Images | Loading grass_albedo.png
+Fra:1 Mem:51.23M (Peak 51.23M) | Time:00:00.13 | Mem:8.35M, Peak:8.35M | Scene, ViewLayer | Updating Images | Loading regolith_normal.png
+Fra:1 Mem:54.24M (Peak 54.24M) | Time:00:00.14 | Mem:9.35M, Peak:9.35M | Scene, ViewLayer | Updating Images | Loading regolith_albedo.png
+Fra:1 Mem:55.24M (Peak 55.24M) | Time:00:00.14 | Mem:10.35M, Peak:10.35M | Scene, ViewLayer | Updating Images | Loading sand_orm.png
+Fra:1 Mem:56.24M (Peak 56.24M) | Time:00:00.14 | Mem:11.35M, Peak:11.35M | Scene, ViewLayer | Updating Images | Loading water_normal.png
+Fra:1 Mem:57.24M (Peak 57.24M) | Time:00:00.14 | Mem:12.35M, Peak:12.35M | Scene, ViewLayer | Updating Images | Loading grass_orm.png
+Fra:1 Mem:58.24M (Peak 58.24M) | Time:00:00.15 | Mem:13.35M, Peak:13.35M | Scene, ViewLayer | Updating Images | Loading soil_orm.png
+Fra:1 Mem:59.24M (Peak 59.24M) | Time:00:00.15 | Mem:14.35M, Peak:14.35M | Scene, ViewLayer | Updating Images | Loading sand_normal.png
+Fra:1 Mem:60.24M (Peak 60.24M) | Time:00:00.15 | Mem:15.35M, Peak:15.35M | Scene, ViewLayer | Updating Images | Loading lava_normal.png
+Fra:1 Mem:61.24M (Peak 61.24M) | Time:00:00.15 | Mem:16.35M, Peak:16.35M | Scene, ViewLayer | Updating Images | Loading grass_normal.png
+Fra:1 Mem:62.24M (Peak 62.24M) | Time:00:00.15 | Mem:17.35M, Peak:17.35M | Scene, ViewLayer | Updating Images | Loading soil_normal.png
+Fra:1 Mem:63.24M (Peak 63.24M) | Time:00:00.16 | Mem:18.35M, Peak:18.35M | Scene, ViewLayer | Updating Images | Loading lava_orm.png
+Fra:1 Mem:64.24M (Peak 64.24M) | Time:00:00.16 | Mem:19.35M, Peak:19.35M | Scene, ViewLayer | Updating Images | Loading regolith_orm.png
+Fra:1 Mem:65.24M (Peak 65.24M) | Time:00:00.16 | Mem:20.35M, Peak:20.35M | Scene, ViewLayer | Updating Images | Loading basalt_albedo.png
+Fra:1 Mem:66.24M (Peak 66.24M) | Time:00:00.16 | Mem:21.35M, Peak:21.35M | Scene, ViewLayer | Updating Images | Loading water_orm.png
+Fra:1 Mem:67.24M (Peak 67.24M) | Time:00:00.16 | Mem:22.35M, Peak:22.35M | Scene, ViewLayer | Updating Images | Loading basalt_orm.png
+Fra:1 Mem:68.24M (Peak 68.24M) | Time:00:00.16 | Mem:23.35M, Peak:23.35M | Scene, ViewLayer | Updating Images | Loading ice_albedo.png
+Fra:1 Mem:69.24M (Peak 69.24M) | Time:00:00.17 | Mem:24.35M, Peak:24.35M | Scene, ViewLayer | Updating Images | Loading concrete_albedo.png
+Fra:1 Mem:70.24M (Peak 70.24M) | Time:00:00.17 | Mem:25.35M, Peak:25.35M | Scene, ViewLayer | Updating Images | Loading lava_albedo.png
+Fra:1 Mem:71.24M (Peak 71.24M) | Time:00:00.17 | Mem:26.35M, Peak:26.35M | Scene, ViewLayer | Updating Images | Loading basalt_normal.png
+Fra:1 Mem:72.24M (Peak 72.24M) | Time:00:00.17 | Mem:27.35M, Peak:27.35M | Scene, ViewLayer | Updating Images | Loading ice_orm.png
+Fra:1 Mem:73.24M (Peak 73.24M) | Time:00:00.17 | Mem:28.35M, Peak:28.35M | Scene, ViewLayer | Updating Images | Loading water_albedo.png
+Fra:1 Mem:74.24M (Peak 74.24M) | Time:00:00.17 | Mem:29.35M, Peak:29.35M | Scene, ViewLayer | Updating Images | Loading concrete_orm.png
+Fra:1 Mem:75.24M (Peak 75.24M) | Time:00:00.18 | Mem:30.35M, Peak:30.35M | Scene, ViewLayer | Updating Images | Loading metal_albedo.png
+Fra:1 Mem:76.24M (Peak 76.24M) | Time:00:00.18 | Mem:31.35M, Peak:31.35M | Scene, ViewLayer | Updating Images | Loading ice_normal.png
+Fra:1 Mem:77.24M (Peak 77.24M) | Time:00:00.18 | Mem:32.35M, Peak:32.35M | Scene, ViewLayer | Updating Images | Loading concrete_normal.png
+Fra:1 Mem:78.24M (Peak 78.24M) | Time:00:00.18 | Mem:33.35M, Peak:33.35M | Scene, ViewLayer | Updating Images | Loading metal_normal.png
+Fra:1 Mem:79.24M (Peak 79.24M) | Time:00:00.19 | Mem:34.35M, Peak:34.35M | Scene, ViewLayer | Updating Images | Loading metal_orm.png
+Fra:1 Mem:80.24M (Peak 80.24M) | Time:00:00.19 | Mem:38.35M, Peak:38.35M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:80.24M (Peak 80.24M) | Time:00:00.19 | Mem:38.35M, Peak:38.35M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:80.24M (Peak 80.24M) | Time:00:00.19 | Mem:38.43M, Peak:38.43M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:80.24M (Peak 80.24M) | Time:00:00.19 | Mem:38.43M, Peak:38.43M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:81.56M (Peak 86.34M) | Time:00:00.24 | Mem:39.75M, Peak:39.75M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:81.56M (Peak 86.34M) | Time:00:00.24 | Mem:39.75M, Peak:39.75M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:81.56M (Peak 86.34M) | Time:00:00.24 | Mem:39.67M, Peak:39.75M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:81.56M (Peak 86.34M) | Time:00:00.24 | Mem:39.76M, Peak:39.76M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:81.56M (Peak 86.34M) | Time:00:00.24 | Mem:39.76M, Peak:39.76M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:81.56M (Peak 86.34M) | Time:00:00.24 | Mem:39.76M, Peak:39.76M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:102.67M (Peak 102.67M) | Time:00:00.65 | Remaining:00:09.46 | Mem:60.86M, Peak:60.86M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:112.05M (Peak 130.80M) | Time:00:09.02 | Mem:60.86M, Peak:60.86M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:112.05M (Peak 130.80M) | Time:00:09.02 | Mem:60.86M, Peak:60.86M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/167d730eb638/pulsarark/engineering/cycle024/validation/cycle024/blender-worlds-reviewed/ocean_platform.png'
+Time: 00:09.14 (Saving: 00:00.11)
+
+PULSAR_BLENDER_FRAME {"name": "ocean_platform", "file": "ocean_platform.png", "seconds": 9.691, "ground_quads": 16384, "instanced_props": 22, "public_entities": 8, "width": 960, "height": 640, "sha256": "f0574792c7648276ef31098cd2a45132c84803159818fa7d89dd5086f28629e3"}
+Fra:1 Mem:61.16M (Peak 61.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Merged public terrain
+Fra:1 Mem:61.54M (Peak 61.54M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Infrastructure road markings
+Fra:1 Mem:61.54M (Peak 61.54M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | habitat.001
+Fra:1 Mem:62.35M (Peak 62.35M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | container.001
+Fra:1 Mem:62.86M (Peak 62.86M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | antenna.001
+Fra:1 Mem:63.06M (Peak 63.06M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ruin.001
+Fra:1 Mem:63.00M (Peak 63.06M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | boulder.001
+Fra:1 Mem:63.78M (Peak 63.78M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_hq.001
+Fra:1 Mem:63.79M (Peak 63.79M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance
+Fra:1 Mem:65.81M (Peak 65.81M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance.001
+Fra:1 Mem:65.64M (Peak 65.81M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_refinery.001
+Fra:1 Mem:68.00M (Peak 68.00M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_factory.001
+Fra:1 Mem:68.00M (Peak 68.00M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_scout.001
+Fra:1 Mem:67.95M (Peak 68.00M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background.001
+Fra:1 Mem:67.96M (Peak 68.00M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background
+Fra:1 Mem:68.02M (Peak 68.02M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_warden.001
+Fra:1 Mem:68.24M (Peak 68.24M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_harvester.001
+Fra:1 Mem:68.80M (Peak 68.80M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_rover.001
+Fra:1 Mem:68.44M (Peak 69.94M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:55.18M (Peak 69.94M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:55.18M (Peak 69.94M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:55.18M (Peak 69.94M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:55.18M (Peak 69.94M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:55.30M (Peak 69.94M) | Time:00:00.08 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:55.30M (Peak 69.94M) | Time:00:00.08 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:55.30M (Peak 69.94M) | Time:00:00.08 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:55.30M (Peak 69.94M) | Time:00:00.08 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:55.30M (Peak 69.94M) | Time:00:00.08 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:55.30M (Peak 69.94M) | Time:00:00.08 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:55.41M (Peak 69.94M) | Time:00:00.08 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:55.41M (Peak 69.94M) | Time:00:00.08 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:55.41M (Peak 69.94M) | Time:00:00.08 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:55.41M (Peak 69.94M) | Time:00:00.08 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:56.15M (Peak 69.94M) | Time:00:00.08 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:58.94M (Peak 69.94M) | Time:00:00.08 | Mem:0.15M, Peak:0.15M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:58.90M (Peak 69.94M) | Time:00:00.08 | Mem:2.91M, Peak:2.91M | Scene, ViewLayer | Updating Geometry BVH habitat 1/5 | Building BVH
+Fra:1 Mem:58.90M (Peak 69.94M) | Time:00:00.08 | Mem:2.91M, Peak:2.91M | Scene, ViewLayer | Updating Geometry BVH boulder 5/5 | Building BVH
+Fra:1 Mem:58.90M (Peak 69.94M) | Time:00:00.08 | Mem:2.91M, Peak:2.91M | Scene, ViewLayer | Updating Geometry BVH antenna 3/5 | Building BVH
+Fra:1 Mem:58.90M (Peak 69.94M) | Time:00:00.08 | Mem:2.91M, Peak:2.91M | Scene, ViewLayer | Updating Geometry BVH antenna 3/5 | Building BVH 0%
+Fra:1 Mem:58.90M (Peak 69.94M) | Time:00:00.08 | Mem:2.95M, Peak:2.95M | Scene, ViewLayer | Updating Geometry BVH ruin 4/5 | Building BVH
+Fra:1 Mem:58.90M (Peak 69.94M) | Time:00:00.08 | Mem:2.98M, Peak:2.98M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:58.91M (Peak 69.94M) | Time:00:00.08 | Mem:2.98M, Peak:2.98M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:58.91M (Peak 69.94M) | Time:00:00.09 | Mem:6.15M, Peak:7.59M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:58.91M (Peak 69.94M) | Time:00:00.09 | Mem:6.15M, Peak:7.59M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:61.37M (Peak 69.94M) | Time:00:00.09 | Mem:6.15M, Peak:7.59M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:61.37M (Peak 69.94M) | Time:00:00.09 | Mem:8.61M, Peak:8.61M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:61.37M (Peak 69.94M) | Time:00:00.09 | Mem:8.61M, Peak:8.61M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:61.37M (Peak 69.94M) | Time:00:00.09 | Mem:8.61M, Peak:8.61M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:61.37M (Peak 69.94M) | Time:00:00.09 | Mem:8.61M, Peak:8.61M | Scene, ViewLayer | Updating Images | Loading lava_normal.png
+Fra:1 Mem:62.37M (Peak 69.94M) | Time:00:00.09 | Mem:8.61M, Peak:8.61M | Scene, ViewLayer | Updating Images | Loading sand_albedo.png
+Fra:1 Mem:64.37M (Peak 69.94M) | Time:00:00.09 | Mem:8.61M, Peak:8.61M | Scene, ViewLayer | Updating Images | Loading soil_albedo.png
+Fra:1 Mem:65.38M (Peak 69.94M) | Time:00:00.10 | Mem:9.61M, Peak:9.61M | Scene, ViewLayer | Updating Images | Loading grass_orm.png
+Fra:1 Mem:66.38M (Peak 69.94M) | Time:00:00.10 | Mem:10.61M, Peak:10.61M | Scene, ViewLayer | Updating Images | Loading sand_orm.png
+Fra:1 Mem:67.38M (Peak 69.94M) | Time:00:00.10 | Mem:11.61M, Peak:11.61M | Scene, ViewLayer | Updating Images | Loading water_normal.png
+Fra:1 Mem:68.38M (Peak 69.94M) | Time:00:00.10 | Mem:12.61M, Peak:12.61M | Scene, ViewLayer | Updating Images | Loading soil_orm.png
+Fra:1 Mem:69.38M (Peak 69.94M) | Time:00:00.10 | Mem:13.61M, Peak:13.61M | Scene, ViewLayer | Updating Images | Loading sand_normal.png
+Fra:1 Mem:70.38M (Peak 70.38M) | Time:00:00.11 | Mem:14.61M, Peak:14.61M | Scene, ViewLayer | Updating Images | Loading regolith_normal.png
+Fra:1 Mem:71.38M (Peak 71.38M) | Time:00:00.11 | Mem:15.61M, Peak:15.61M | Scene, ViewLayer | Updating Images | Loading grass_normal.png
+Fra:1 Mem:72.38M (Peak 72.38M) | Time:00:00.11 | Mem:16.61M, Peak:16.61M | Scene, ViewLayer | Updating Images | Loading soil_normal.png
+Fra:1 Mem:73.38M (Peak 73.38M) | Time:00:00.11 | Mem:17.61M, Peak:17.61M | Scene, ViewLayer | Updating Images | Loading basalt_albedo.png
+Fra:1 Mem:74.38M (Peak 74.38M) | Time:00:00.11 | Mem:18.61M, Peak:18.61M | Scene, ViewLayer | Updating Images | Loading lava_orm.png
+Fra:1 Mem:75.38M (Peak 75.38M) | Time:00:00.11 | Mem:19.61M, Peak:19.61M | Scene, ViewLayer | Updating Images | Loading basalt_orm.png
+Fra:1 Mem:76.38M (Peak 76.38M) | Time:00:00.12 | Mem:20.61M, Peak:20.61M | Scene, ViewLayer | Updating Images | Loading basalt_normal.png
+Fra:1 Mem:77.38M (Peak 77.38M) | Time:00:00.12 | Mem:21.61M, Peak:21.61M | Scene, ViewLayer | Updating Images | Loading regolith_orm.png
+Fra:1 Mem:78.38M (Peak 78.38M) | Time:00:00.12 | Mem:22.61M, Peak:22.61M | Scene, ViewLayer | Updating Images | Loading ice_albedo.png
+Fra:1 Mem:79.38M (Peak 79.38M) | Time:00:00.12 | Mem:23.61M, Peak:23.61M | Scene, ViewLayer | Updating Images | Loading concrete_albedo.png
+Fra:1 Mem:80.38M (Peak 80.38M) | Time:00:00.12 | Mem:24.61M, Peak:24.61M | Scene, ViewLayer | Updating Images | Loading water_orm.png
+Fra:1 Mem:81.38M (Peak 81.38M) | Time:00:00.13 | Mem:25.61M, Peak:25.61M | Scene, ViewLayer | Updating Images | Loading metal_albedo.png
+Fra:1 Mem:82.38M (Peak 82.38M) | Time:00:00.13 | Mem:26.61M, Peak:26.61M | Scene, ViewLayer | Updating Images | Loading lava_albedo.png
+Fra:1 Mem:83.38M (Peak 83.38M) | Time:00:00.13 | Mem:27.61M, Peak:27.61M | Scene, ViewLayer | Updating Images | Loading ice_orm.png
+Fra:1 Mem:84.38M (Peak 84.38M) | Time:00:00.13 | Mem:28.61M, Peak:28.61M | Scene, ViewLayer | Updating Images | Loading concrete_orm.png
+Fra:1 Mem:85.38M (Peak 85.38M) | Time:00:00.13 | Mem:29.61M, Peak:29.61M | Scene, ViewLayer | Updating Images | Loading water_albedo.png
+Fra:1 Mem:86.38M (Peak 86.38M) | Time:00:00.13 | Mem:30.61M, Peak:30.61M | Scene, ViewLayer | Updating Images | Loading regolith_albedo.png
+Fra:1 Mem:87.38M (Peak 87.38M) | Time:00:00.14 | Mem:31.61M, Peak:31.61M | Scene, ViewLayer | Updating Images | Loading metal_normal.png
+Fra:1 Mem:88.38M (Peak 88.38M) | Time:00:00.14 | Mem:32.61M, Peak:32.61M | Scene, ViewLayer | Updating Images | Loading metal_orm.png
+Fra:1 Mem:89.38M (Peak 89.38M) | Time:00:00.14 | Mem:33.61M, Peak:33.61M | Scene, ViewLayer | Updating Images | Loading ice_normal.png
+Fra:1 Mem:90.38M (Peak 90.38M) | Time:00:00.14 | Mem:34.61M, Peak:34.61M | Scene, ViewLayer | Updating Images | Loading concrete_normal.png
+Fra:1 Mem:91.38M (Peak 91.38M) | Time:00:00.15 | Mem:38.61M, Peak:38.61M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:91.38M (Peak 91.38M) | Time:00:00.15 | Mem:38.61M, Peak:38.61M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:91.38M (Peak 91.38M) | Time:00:00.15 | Mem:38.69M, Peak:38.69M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:91.38M (Peak 91.38M) | Time:00:00.15 | Mem:38.69M, Peak:38.69M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:92.69M (Peak 97.46M) | Time:00:00.18 | Mem:40.00M, Peak:40.00M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:92.69M (Peak 97.46M) | Time:00:00.18 | Mem:40.00M, Peak:40.00M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:92.69M (Peak 97.46M) | Time:00:00.18 | Mem:39.92M, Peak:40.00M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:92.69M (Peak 97.46M) | Time:00:00.18 | Mem:40.00M, Peak:40.00M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:92.69M (Peak 97.46M) | Time:00:00.18 | Mem:40.00M, Peak:40.00M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:92.70M (Peak 97.46M) | Time:00:00.18 | Mem:40.00M, Peak:40.00M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:113.81M (Peak 113.81M) | Time:00:00.62 | Remaining:00:10.06 | Mem:61.11M, Peak:61.11M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:123.18M (Peak 141.93M) | Time:00:09.65 | Mem:61.11M, Peak:61.11M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:123.18M (Peak 141.93M) | Time:00:09.65 | Mem:61.11M, Peak:61.11M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/167d730eb638/pulsarark/engineering/cycle024/validation/cycle024/blender-worlds-reviewed/lunar_crater.png'
+Time: 00:09.83 (Saving: 00:00.17)
+
+PULSAR_BLENDER_FRAME {"name": "lunar_crater", "file": "lunar_crater.png", "seconds": 10.139, "ground_quads": 16384, "instanced_props": 451, "public_entities": 8, "width": 960, "height": 640, "sha256": "586cf8fa704265b900e36eb127ed955ecc7c63bb7206145e83c32f6fdfbb15df"}
+Fra:1 Mem:47.73M (Peak 47.73M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Merged public terrain
+Fra:1 Mem:48.11M (Peak 48.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Infrastructure road markings
+Fra:1 Mem:48.12M (Peak 48.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tree_conifer.001
+Fra:1 Mem:48.12M (Peak 48.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance
+Fra:1 Mem:48.32M (Peak 48.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | shrub.001
+Fra:1 Mem:49.16M (Peak 49.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | boulder.001
+Fra:1 Mem:49.60M (Peak 49.60M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance.001
+Fra:1 Mem:49.86M (Peak 49.86M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_hq.001
+Fra:1 Mem:50.76M (Peak 50.76M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_generator.001
+Fra:1 Mem:50.83M (Peak 50.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_refinery.001
+Fra:1 Mem:50.94M (Peak 50.94M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_factory.001
+Fra:1 Mem:52.18M (Peak 52.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background.001
+Fra:1 Mem:52.16M (Peak 52.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background
+Fra:1 Mem:52.17M (Peak 52.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_warden.001
+Fra:1 Mem:51.92M (Peak 52.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_scout.001
+Fra:1 Mem:51.81M (Peak 52.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_harvester.001
+Fra:1 Mem:52.19M (Peak 52.19M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_rover.001
+Fra:1 Mem:54.86M (Peak 55.61M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:49.59M (Peak 55.61M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:49.59M (Peak 55.61M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:49.59M (Peak 55.61M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:49.59M (Peak 55.61M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:49.71M (Peak 55.61M) | Time:00:00.05 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:49.71M (Peak 55.61M) | Time:00:00.05 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:49.71M (Peak 55.61M) | Time:00:00.05 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:49.71M (Peak 55.61M) | Time:00:00.05 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:49.71M (Peak 55.61M) | Time:00:00.05 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:49.71M (Peak 55.61M) | Time:00:00.05 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:49.72M (Peak 55.61M) | Time:00:00.05 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:49.72M (Peak 55.61M) | Time:00:00.05 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:49.72M (Peak 55.61M) | Time:00:00.05 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:49.72M (Peak 55.61M) | Time:00:00.05 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:50.45M (Peak 55.61M) | Time:00:00.06 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:53.20M (Peak 55.61M) | Time:00:00.06 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:53.20M (Peak 55.61M) | Time:00:00.06 | Mem:2.79M, Peak:2.79M | Scene, ViewLayer | Updating Geometry BVH tree_broadleaf 1/4 | Building BVH
+Fra:1 Mem:53.20M (Peak 55.61M) | Time:00:00.06 | Mem:2.79M, Peak:2.79M | Scene, ViewLayer | Updating Geometry BVH shrub 3/4 | Building BVH
+Fra:1 Mem:53.20M (Peak 55.61M) | Time:00:00.06 | Mem:2.79M, Peak:2.79M | Scene, ViewLayer | Updating Geometry BVH boulder 4/4 | Building BVH
+Fra:1 Mem:53.20M (Peak 55.61M) | Time:00:00.06 | Mem:2.81M, Peak:2.81M | Scene, ViewLayer | Updating Geometry BVH boulder 4/4 | Building BVH 0%
+Fra:1 Mem:53.20M (Peak 55.61M) | Time:00:00.06 | Mem:2.83M, Peak:2.84M | Scene, ViewLayer | Updating Geometry BVH boulder 4/4 | Building BVH
+Fra:1 Mem:53.20M (Peak 55.61M) | Time:00:00.06 | Mem:2.84M, Peak:2.85M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:53.20M (Peak 55.61M) | Time:00:00.06 | Mem:2.84M, Peak:2.85M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:53.20M (Peak 55.61M) | Time:00:00.07 | Mem:5.87M, Peak:7.32M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:53.20M (Peak 55.61M) | Time:00:00.08 | Mem:5.87M, Peak:7.32M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:55.64M (Peak 55.64M) | Time:00:00.08 | Mem:5.87M, Peak:7.32M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:55.64M (Peak 55.64M) | Time:00:00.08 | Mem:8.31M, Peak:8.31M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:55.64M (Peak 55.64M) | Time:00:00.08 | Mem:8.31M, Peak:8.31M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:55.64M (Peak 55.64M) | Time:00:00.08 | Mem:8.31M, Peak:8.31M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:55.64M (Peak 55.64M) | Time:00:00.08 | Mem:8.31M, Peak:8.31M | Scene, ViewLayer | Updating Images | Loading lava_normal.png
+Fra:1 Mem:56.64M (Peak 56.64M) | Time:00:00.08 | Mem:8.31M, Peak:8.31M | Scene, ViewLayer | Updating Images | Loading soil_albedo.png
+Fra:1 Mem:56.64M (Peak 56.64M) | Time:00:00.08 | Mem:8.31M, Peak:8.31M | Scene, ViewLayer | Updating Images | Loading grass_albedo.png
+Fra:1 Mem:59.65M (Peak 59.65M) | Time:00:00.09 | Mem:9.31M, Peak:9.31M | Scene, ViewLayer | Updating Images | Loading sand_orm.png
+Fra:1 Mem:60.65M (Peak 60.65M) | Time:00:00.09 | Mem:10.31M, Peak:10.31M | Scene, ViewLayer | Updating Images | Loading soil_orm.png
+Fra:1 Mem:61.65M (Peak 61.65M) | Time:00:00.09 | Mem:11.31M, Peak:11.31M | Scene, ViewLayer | Updating Images | Loading grass_orm.png
+Fra:1 Mem:62.65M (Peak 62.65M) | Time:00:00.09 | Mem:12.31M, Peak:12.31M | Scene, ViewLayer | Updating Images | Loading sand_normal.png
+Fra:1 Mem:63.65M (Peak 63.65M) | Time:00:00.10 | Mem:13.31M, Peak:13.31M | Scene, ViewLayer | Updating Images | Loading soil_normal.png
+Fra:1 Mem:64.65M (Peak 64.65M) | Time:00:00.10 | Mem:14.31M, Peak:14.31M | Scene, ViewLayer | Updating Images | Loading grass_normal.png
+Fra:1 Mem:65.65M (Peak 65.65M) | Time:00:00.10 | Mem:15.31M, Peak:15.31M | Scene, ViewLayer | Updating Images | Loading basalt_albedo.png
+Fra:1 Mem:66.65M (Peak 66.65M) | Time:00:00.11 | Mem:16.31M, Peak:16.31M | Scene, ViewLayer | Updating Images | Loading basalt_orm.png
+Fra:1 Mem:67.65M (Peak 67.65M) | Time:00:00.11 | Mem:17.31M, Peak:17.31M | Scene, ViewLayer | Updating Images | Loading concrete_albedo.png
+Fra:1 Mem:68.65M (Peak 68.65M) | Time:00:00.11 | Mem:18.31M, Peak:18.31M | Scene, ViewLayer | Updating Images | Loading basalt_normal.png
+Fra:1 Mem:69.65M (Peak 69.65M) | Time:00:00.11 | Mem:19.31M, Peak:19.31M | Scene, ViewLayer | Updating Images | Loading regolith_albedo.png
+Fra:1 Mem:70.65M (Peak 70.65M) | Time:00:00.12 | Mem:20.31M, Peak:20.31M | Scene, ViewLayer | Updating Images | Loading metal_albedo.png
+Fra:1 Mem:71.65M (Peak 71.65M) | Time:00:00.12 | Mem:21.31M, Peak:21.31M | Scene, ViewLayer | Updating Images | Loading ice_albedo.png
+Fra:1 Mem:72.65M (Peak 72.65M) | Time:00:00.13 | Mem:22.31M, Peak:22.31M | Scene, ViewLayer | Updating Images | Loading concrete_orm.png
+Fra:1 Mem:73.65M (Peak 73.65M) | Time:00:00.13 | Mem:23.31M, Peak:23.31M | Scene, ViewLayer | Updating Images | Loading metal_orm.png
+Fra:1 Mem:74.65M (Peak 74.65M) | Time:00:00.13 | Mem:24.31M, Peak:24.31M | Scene, ViewLayer | Updating Images | Loading metal_normal.png
+Fra:1 Mem:75.65M (Peak 75.65M) | Time:00:00.14 | Mem:26.31M, Peak:26.31M | Scene, ViewLayer | Updating Images | Loading concrete_normal.png
+Fra:1 Mem:76.65M (Peak 76.65M) | Time:00:00.14 | Mem:26.31M, Peak:26.31M | Scene, ViewLayer | Updating Images | Loading ice_orm.png
+Fra:1 Mem:77.65M (Peak 77.65M) | Time:00:00.14 | Mem:27.31M, Peak:27.31M | Scene, ViewLayer | Updating Images | Loading lava_orm.png
+Fra:1 Mem:78.65M (Peak 78.65M) | Time:00:00.14 | Mem:28.31M, Peak:28.31M | Scene, ViewLayer | Updating Images | Loading regolith_orm.png
+Fra:1 Mem:79.65M (Peak 79.65M) | Time:00:00.14 | Mem:29.31M, Peak:29.31M | Scene, ViewLayer | Updating Images | Loading water_albedo.png
+Fra:1 Mem:80.65M (Peak 80.65M) | Time:00:00.15 | Mem:30.31M, Peak:30.31M | Scene, ViewLayer | Updating Images | Loading ice_normal.png
+Fra:1 Mem:81.65M (Peak 81.65M) | Time:00:00.15 | Mem:31.31M, Peak:31.31M | Scene, ViewLayer | Updating Images | Loading regolith_normal.png
+Fra:1 Mem:82.65M (Peak 82.65M) | Time:00:00.15 | Mem:32.31M, Peak:32.31M | Scene, ViewLayer | Updating Images | Loading water_orm.png
+Fra:1 Mem:83.65M (Peak 83.65M) | Time:00:00.16 | Mem:33.31M, Peak:33.31M | Scene, ViewLayer | Updating Images | Loading water_normal.png
+Fra:1 Mem:84.65M (Peak 84.65M) | Time:00:00.16 | Mem:34.31M, Peak:34.31M | Scene, ViewLayer | Updating Images | Loading lava_albedo.png
+Fra:1 Mem:85.65M (Peak 85.65M) | Time:00:00.17 | Mem:38.31M, Peak:38.31M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:85.65M (Peak 85.65M) | Time:00:00.17 | Mem:38.31M, Peak:38.31M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:85.65M (Peak 85.65M) | Time:00:00.17 | Mem:38.39M, Peak:38.39M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:85.65M (Peak 85.65M) | Time:00:00.17 | Mem:38.39M, Peak:38.39M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:86.96M (Peak 91.74M) | Time:00:00.22 | Mem:39.71M, Peak:39.71M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:86.96M (Peak 91.74M) | Time:00:00.22 | Mem:39.71M, Peak:39.71M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:86.96M (Peak 91.74M) | Time:00:00.22 | Mem:39.62M, Peak:39.71M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:86.96M (Peak 91.74M) | Time:00:00.22 | Mem:39.71M, Peak:39.71M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:86.96M (Peak 91.74M) | Time:00:00.22 | Mem:39.71M, Peak:39.71M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:86.97M (Peak 91.74M) | Time:00:00.22 | Mem:39.71M, Peak:39.71M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:108.07M (Peak 108.07M) | Time:00:00.78 | Remaining:00:12.83 | Mem:60.81M, Peak:60.81M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:117.45M (Peak 136.20M) | Time:00:08.82 | Mem:60.81M, Peak:60.81M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:117.45M (Peak 136.20M) | Time:00:08.82 | Mem:60.81M, Peak:60.81M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/167d730eb638/pulsarark/engineering/cycle024/validation/cycle024/blender-worlds-reviewed/earthlike_base_detail.png'
+Time: 00:08.93 (Saving: 00:00.10)
+
+PULSAR_BLENDER_FRAME {"name": "earthlike_base_detail", "file": "earthlike_base_detail.png", "seconds": 9.365, "ground_quads": 16384, "instanced_props": 16, "public_entities": 8, "width": 960, "height": 640, "sha256": "9d424d0a4599be06b5640f909fd8dfd8e1ad3d5263e4644dd3fe50ff16537ab0"}
+Fra:1 Mem:53.29M (Peak 53.29M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Merged public terrain
+Fra:1 Mem:53.30M (Peak 53.30M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | habitat.001
+Fra:1 Mem:53.68M (Peak 53.68M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ruin.001
+Fra:1 Mem:53.84M (Peak 53.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | container.001
+Fra:1 Mem:54.67M (Peak 54.67M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | boulder.001
+Fra:1 Mem:54.74M (Peak 54.74M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance
+Fra:1 Mem:55.09M (Peak 55.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | shrub.001
+Fra:1 Mem:55.16M (Peak 55.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tree_broadleaf.001
+Fra:1 Mem:55.47M (Peak 55.47M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | tree_conifer.001
+Fra:1 Mem:55.47M (Peak 55.47M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance.001
+Fra:1 Mem:55.72M (Peak 55.72M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background
+Fra:1 Mem:55.72M (Peak 55.72M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background.001
+Fra:1 Mem:59.32M (Peak 60.07M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:52.70M (Peak 60.07M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:52.70M (Peak 60.07M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:52.70M (Peak 60.07M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:52.70M (Peak 60.07M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:52.80M (Peak 60.07M) | Time:00:00.04 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:52.80M (Peak 60.07M) | Time:00:00.04 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:52.80M (Peak 60.07M) | Time:00:00.04 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:52.80M (Peak 60.07M) | Time:00:00.04 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:52.80M (Peak 60.07M) | Time:00:00.04 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:52.80M (Peak 60.07M) | Time:00:00.04 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:52.84M (Peak 60.07M) | Time:00:00.04 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:52.84M (Peak 60.07M) | Time:00:00.04 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:52.84M (Peak 60.07M) | Time:00:00.04 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:52.84M (Peak 60.07M) | Time:00:00.04 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:53.46M (Peak 60.07M) | Time:00:00.04 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:55.96M (Peak 60.07M) | Time:00:00.04 | Mem:0.06M, Peak:0.06M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:55.94M (Peak 60.07M) | Time:00:00.04 | Mem:2.54M, Peak:2.54M | Scene, ViewLayer | Updating Geometry BVH tree_conifer 5/5 | Building BVH
+Fra:1 Mem:55.94M (Peak 60.07M) | Time:00:00.04 | Mem:2.54M, Peak:2.54M | Scene, ViewLayer | Updating Geometry BVH habitat 1/5 | Building BVH
+Fra:1 Mem:55.94M (Peak 60.07M) | Time:00:00.04 | Mem:2.54M, Peak:2.54M | Scene, ViewLayer | Updating Geometry BVH boulder 2/5 | Building BVH
+Fra:1 Mem:55.94M (Peak 60.07M) | Time:00:00.04 | Mem:2.54M, Peak:2.54M | Scene, ViewLayer | Updating Geometry BVH shrub 3/5 | Building BVH
+Fra:1 Mem:55.94M (Peak 60.07M) | Time:00:00.04 | Mem:2.55M, Peak:2.55M | Scene, ViewLayer | Updating Geometry BVH shrub 3/5 | Building BVH 0%
+Fra:1 Mem:55.94M (Peak 60.07M) | Time:00:00.04 | Mem:2.55M, Peak:2.55M | Scene, ViewLayer | Updating Geometry BVH shrub 3/5 | Building BVH
+Fra:1 Mem:55.94M (Peak 60.07M) | Time:00:00.04 | Mem:2.57M, Peak:2.57M | Scene, ViewLayer | Updating Geometry BVH tree_broadleaf 4/5 | Building BVH
+Fra:1 Mem:55.94M (Peak 60.07M) | Time:00:00.04 | Mem:2.60M, Peak:2.61M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:55.94M (Peak 60.07M) | Time:00:00.04 | Mem:2.60M, Peak:2.61M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:55.94M (Peak 60.07M) | Time:00:00.04 | Mem:5.08M, Peak:6.31M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:55.94M (Peak 60.07M) | Time:00:00.04 | Mem:5.08M, Peak:6.31M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:57.55M (Peak 60.07M) | Time:00:00.04 | Mem:5.08M, Peak:6.31M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:57.55M (Peak 60.07M) | Time:00:00.04 | Mem:6.69M, Peak:6.69M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:57.55M (Peak 60.07M) | Time:00:00.04 | Mem:6.69M, Peak:6.69M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:57.55M (Peak 60.07M) | Time:00:00.04 | Mem:6.69M, Peak:6.69M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:57.55M (Peak 60.07M) | Time:00:00.04 | Mem:6.69M, Peak:6.69M | Scene, ViewLayer | Updating Images | Loading grass_albedo.png
+Fra:1 Mem:58.55M (Peak 60.07M) | Time:00:00.04 | Mem:6.69M, Peak:6.69M | Scene, ViewLayer | Updating Images | Loading sand_albedo.png
+Fra:1 Mem:61.56M (Peak 61.56M) | Time:00:00.05 | Mem:7.69M, Peak:7.69M | Scene, ViewLayer | Updating Images | Loading regolith_albedo.png
+Fra:1 Mem:62.56M (Peak 62.56M) | Time:00:00.05 | Mem:8.69M, Peak:8.69M | Scene, ViewLayer | Updating Images | Loading soil_orm.png
+Fra:1 Mem:63.56M (Peak 63.56M) | Time:00:00.05 | Mem:9.69M, Peak:9.69M | Scene, ViewLayer | Updating Images | Loading sand_orm.png
+Fra:1 Mem:64.56M (Peak 64.56M) | Time:00:00.05 | Mem:10.69M, Peak:10.69M | Scene, ViewLayer | Updating Images | Loading basalt_orm.png
+Fra:1 Mem:65.56M (Peak 65.56M) | Time:00:00.06 | Mem:11.69M, Peak:11.69M | Scene, ViewLayer | Updating Images | Loading soil_normal.png
+Fra:1 Mem:66.56M (Peak 66.56M) | Time:00:00.06 | Mem:12.69M, Peak:12.69M | Scene, ViewLayer | Updating Images | Loading grass_orm.png
+Fra:1 Mem:67.56M (Peak 67.56M) | Time:00:00.06 | Mem:13.69M, Peak:13.69M | Scene, ViewLayer | Updating Images | Loading sand_normal.png
+Fra:1 Mem:68.56M (Peak 68.56M) | Time:00:00.06 | Mem:14.69M, Peak:14.69M | Scene, ViewLayer | Updating Images | Loading water_normal.png
+Fra:1 Mem:69.56M (Peak 69.56M) | Time:00:00.07 | Mem:15.69M, Peak:15.69M | Scene, ViewLayer | Updating Images | Loading grass_normal.png
+Fra:1 Mem:70.56M (Peak 70.56M) | Time:00:00.07 | Mem:16.69M, Peak:16.69M | Scene, ViewLayer | Updating Images | Loading basalt_albedo.png
+Fra:1 Mem:71.56M (Peak 71.56M) | Time:00:00.07 | Mem:17.69M, Peak:17.69M | Scene, ViewLayer | Updating Images | Loading ice_albedo.png
+Fra:1 Mem:72.56M (Peak 72.56M) | Time:00:00.07 | Mem:18.69M, Peak:18.69M | Scene, ViewLayer | Updating Images | Loading water_orm.png
+Fra:1 Mem:73.56M (Peak 73.56M) | Time:00:00.07 | Mem:19.69M, Peak:19.69M | Scene, ViewLayer | Updating Images | Loading regolith_orm.png
+Fra:1 Mem:74.56M (Peak 74.56M) | Time:00:00.07 | Mem:20.69M, Peak:20.69M | Scene, ViewLayer | Updating Images | Loading ice_orm.png
+Fra:1 Mem:75.56M (Peak 75.56M) | Time:00:00.07 | Mem:21.69M, Peak:21.69M | Scene, ViewLayer | Updating Images | Loading concrete_albedo.png
+Fra:1 Mem:76.56M (Peak 76.56M) | Time:00:00.08 | Mem:22.69M, Peak:22.69M | Scene, ViewLayer | Updating Images | Loading lava_normal.png
+Fra:1 Mem:77.56M (Peak 77.56M) | Time:00:00.08 | Mem:23.69M, Peak:23.69M | Scene, ViewLayer | Updating Images | Loading ice_normal.png
+Fra:1 Mem:78.56M (Peak 78.56M) | Time:00:00.08 | Mem:24.69M, Peak:24.69M | Scene, ViewLayer | Updating Images | Loading regolith_normal.png
+Fra:1 Mem:79.56M (Peak 79.56M) | Time:00:00.08 | Mem:25.69M, Peak:25.69M | Scene, ViewLayer | Updating Images | Loading concrete_orm.png
+Fra:1 Mem:80.56M (Peak 80.56M) | Time:00:00.08 | Mem:26.69M, Peak:26.69M | Scene, ViewLayer | Updating Images | Loading concrete_normal.png
+Fra:1 Mem:81.56M (Peak 81.56M) | Time:00:00.09 | Mem:27.69M, Peak:27.69M | Scene, ViewLayer | Updating Images | Loading metal_normal.png
+Fra:1 Mem:82.56M (Peak 82.56M) | Time:00:00.09 | Mem:28.69M, Peak:28.69M | Scene, ViewLayer | Updating Images | Loading lava_albedo.png
+Fra:1 Mem:83.56M (Peak 83.56M) | Time:00:00.09 | Mem:29.69M, Peak:29.69M | Scene, ViewLayer | Updating Images | Loading metal_albedo.png
+Fra:1 Mem:84.56M (Peak 84.56M) | Time:00:00.09 | Mem:30.69M, Peak:30.69M | Scene, ViewLayer | Updating Images | Loading metal_orm.png
+Fra:1 Mem:85.56M (Peak 85.56M) | Time:00:00.09 | Mem:31.69M, Peak:31.69M | Scene, ViewLayer | Updating Images | Loading water_albedo.png
+Fra:1 Mem:86.56M (Peak 86.56M) | Time:00:00.10 | Mem:32.69M, Peak:32.69M | Scene, ViewLayer | Updating Images | Loading lava_orm.png
+Fra:1 Mem:87.56M (Peak 87.56M) | Time:00:00.10 | Mem:36.69M, Peak:36.69M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:87.56M (Peak 87.56M) | Time:00:00.10 | Mem:36.69M, Peak:36.69M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:87.56M (Peak 87.56M) | Time:00:00.10 | Mem:36.77M, Peak:36.77M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:87.56M (Peak 87.56M) | Time:00:00.10 | Mem:36.77M, Peak:36.77M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:89.00M (Peak 93.86M) | Time:00:00.13 | Mem:38.21M, Peak:38.21M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:89.00M (Peak 93.86M) | Time:00:00.13 | Mem:38.21M, Peak:38.21M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:89.01M (Peak 93.86M) | Time:00:00.13 | Mem:38.13M, Peak:38.21M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:89.01M (Peak 93.86M) | Time:00:00.13 | Mem:38.22M, Peak:38.22M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:89.01M (Peak 93.86M) | Time:00:00.13 | Mem:38.22M, Peak:38.22M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:89.01M (Peak 93.86M) | Time:00:00.13 | Mem:38.22M, Peak:38.22M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:110.12M (Peak 110.12M) | Time:00:00.55 | Remaining:00:09.49 | Mem:59.32M, Peak:59.32M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:119.49M (Peak 138.25M) | Time:00:10.60 | Mem:59.32M, Peak:59.32M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:119.49M (Peak 138.25M) | Time:00:10.60 | Mem:59.32M, Peak:59.32M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/167d730eb638/pulsarark/engineering/cycle024/validation/cycle024/blender-worlds-reviewed/earthlike_infrastructure_detail.png'
+Time: 00:10.74 (Saving: 00:00.12)
+
+PULSAR_BLENDER_FRAME {"name": "earthlike_infrastructure_detail", "file": "earthlike_infrastructure_detail.png", "seconds": 10.981, "ground_quads": 16384, "instanced_props": 155, "public_entities": 0, "width": 960, "height": 640, "sha256": "065a13eb1de91bebd8db77f3a4259ccdbb1dab1dea9b785dbb0b148325f90d3e"}
+Fra:1 Mem:57.93M (Peak 57.93M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text
+Fra:1 Mem:58.11M (Peak 58.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.001
+Fra:1 Mem:58.39M (Peak 58.39M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.002
+Fra:1 Mem:58.65M (Peak 58.65M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.003
+Fra:1 Mem:58.90M (Peak 58.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.004
+Fra:1 Mem:59.12M (Peak 59.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.005
+Fra:1 Mem:59.34M (Peak 59.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.006
+Fra:1 Mem:59.49M (Peak 59.49M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.007
+Fra:1 Mem:59.73M (Peak 59.73M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Merged public terrain
+Fra:1 Mem:59.83M (Peak 59.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_generator.001
+Fra:1 Mem:60.12M (Peak 60.12M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance
+Fra:1 Mem:61.71M (Peak 61.71M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance.001
+Fra:1 Mem:62.70M (Peak 62.70M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background.001
+Fra:1 Mem:62.70M (Peak 62.70M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background
+Fra:1 Mem:62.70M (Peak 62.70M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_warden.001
+Fra:1 Mem:63.07M (Peak 63.07M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_refinery.001
+Fra:1 Mem:63.10M (Peak 63.10M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_harvester.001
+Fra:1 Mem:62.99M (Peak 63.10M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_rover.001
+Fra:1 Mem:63.28M (Peak 63.28M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_factory.001
+Fra:1 Mem:63.58M (Peak 63.58M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | ark_scout.001
+Fra:1 Mem:62.98M (Peak 63.58M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:54.06M (Peak 63.58M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:54.07M (Peak 63.58M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:54.07M (Peak 63.58M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:54.07M (Peak 63.58M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:54.18M (Peak 63.58M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:54.18M (Peak 63.58M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:54.18M (Peak 63.58M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:54.18M (Peak 63.58M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:54.18M (Peak 63.58M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:54.18M (Peak 63.58M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:54.19M (Peak 63.58M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:54.19M (Peak 63.58M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:54.19M (Peak 63.58M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:54.19M (Peak 63.58M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:54.78M (Peak 63.58M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:55.86M (Peak 63.58M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:55.85M (Peak 63.58M) | Time:00:00.04 | Mem:1.12M, Peak:1.12M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:55.85M (Peak 63.58M) | Time:00:00.04 | Mem:1.12M, Peak:1.12M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:55.85M (Peak 63.58M) | Time:00:00.04 | Mem:2.30M, Peak:2.30M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:55.85M (Peak 63.58M) | Time:00:00.04 | Mem:3.59M, Peak:4.77M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:55.85M (Peak 63.58M) | Time:00:00.04 | Mem:3.59M, Peak:4.77M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:58.17M (Peak 63.58M) | Time:00:00.04 | Mem:3.59M, Peak:4.77M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:58.17M (Peak 63.58M) | Time:00:00.04 | Mem:5.91M, Peak:5.91M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:58.17M (Peak 63.58M) | Time:00:00.04 | Mem:5.91M, Peak:5.91M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:58.17M (Peak 63.58M) | Time:00:00.04 | Mem:5.91M, Peak:5.91M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:58.17M (Peak 63.58M) | Time:00:00.04 | Mem:5.91M, Peak:5.91M | Scene, ViewLayer | Updating Images | Loading grass_albedo.png
+Fra:1 Mem:59.17M (Peak 63.58M) | Time:00:00.04 | Mem:5.91M, Peak:5.91M | Scene, ViewLayer | Updating Images | Loading metal_normal.png
+Fra:1 Mem:62.18M (Peak 63.58M) | Time:00:00.05 | Mem:6.91M, Peak:6.91M | Scene, ViewLayer | Updating Images | Loading regolith_albedo.png
+Fra:1 Mem:63.18M (Peak 63.58M) | Time:00:00.05 | Mem:7.91M, Peak:7.91M | Scene, ViewLayer | Updating Images | Loading soil_orm.png
+Fra:1 Mem:64.18M (Peak 64.18M) | Time:00:00.05 | Mem:8.91M, Peak:8.91M | Scene, ViewLayer | Updating Images | Loading sand_orm.png
+Fra:1 Mem:65.18M (Peak 65.18M) | Time:00:00.05 | Mem:9.91M, Peak:9.91M | Scene, ViewLayer | Updating Images | Loading metal_orm.png
+Fra:1 Mem:66.18M (Peak 66.18M) | Time:00:00.06 | Mem:10.91M, Peak:10.91M | Scene, ViewLayer | Updating Images | Loading grass_orm.png
+Fra:1 Mem:67.18M (Peak 67.18M) | Time:00:00.06 | Mem:11.91M, Peak:11.91M | Scene, ViewLayer | Updating Images | Loading soil_normal.png
+Fra:1 Mem:68.18M (Peak 68.18M) | Time:00:00.06 | Mem:12.91M, Peak:12.91M | Scene, ViewLayer | Updating Images | Loading sand_normal.png
+Fra:1 Mem:69.18M (Peak 69.18M) | Time:00:00.06 | Mem:13.91M, Peak:13.91M | Scene, ViewLayer | Updating Images | Loading water_normal.png
+Fra:1 Mem:70.18M (Peak 70.18M) | Time:00:00.06 | Mem:14.91M, Peak:14.91M | Scene, ViewLayer | Updating Images | Loading grass_normal.png
+Fra:1 Mem:71.18M (Peak 71.18M) | Time:00:00.07 | Mem:15.91M, Peak:15.91M | Scene, ViewLayer | Updating Images | Loading metal_albedo.png
+Fra:1 Mem:72.18M (Peak 72.18M) | Time:00:00.07 | Mem:16.91M, Peak:16.91M | Scene, ViewLayer | Updating Images | Loading basalt_albedo.png
+Fra:1 Mem:73.18M (Peak 73.18M) | Time:00:00.07 | Mem:17.91M, Peak:17.91M | Scene, ViewLayer | Updating Images | Loading ice_albedo.png
+Fra:1 Mem:74.18M (Peak 74.18M) | Time:00:00.07 | Mem:18.91M, Peak:18.91M | Scene, ViewLayer | Updating Images | Loading regolith_orm.png
+Fra:1 Mem:75.18M (Peak 75.18M) | Time:00:00.08 | Mem:19.91M, Peak:19.91M | Scene, ViewLayer | Updating Images | Loading water_orm.png
+Fra:1 Mem:76.18M (Peak 76.18M) | Time:00:00.08 | Mem:20.91M, Peak:20.91M | Scene, ViewLayer | Updating Images | Loading regolith_normal.png
+Fra:1 Mem:77.18M (Peak 77.18M) | Time:00:00.08 | Mem:21.91M, Peak:21.91M | Scene, ViewLayer | Updating Images | Loading concrete_albedo.png
+Fra:1 Mem:78.18M (Peak 78.18M) | Time:00:00.08 | Mem:22.91M, Peak:22.91M | Scene, ViewLayer | Updating Images | Loading basalt_orm.png
+Fra:1 Mem:79.18M (Peak 79.18M) | Time:00:00.08 | Mem:23.91M, Peak:23.91M | Scene, ViewLayer | Updating Images | Loading water_albedo.png
+Fra:1 Mem:80.18M (Peak 80.18M) | Time:00:00.09 | Mem:24.91M, Peak:24.91M | Scene, ViewLayer | Updating Images | Loading ice_orm.png
+Fra:1 Mem:81.18M (Peak 81.18M) | Time:00:00.09 | Mem:25.91M, Peak:25.91M | Scene, ViewLayer | Updating Images | Loading lava_albedo.png
+Fra:1 Mem:82.18M (Peak 82.18M) | Time:00:00.09 | Mem:26.91M, Peak:26.91M | Scene, ViewLayer | Updating Images | Loading lava_orm.png
+Fra:1 Mem:83.18M (Peak 83.18M) | Time:00:00.09 | Mem:27.91M, Peak:27.91M | Scene, ViewLayer | Updating Images | Loading basalt_normal.png
+Fra:1 Mem:84.18M (Peak 84.18M) | Time:00:00.09 | Mem:29.91M, Peak:29.91M | Scene, ViewLayer | Updating Images | Loading concrete_orm.png
+Fra:1 Mem:85.18M (Peak 85.18M) | Time:00:00.09 | Mem:29.91M, Peak:29.91M | Scene, ViewLayer | Updating Images | Loading lava_normal.png
+Fra:1 Mem:86.18M (Peak 86.18M) | Time:00:00.09 | Mem:30.91M, Peak:30.91M | Scene, ViewLayer | Updating Images | Loading ice_normal.png
+Fra:1 Mem:87.18M (Peak 87.18M) | Time:00:00.10 | Mem:31.91M, Peak:31.91M | Scene, ViewLayer | Updating Images | Loading concrete_normal.png
+Fra:1 Mem:88.18M (Peak 88.18M) | Time:00:00.11 | Mem:35.91M, Peak:35.91M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:88.18M (Peak 88.18M) | Time:00:00.11 | Mem:35.91M, Peak:35.91M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:88.18M (Peak 88.18M) | Time:00:00.11 | Mem:35.99M, Peak:35.99M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:88.19M (Peak 88.19M) | Time:00:00.11 | Mem:35.99M, Peak:35.99M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:89.49M (Peak 91.32M) | Time:00:00.16 | Mem:37.30M, Peak:37.30M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:89.49M (Peak 91.32M) | Time:00:00.16 | Mem:37.30M, Peak:37.30M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:89.50M (Peak 91.32M) | Time:00:00.16 | Mem:37.22M, Peak:37.30M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:89.50M (Peak 91.32M) | Time:00:00.16 | Mem:37.30M, Peak:37.30M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:89.50M (Peak 91.32M) | Time:00:00.16 | Mem:37.30M, Peak:37.30M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:89.50M (Peak 91.32M) | Time:00:00.16 | Mem:37.30M, Peak:37.30M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:110.60M (Peak 110.60M) | Time:00:00.50 | Remaining:00:07.95 | Mem:58.41M, Peak:58.41M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:119.98M (Peak 138.73M) | Time:00:08.05 | Mem:58.41M, Peak:58.41M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:119.98M (Peak 138.73M) | Time:00:08.05 | Mem:58.41M, Peak:58.41M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/167d730eb638/pulsarark/engineering/cycle024/validation/cycle024/blender-worlds-reviewed/faction_ark.png'
+Time: 00:08.18 (Saving: 00:00.12)
+
+PULSAR_BLENDER_FRAME {"name": "faction_ark", "file": "faction_ark.png", "seconds": 8.328, "ground_quads": 4096, "instanced_props": 0, "public_entities": 8, "width": 960, "height": 640, "sha256": "05c9a49e2cec86e78f1aea6b157d8d9bed7c453f8953148c2f7fcb5f9636c2e0"}
+17:13:12 | INFO: Data are loaded, start creating Blender stuff
+17:13:12 | INFO: Blender create Mesh node meridian_hq
+17:13:12 | INFO: glTF import finished in 0.01s
+17:13:12 | INFO: Data are loaded, start creating Blender stuff
+17:13:12 | INFO: Blender create Mesh node meridian_generator
+17:13:12 | INFO: glTF import finished in 0.01s
+17:13:12 | INFO: Data are loaded, start creating Blender stuff
+17:13:12 | INFO: Blender create Mesh node meridian_refinery
+17:13:12 | INFO: glTF import finished in 0.01s
+17:13:12 | INFO: Data are loaded, start creating Blender stuff
+17:13:12 | INFO: Blender create Mesh node meridian_factory
+17:13:12 | INFO: glTF import finished in 0.01s
+17:13:12 | INFO: Data are loaded, start creating Blender stuff
+17:13:12 | INFO: Blender create Mesh node meridian_scout
+17:13:12 | INFO: glTF import finished in 0.01s
+17:13:12 | INFO: Data are loaded, start creating Blender stuff
+17:13:12 | INFO: Blender create Mesh node meridian_rover
+17:13:12 | INFO: glTF import finished in 0.01s
+17:13:12 | INFO: Data are loaded, start creating Blender stuff
+17:13:12 | INFO: Blender create Mesh node meridian_harvester
+17:13:12 | INFO: glTF import finished in 0.01s
+17:13:12 | INFO: Data are loaded, start creating Blender stuff
+17:13:12 | INFO: Blender create Mesh node meridian_warden
+17:13:12 | INFO: glTF import finished in 0.01s
+Fra:1 Mem:60.72M (Peak 60.72M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text
+Fra:1 Mem:60.95M (Peak 60.95M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.001
+Fra:1 Mem:61.16M (Peak 61.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.002
+Fra:1 Mem:61.34M (Peak 61.34M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.003
+Fra:1 Mem:61.52M (Peak 61.52M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.004
+Fra:1 Mem:61.75M (Peak 61.75M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.005
+Fra:1 Mem:61.84M (Peak 61.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.006
+Fra:1 Mem:61.98M (Peak 61.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.007
+Fra:1 Mem:62.25M (Peak 62.25M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Merged public terrain
+Fra:1 Mem:62.25M (Peak 62.25M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | meridian_generator.001
+Fra:1 Mem:63.62M (Peak 63.62M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance
+Fra:1 Mem:63.65M (Peak 63.65M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance.001
+Fra:1 Mem:63.85M (Peak 63.85M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | meridian_refinery.001
+Fra:1 Mem:64.27M (Peak 64.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | meridian_factory.001
+Fra:1 Mem:64.92M (Peak 64.92M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background.001
+Fra:1 Mem:65.45M (Peak 65.45M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background
+Fra:1 Mem:65.45M (Peak 65.45M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | meridian_warden.001
+Fra:1 Mem:65.90M (Peak 65.90M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | meridian_scout.001
+Fra:1 Mem:66.03M (Peak 66.03M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | meridian_harvester.001
+Fra:1 Mem:66.17M (Peak 66.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | meridian_rover.001
+Fra:1 Mem:65.63M (Peak 66.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:57.32M (Peak 66.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:57.32M (Peak 66.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:57.32M (Peak 66.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:57.32M (Peak 66.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:57.43M (Peak 66.17M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:57.43M (Peak 66.17M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:57.43M (Peak 66.17M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:57.43M (Peak 66.17M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:57.43M (Peak 66.17M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:57.43M (Peak 66.17M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:57.44M (Peak 66.17M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:57.44M (Peak 66.17M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:57.44M (Peak 66.17M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:57.44M (Peak 66.17M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:57.99M (Peak 66.17M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:59.02M (Peak 66.17M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:59.02M (Peak 66.17M) | Time:00:00.03 | Mem:1.07M, Peak:1.07M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:59.02M (Peak 66.17M) | Time:00:00.03 | Mem:1.07M, Peak:1.07M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:59.02M (Peak 66.17M) | Time:00:00.03 | Mem:2.17M, Peak:2.17M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:59.02M (Peak 66.17M) | Time:00:00.04 | Mem:3.25M, Peak:4.35M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:59.02M (Peak 66.17M) | Time:00:00.04 | Mem:3.25M, Peak:4.35M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:61.17M (Peak 66.17M) | Time:00:00.04 | Mem:3.25M, Peak:4.35M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:61.17M (Peak 66.17M) | Time:00:00.04 | Mem:5.40M, Peak:5.40M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:61.17M (Peak 66.17M) | Time:00:00.04 | Mem:5.40M, Peak:5.40M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:61.17M (Peak 66.17M) | Time:00:00.04 | Mem:5.40M, Peak:5.40M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:61.17M (Peak 66.17M) | Time:00:00.04 | Mem:5.40M, Peak:5.40M | Scene, ViewLayer | Updating Images | Loading regolith_normal.png
+Fra:1 Mem:62.17M (Peak 66.17M) | Time:00:00.04 | Mem:5.40M, Peak:5.40M | Scene, ViewLayer | Updating Images | Loading grass_albedo.png
+Fra:1 Mem:65.18M (Peak 66.17M) | Time:00:00.05 | Mem:6.40M, Peak:6.40M | Scene, ViewLayer | Updating Images | Loading regolith_albedo.png
+Fra:1 Mem:66.18M (Peak 66.18M) | Time:00:00.05 | Mem:8.40M, Peak:8.40M | Scene, ViewLayer | Updating Images | Loading grass_orm.png
+Fra:1 Mem:68.18M (Peak 68.18M) | Time:00:00.05 | Mem:9.40M, Peak:9.40M | Scene, ViewLayer | Updating Images | Loading grass_normal.png
+Fra:1 Mem:69.18M (Peak 69.18M) | Time:00:00.05 | Mem:10.40M, Peak:10.40M | Scene, ViewLayer | Updating Images | Loading soil_orm.png
+Fra:1 Mem:70.18M (Peak 70.18M) | Time:00:00.05 | Mem:11.40M, Peak:11.40M | Scene, ViewLayer | Updating Images | Loading soil_normal.png
+Fra:1 Mem:71.18M (Peak 71.18M) | Time:00:00.06 | Mem:12.40M, Peak:12.40M | Scene, ViewLayer | Updating Images | Loading basalt_albedo.png
+Fra:1 Mem:72.18M (Peak 72.18M) | Time:00:00.06 | Mem:13.40M, Peak:13.40M | Scene, ViewLayer | Updating Images | Loading ice_albedo.png
+Fra:1 Mem:73.18M (Peak 73.18M) | Time:00:00.06 | Mem:14.40M, Peak:14.40M | Scene, ViewLayer | Updating Images | Loading sand_normal.png
+Fra:1 Mem:74.18M (Peak 74.18M) | Time:00:00.07 | Mem:15.40M, Peak:15.40M | Scene, ViewLayer | Updating Images | Loading basalt_orm.png
+Fra:1 Mem:75.18M (Peak 75.18M) | Time:00:00.07 | Mem:16.40M, Peak:16.40M | Scene, ViewLayer | Updating Images | Loading ice_orm.png
+Fra:1 Mem:76.18M (Peak 76.18M) | Time:00:00.07 | Mem:17.40M, Peak:17.40M | Scene, ViewLayer | Updating Images | Loading basalt_normal.png
+Fra:1 Mem:77.18M (Peak 77.18M) | Time:00:00.08 | Mem:18.40M, Peak:18.40M | Scene, ViewLayer | Updating Images | Loading regolith_orm.png
+Fra:1 Mem:78.18M (Peak 78.18M) | Time:00:00.08 | Mem:19.40M, Peak:19.40M | Scene, ViewLayer | Updating Images | Loading ice_normal.png
+Fra:1 Mem:79.18M (Peak 79.18M) | Time:00:00.08 | Mem:20.40M, Peak:20.40M | Scene, ViewLayer | Updating Images | Loading concrete_albedo.png
+Fra:1 Mem:80.18M (Peak 80.18M) | Time:00:00.08 | Mem:21.40M, Peak:21.40M | Scene, ViewLayer | Updating Images | Loading metal_albedo.png
+Fra:1 Mem:81.18M (Peak 81.18M) | Time:00:00.08 | Mem:22.40M, Peak:22.40M | Scene, ViewLayer | Updating Images | Loading water_albedo.png
+Fra:1 Mem:82.18M (Peak 82.18M) | Time:00:00.09 | Mem:23.40M, Peak:23.40M | Scene, ViewLayer | Updating Images | Loading metal_orm.png
+Fra:1 Mem:83.18M (Peak 83.18M) | Time:00:00.09 | Mem:24.40M, Peak:24.40M | Scene, ViewLayer | Updating Images | Loading concrete_orm.png
+Fra:1 Mem:84.18M (Peak 84.18M) | Time:00:00.09 | Mem:25.40M, Peak:25.40M | Scene, ViewLayer | Updating Images | Loading metal_normal.png
+Fra:1 Mem:85.18M (Peak 85.18M) | Time:00:00.09 | Mem:26.40M, Peak:26.40M | Scene, ViewLayer | Updating Images | Loading concrete_normal.png
+Fra:1 Mem:86.18M (Peak 86.18M) | Time:00:00.09 | Mem:27.40M, Peak:27.40M | Scene, ViewLayer | Updating Images | Loading lava_albedo.png
+Fra:1 Mem:87.18M (Peak 87.18M) | Time:00:00.10 | Mem:28.40M, Peak:28.40M | Scene, ViewLayer | Updating Images | Loading water_orm.png
+Fra:1 Mem:88.18M (Peak 88.18M) | Time:00:00.10 | Mem:29.40M, Peak:29.40M | Scene, ViewLayer | Updating Images | Loading lava_orm.png
+Fra:1 Mem:89.18M (Peak 89.18M) | Time:00:00.10 | Mem:30.40M, Peak:30.40M | Scene, ViewLayer | Updating Images | Loading water_normal.png
+Fra:1 Mem:90.18M (Peak 90.18M) | Time:00:00.11 | Mem:31.40M, Peak:31.40M | Scene, ViewLayer | Updating Images | Loading lava_normal.png
+Fra:1 Mem:91.18M (Peak 91.18M) | Time:00:00.15 | Mem:35.40M, Peak:35.40M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:91.18M (Peak 91.18M) | Time:00:00.15 | Mem:35.40M, Peak:35.40M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:91.18M (Peak 91.18M) | Time:00:00.15 | Mem:35.48M, Peak:35.48M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:91.18M (Peak 91.18M) | Time:00:00.15 | Mem:35.48M, Peak:35.48M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:92.51M (Peak 94.36M) | Time:00:00.22 | Mem:36.81M, Peak:36.81M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:92.51M (Peak 94.36M) | Time:00:00.22 | Mem:36.81M, Peak:36.81M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:92.51M (Peak 94.36M) | Time:00:00.22 | Mem:36.73M, Peak:36.81M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:92.51M (Peak 94.36M) | Time:00:00.22 | Mem:36.81M, Peak:36.81M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:92.51M (Peak 94.36M) | Time:00:00.22 | Mem:36.81M, Peak:36.81M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:92.51M (Peak 94.36M) | Time:00:00.22 | Mem:36.81M, Peak:36.81M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:113.62M (Peak 113.62M) | Time:00:00.77 | Remaining:00:12.59 | Mem:57.92M, Peak:57.92M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:123.00M (Peak 141.75M) | Time:00:09.07 | Mem:57.92M, Peak:57.92M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:123.00M (Peak 141.75M) | Time:00:09.07 | Mem:57.92M, Peak:57.92M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/167d730eb638/pulsarark/engineering/cycle024/validation/cycle024/blender-worlds-reviewed/faction_meridian.png'
+Time: 00:09.25 (Saving: 00:00.16)
+
+PULSAR_BLENDER_FRAME {"name": "faction_meridian", "file": "faction_meridian.png", "seconds": 9.482, "ground_quads": 4096, "instanced_props": 0, "public_entities": 8, "width": 960, "height": 640, "sha256": "8fa7c45b01d5c98f47c4d73fe76ab501859074c89fb951edcacd3dceb9fe1171"}
+17:13:22 | INFO: Data are loaded, start creating Blender stuff
+17:13:22 | INFO: Blender create Mesh node concord_hq
+17:13:22 | INFO: glTF import finished in 0.04s
+17:13:22 | INFO: Data are loaded, start creating Blender stuff
+17:13:22 | INFO: Blender create Mesh node concord_generator
+17:13:22 | INFO: glTF import finished in 0.01s
+17:13:22 | INFO: Data are loaded, start creating Blender stuff
+17:13:22 | INFO: Blender create Mesh node concord_refinery
+17:13:22 | INFO: glTF import finished in 0.02s
+17:13:22 | INFO: Data are loaded, start creating Blender stuff
+17:13:22 | INFO: Blender create Mesh node concord_factory
+17:13:22 | INFO: glTF import finished in 0.02s
+17:13:22 | INFO: Data are loaded, start creating Blender stuff
+17:13:22 | INFO: Blender create Mesh node concord_scout
+17:13:22 | INFO: glTF import finished in 0.01s
+17:13:22 | INFO: Data are loaded, start creating Blender stuff
+17:13:22 | INFO: Blender create Mesh node concord_rover
+17:13:22 | INFO: glTF import finished in 0.02s
+17:13:22 | INFO: Data are loaded, start creating Blender stuff
+17:13:22 | INFO: Blender create Mesh node concord_harvester
+17:13:22 | INFO: glTF import finished in 0.12s
+17:13:22 | INFO: Data are loaded, start creating Blender stuff
+17:13:22 | INFO: Blender create Mesh node concord_warden
+17:13:22 | INFO: glTF import finished in 0.02s
+Fra:1 Mem:66.17M (Peak 66.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text
+Fra:1 Mem:66.25M (Peak 66.25M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.001
+Fra:1 Mem:66.39M (Peak 66.39M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.002
+Fra:1 Mem:66.64M (Peak 66.64M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.003
+Fra:1 Mem:66.83M (Peak 66.83M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.004
+Fra:1 Mem:67.07M (Peak 67.07M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.005
+Fra:1 Mem:67.32M (Peak 67.32M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.006
+Fra:1 Mem:67.48M (Peak 67.48M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.007
+Fra:1 Mem:67.90M (Peak 67.90M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Merged public terrain
+Fra:1 Mem:67.90M (Peak 67.90M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | concord_hq.001
+Fra:1 Mem:68.00M (Peak 68.00M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | concord_generator.001
+Fra:1 Mem:68.44M (Peak 68.44M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance
+Fra:1 Mem:69.94M (Peak 70.66M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance.001
+Fra:1 Mem:70.09M (Peak 70.66M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background.001
+Fra:1 Mem:70.09M (Peak 70.66M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background
+Fra:1 Mem:70.09M (Peak 70.66M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | concord_warden.001
+Fra:1 Mem:70.19M (Peak 70.66M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | concord_refinery.001
+Fra:1 Mem:71.11M (Peak 71.11M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | concord_factory.001
+Fra:1 Mem:71.12M (Peak 71.12M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | concord_scout.001
+Fra:1 Mem:72.03M (Peak 72.03M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | concord_harvester.001
+Fra:1 Mem:72.00M (Peak 72.03M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | concord_rover.001
+Fra:1 Mem:71.84M (Peak 72.72M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:62.92M (Peak 72.72M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:62.92M (Peak 72.72M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:62.92M (Peak 72.72M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:62.92M (Peak 72.72M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:63.03M (Peak 72.72M) | Time:00:00.05 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:63.03M (Peak 72.72M) | Time:00:00.05 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:63.03M (Peak 72.72M) | Time:00:00.05 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:63.03M (Peak 72.72M) | Time:00:00.05 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:63.03M (Peak 72.72M) | Time:00:00.05 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:63.03M (Peak 72.72M) | Time:00:00.05 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:63.04M (Peak 72.72M) | Time:00:00.05 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:63.04M (Peak 72.72M) | Time:00:00.05 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:63.04M (Peak 72.72M) | Time:00:00.05 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:63.04M (Peak 72.72M) | Time:00:00.05 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:63.67M (Peak 72.72M) | Time:00:00.05 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:64.81M (Peak 72.72M) | Time:00:00.05 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:64.81M (Peak 72.72M) | Time:00:00.05 | Mem:1.18M, Peak:1.18M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:64.81M (Peak 72.72M) | Time:00:00.05 | Mem:1.18M, Peak:1.18M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:64.81M (Peak 72.72M) | Time:00:00.05 | Mem:2.43M, Peak:2.43M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:64.81M (Peak 72.72M) | Time:00:00.05 | Mem:3.80M, Peak:5.06M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:64.81M (Peak 72.72M) | Time:00:00.05 | Mem:3.80M, Peak:5.06M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:67.37M (Peak 72.72M) | Time:00:00.06 | Mem:3.80M, Peak:5.06M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:67.37M (Peak 72.72M) | Time:00:00.06 | Mem:6.37M, Peak:6.37M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:67.37M (Peak 72.72M) | Time:00:00.06 | Mem:6.37M, Peak:6.37M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:67.37M (Peak 72.72M) | Time:00:00.06 | Mem:6.37M, Peak:6.37M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:67.37M (Peak 72.72M) | Time:00:00.06 | Mem:6.37M, Peak:6.37M | Scene, ViewLayer | Updating Images | Loading grass_albedo.png
+Fra:1 Mem:68.37M (Peak 72.72M) | Time:00:00.06 | Mem:6.37M, Peak:6.37M | Scene, ViewLayer | Updating Images | Loading metal_normal.png
+Fra:1 Mem:70.37M (Peak 72.72M) | Time:00:00.06 | Mem:6.37M, Peak:6.37M | Scene, ViewLayer | Updating Images | Loading soil_albedo.png
+Fra:1 Mem:71.38M (Peak 72.72M) | Time:00:00.06 | Mem:7.37M, Peak:7.37M | Scene, ViewLayer | Updating Images | Loading water_normal.png
+Fra:1 Mem:72.38M (Peak 72.72M) | Time:00:00.07 | Mem:8.37M, Peak:8.37M | Scene, ViewLayer | Updating Images | Loading regolith_albedo.png
+Fra:1 Mem:73.38M (Peak 73.38M) | Time:00:00.07 | Mem:9.37M, Peak:9.37M | Scene, ViewLayer | Updating Images | Loading grass_orm.png
+Fra:1 Mem:74.38M (Peak 74.38M) | Time:00:00.07 | Mem:10.37M, Peak:10.37M | Scene, ViewLayer | Updating Images | Loading soil_orm.png
+Fra:1 Mem:75.38M (Peak 75.38M) | Time:00:00.07 | Mem:11.37M, Peak:11.37M | Scene, ViewLayer | Updating Images | Loading metal_orm.png
+Fra:1 Mem:76.38M (Peak 76.38M) | Time:00:00.08 | Mem:12.37M, Peak:12.37M | Scene, ViewLayer | Updating Images | Loading sand_orm.png
+Fra:1 Mem:77.38M (Peak 77.38M) | Time:00:00.08 | Mem:13.37M, Peak:13.37M | Scene, ViewLayer | Updating Images | Loading grass_normal.png
+Fra:1 Mem:78.38M (Peak 78.38M) | Time:00:00.08 | Mem:14.37M, Peak:14.37M | Scene, ViewLayer | Updating Images | Loading water_orm.png
+Fra:1 Mem:79.38M (Peak 79.38M) | Time:00:00.08 | Mem:15.37M, Peak:15.37M | Scene, ViewLayer | Updating Images | Loading soil_normal.png
+Fra:1 Mem:80.38M (Peak 80.38M) | Time:00:00.08 | Mem:16.37M, Peak:16.37M | Scene, ViewLayer | Updating Images | Loading metal_albedo.png
+Fra:1 Mem:81.38M (Peak 81.38M) | Time:00:00.09 | Mem:17.37M, Peak:17.37M | Scene, ViewLayer | Updating Images | Loading regolith_orm.png
+Fra:1 Mem:82.38M (Peak 82.38M) | Time:00:00.09 | Mem:18.37M, Peak:18.37M | Scene, ViewLayer | Updating Images | Loading regolith_normal.png
+Fra:1 Mem:83.38M (Peak 83.38M) | Time:00:00.09 | Mem:19.37M, Peak:19.37M | Scene, ViewLayer | Updating Images | Loading water_albedo.png
+Fra:1 Mem:84.38M (Peak 84.38M) | Time:00:00.09 | Mem:20.37M, Peak:20.37M | Scene, ViewLayer | Updating Images | Loading sand_normal.png
+Fra:1 Mem:85.38M (Peak 85.38M) | Time:00:00.09 | Mem:21.37M, Peak:21.37M | Scene, ViewLayer | Updating Images | Loading basalt_albedo.png
+Fra:1 Mem:86.38M (Peak 86.38M) | Time:00:00.10 | Mem:22.37M, Peak:22.37M | Scene, ViewLayer | Updating Images | Loading concrete_normal.png
+Fra:1 Mem:87.38M (Peak 87.38M) | Time:00:00.10 | Mem:23.37M, Peak:23.37M | Scene, ViewLayer | Updating Images | Loading lava_albedo.png
+Fra:1 Mem:88.38M (Peak 88.38M) | Time:00:00.10 | Mem:24.37M, Peak:24.37M | Scene, ViewLayer | Updating Images | Loading ice_albedo.png
+Fra:1 Mem:89.38M (Peak 89.38M) | Time:00:00.10 | Mem:25.37M, Peak:25.37M | Scene, ViewLayer | Updating Images | Loading basalt_orm.png
+Fra:1 Mem:90.38M (Peak 90.38M) | Time:00:00.10 | Mem:26.37M, Peak:26.37M | Scene, ViewLayer | Updating Images | Loading ice_normal.png
+Fra:1 Mem:91.38M (Peak 91.38M) | Time:00:00.11 | Mem:27.37M, Peak:27.37M | Scene, ViewLayer | Updating Images | Loading concrete_albedo.png
+Fra:1 Mem:92.38M (Peak 92.38M) | Time:00:00.11 | Mem:28.37M, Peak:28.37M | Scene, ViewLayer | Updating Images | Loading concrete_orm.png
+Fra:1 Mem:93.38M (Peak 93.38M) | Time:00:00.11 | Mem:29.37M, Peak:29.37M | Scene, ViewLayer | Updating Images | Loading lava_orm.png
+Fra:1 Mem:94.38M (Peak 94.38M) | Time:00:00.11 | Mem:30.37M, Peak:30.37M | Scene, ViewLayer | Updating Images | Loading ice_orm.png
+Fra:1 Mem:95.38M (Peak 95.38M) | Time:00:00.11 | Mem:31.37M, Peak:31.37M | Scene, ViewLayer | Updating Images | Loading basalt_normal.png
+Fra:1 Mem:96.38M (Peak 96.38M) | Time:00:00.12 | Mem:32.37M, Peak:32.37M | Scene, ViewLayer | Updating Images | Loading lava_normal.png
+Fra:1 Mem:97.38M (Peak 97.38M) | Time:00:00.13 | Mem:36.37M, Peak:36.37M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:97.38M (Peak 97.38M) | Time:00:00.13 | Mem:36.37M, Peak:36.37M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:97.38M (Peak 97.38M) | Time:00:00.13 | Mem:36.45M, Peak:36.45M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:97.38M (Peak 97.38M) | Time:00:00.13 | Mem:36.45M, Peak:36.45M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:98.85M (Peak 100.79M) | Time:00:00.16 | Mem:37.91M, Peak:37.91M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:98.85M (Peak 100.79M) | Time:00:00.16 | Mem:37.91M, Peak:37.91M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:98.85M (Peak 100.79M) | Time:00:00.16 | Mem:37.83M, Peak:37.91M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:98.85M (Peak 100.79M) | Time:00:00.16 | Mem:37.92M, Peak:37.92M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:98.85M (Peak 100.79M) | Time:00:00.16 | Mem:37.92M, Peak:37.92M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:98.86M (Peak 100.79M) | Time:00:00.16 | Mem:37.92M, Peak:37.92M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:119.96M (Peak 119.96M) | Time:00:00.53 | Remaining:00:08.58 | Mem:59.03M, Peak:59.03M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:129.34M (Peak 148.09M) | Time:00:06.85 | Mem:59.03M, Peak:59.03M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:129.34M (Peak 148.09M) | Time:00:06.85 | Mem:59.03M, Peak:59.03M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/167d730eb638/pulsarark/engineering/cycle024/validation/cycle024/blender-worlds-reviewed/faction_concord.png'
+Time: 00:06.96 (Saving: 00:00.10)
+
+PULSAR_BLENDER_FRAME {"name": "faction_concord", "file": "faction_concord.png", "seconds": 7.393, "ground_quads": 4096, "instanced_props": 0, "public_entities": 8, "width": 960, "height": 640, "sha256": "5840edc4ae70125c2aab0f8babad5ed00ceb110b6686ab60187dda9c8eb4a9a7"}
+17:13:29 | INFO: Data are loaded, start creating Blender stuff
+17:13:29 | INFO: Blender create Mesh node frontier_hq
+17:13:29 | INFO: glTF import finished in 0.02s
+17:13:29 | INFO: Data are loaded, start creating Blender stuff
+17:13:29 | INFO: Blender create Mesh node frontier_generator
+17:13:29 | INFO: glTF import finished in 0.01s
+17:13:29 | INFO: Data are loaded, start creating Blender stuff
+17:13:29 | INFO: Blender create Mesh node frontier_refinery
+17:13:29 | INFO: glTF import finished in 0.02s
+17:13:29 | INFO: Data are loaded, start creating Blender stuff
+17:13:29 | INFO: Blender create Mesh node frontier_factory
+17:13:29 | INFO: glTF import finished in 0.01s
+17:13:29 | INFO: Data are loaded, start creating Blender stuff
+17:13:29 | INFO: Blender create Mesh node frontier_scout
+17:13:29 | INFO: glTF import finished in 0.02s
+17:13:29 | INFO: Data are loaded, start creating Blender stuff
+17:13:29 | INFO: Blender create Mesh node frontier_rover
+17:13:29 | INFO: glTF import finished in 0.01s
+17:13:29 | INFO: Data are loaded, start creating Blender stuff
+17:13:29 | INFO: Blender create Mesh node frontier_harvester
+17:13:29 | INFO: glTF import finished in 0.01s
+17:13:29 | INFO: Data are loaded, start creating Blender stuff
+17:13:29 | INFO: Blender create Mesh node frontier_warden
+17:13:29 | INFO: glTF import finished in 0.01s
+Fra:1 Mem:70.51M (Peak 70.74M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text
+Fra:1 Mem:70.72M (Peak 70.74M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.001
+Fra:1 Mem:70.89M (Peak 70.89M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.002
+Fra:1 Mem:71.18M (Peak 71.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.003
+Fra:1 Mem:71.42M (Peak 71.42M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.004
+Fra:1 Mem:71.58M (Peak 71.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.005
+Fra:1 Mem:71.70M (Peak 71.70M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.006
+Fra:1 Mem:71.95M (Peak 71.95M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.007
+Fra:1 Mem:72.28M (Peak 72.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Merged public terrain
+Fra:1 Mem:72.28M (Peak 72.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | frontier_generator.001
+Fra:1 Mem:73.87M (Peak 73.87M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance
+Fra:1 Mem:73.75M (Peak 73.87M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | frontier_refinery.001
+Fra:1 Mem:74.75M (Peak 74.75M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance.001
+Fra:1 Mem:75.17M (Peak 75.17M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | frontier_factory.001
+Fra:1 Mem:75.18M (Peak 75.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | frontier_scout.001
+Fra:1 Mem:76.18M (Peak 76.18M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background.001
+Fra:1 Mem:76.23M (Peak 76.23M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background
+Fra:1 Mem:76.23M (Peak 76.23M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | frontier_warden.001
+Fra:1 Mem:76.00M (Peak 76.23M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | frontier_rover.001
+Fra:1 Mem:76.16M (Peak 76.23M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | frontier_harvester.001
+Fra:1 Mem:75.90M (Peak 76.23M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:66.96M (Peak 76.23M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:66.96M (Peak 76.23M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:66.96M (Peak 76.23M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:66.96M (Peak 76.23M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:67.07M (Peak 76.23M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:67.07M (Peak 76.23M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:67.07M (Peak 76.23M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:67.07M (Peak 76.23M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:67.07M (Peak 76.23M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:67.07M (Peak 76.23M) | Time:00:00.02 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:67.08M (Peak 76.23M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:67.08M (Peak 76.23M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:67.08M (Peak 76.23M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:67.08M (Peak 76.23M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:67.68M (Peak 76.23M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:68.78M (Peak 76.23M) | Time:00:00.02 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:68.78M (Peak 76.23M) | Time:00:00.03 | Mem:1.13M, Peak:1.13M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:68.78M (Peak 76.23M) | Time:00:00.03 | Mem:1.13M, Peak:1.13M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:68.78M (Peak 76.23M) | Time:00:00.03 | Mem:2.34M, Peak:2.34M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:68.78M (Peak 76.23M) | Time:00:00.03 | Mem:3.53M, Peak:4.74M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:68.78M (Peak 76.23M) | Time:00:00.03 | Mem:3.53M, Peak:4.74M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:71.17M (Peak 76.23M) | Time:00:00.03 | Mem:3.53M, Peak:4.74M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:71.17M (Peak 76.23M) | Time:00:00.03 | Mem:5.92M, Peak:5.92M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:71.17M (Peak 76.23M) | Time:00:00.03 | Mem:5.92M, Peak:5.92M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:71.17M (Peak 76.23M) | Time:00:00.03 | Mem:5.92M, Peak:5.92M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:71.17M (Peak 76.23M) | Time:00:00.03 | Mem:5.92M, Peak:5.92M | Scene, ViewLayer | Updating Images | Loading regolith_normal.png
+Fra:1 Mem:72.17M (Peak 76.23M) | Time:00:00.03 | Mem:5.92M, Peak:5.92M | Scene, ViewLayer | Updating Images | Loading grass_albedo.png
+Fra:1 Mem:73.17M (Peak 76.23M) | Time:00:00.03 | Mem:5.92M, Peak:5.92M | Scene, ViewLayer | Updating Images | Loading sand_albedo.png
+Fra:1 Mem:75.18M (Peak 76.23M) | Time:00:00.04 | Mem:6.92M, Peak:6.92M | Scene, ViewLayer | Updating Images | Loading grass_orm.png
+Fra:1 Mem:76.18M (Peak 76.23M) | Time:00:00.04 | Mem:7.92M, Peak:7.92M | Scene, ViewLayer | Updating Images | Loading soil_orm.png
+Fra:1 Mem:77.18M (Peak 77.18M) | Time:00:00.04 | Mem:8.92M, Peak:8.92M | Scene, ViewLayer | Updating Images | Loading sand_orm.png
+Fra:1 Mem:78.18M (Peak 78.18M) | Time:00:00.04 | Mem:9.92M, Peak:9.92M | Scene, ViewLayer | Updating Images | Loading lava_normal.png
+Fra:1 Mem:79.18M (Peak 79.18M) | Time:00:00.04 | Mem:10.92M, Peak:10.92M | Scene, ViewLayer | Updating Images | Loading grass_normal.png
+Fra:1 Mem:80.18M (Peak 80.18M) | Time:00:00.04 | Mem:11.92M, Peak:11.92M | Scene, ViewLayer | Updating Images | Loading sand_normal.png
+Fra:1 Mem:81.18M (Peak 81.18M) | Time:00:00.05 | Mem:12.92M, Peak:12.92M | Scene, ViewLayer | Updating Images | Loading soil_normal.png
+Fra:1 Mem:82.18M (Peak 82.18M) | Time:00:00.05 | Mem:13.92M, Peak:13.92M | Scene, ViewLayer | Updating Images | Loading basalt_albedo.png
+Fra:1 Mem:83.18M (Peak 83.18M) | Time:00:00.05 | Mem:14.92M, Peak:14.92M | Scene, ViewLayer | Updating Images | Loading regolith_orm.png
+Fra:1 Mem:84.18M (Peak 84.18M) | Time:00:00.05 | Mem:15.92M, Peak:15.92M | Scene, ViewLayer | Updating Images | Loading basalt_orm.png
+Fra:1 Mem:85.18M (Peak 85.18M) | Time:00:00.05 | Mem:16.92M, Peak:16.92M | Scene, ViewLayer | Updating Images | Loading ice_albedo.png
+Fra:1 Mem:86.18M (Peak 86.18M) | Time:00:00.06 | Mem:17.92M, Peak:17.92M | Scene, ViewLayer | Updating Images | Loading concrete_albedo.png
+Fra:1 Mem:87.18M (Peak 87.18M) | Time:00:00.06 | Mem:18.92M, Peak:18.92M | Scene, ViewLayer | Updating Images | Loading lava_orm.png
+Fra:1 Mem:88.18M (Peak 88.18M) | Time:00:00.06 | Mem:19.92M, Peak:19.92M | Scene, ViewLayer | Updating Images | Loading basalt_normal.png
+Fra:1 Mem:89.18M (Peak 89.18M) | Time:00:00.06 | Mem:20.92M, Peak:20.92M | Scene, ViewLayer | Updating Images | Loading concrete_orm.png
+Fra:1 Mem:90.18M (Peak 90.18M) | Time:00:00.06 | Mem:21.92M, Peak:21.92M | Scene, ViewLayer | Updating Images | Loading ice_orm.png
+Fra:1 Mem:91.18M (Peak 91.18M) | Time:00:00.06 | Mem:22.92M, Peak:22.92M | Scene, ViewLayer | Updating Images | Loading water_normal.png
+Fra:1 Mem:92.18M (Peak 92.18M) | Time:00:00.07 | Mem:23.92M, Peak:23.92M | Scene, ViewLayer | Updating Images | Loading metal_albedo.png
+Fra:1 Mem:93.18M (Peak 93.18M) | Time:00:00.07 | Mem:24.92M, Peak:24.92M | Scene, ViewLayer | Updating Images | Loading concrete_normal.png
+Fra:1 Mem:94.18M (Peak 94.18M) | Time:00:00.07 | Mem:25.92M, Peak:25.92M | Scene, ViewLayer | Updating Images | Loading ice_normal.png
+Fra:1 Mem:95.18M (Peak 95.18M) | Time:00:00.07 | Mem:26.92M, Peak:26.92M | Scene, ViewLayer | Updating Images | Loading metal_orm.png
+Fra:1 Mem:96.18M (Peak 96.18M) | Time:00:00.07 | Mem:27.92M, Peak:27.92M | Scene, ViewLayer | Updating Images | Loading regolith_albedo.png
+Fra:1 Mem:97.18M (Peak 97.18M) | Time:00:00.08 | Mem:28.92M, Peak:28.92M | Scene, ViewLayer | Updating Images | Loading water_albedo.png
+Fra:1 Mem:98.18M (Peak 98.18M) | Time:00:00.08 | Mem:29.92M, Peak:29.92M | Scene, ViewLayer | Updating Images | Loading metal_normal.png
+Fra:1 Mem:99.18M (Peak 99.18M) | Time:00:00.08 | Mem:31.92M, Peak:31.92M | Scene, ViewLayer | Updating Images | Loading water_orm.png
+Fra:1 Mem:101.18M (Peak 101.18M) | Time:00:00.09 | Mem:35.92M, Peak:35.92M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:101.18M (Peak 101.18M) | Time:00:00.09 | Mem:35.92M, Peak:35.92M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:101.18M (Peak 101.18M) | Time:00:00.09 | Mem:36.00M, Peak:36.00M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:101.18M (Peak 101.18M) | Time:00:00.09 | Mem:36.00M, Peak:36.00M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:102.55M (Peak 104.43M) | Time:00:00.13 | Mem:37.38M, Peak:37.38M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:102.55M (Peak 104.43M) | Time:00:00.13 | Mem:37.38M, Peak:37.38M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:102.56M (Peak 104.43M) | Time:00:00.13 | Mem:37.29M, Peak:37.38M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:102.56M (Peak 104.43M) | Time:00:00.13 | Mem:37.38M, Peak:37.38M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:102.56M (Peak 104.43M) | Time:00:00.13 | Mem:37.38M, Peak:37.38M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:102.56M (Peak 104.43M) | Time:00:00.13 | Mem:37.38M, Peak:37.38M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:123.67M (Peak 123.67M) | Time:00:00.44 | Remaining:00:07.10 | Mem:58.49M, Peak:58.49M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:133.04M (Peak 151.79M) | Time:00:06.75 | Mem:58.49M, Peak:58.49M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:133.04M (Peak 151.79M) | Time:00:06.75 | Mem:58.49M, Peak:58.49M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/167d730eb638/pulsarark/engineering/cycle024/validation/cycle024/blender-worlds-reviewed/faction_frontier.png'
+Time: 00:06.88 (Saving: 00:00.12)
+
+PULSAR_BLENDER_FRAME {"name": "faction_frontier", "file": "faction_frontier.png", "seconds": 7.138, "ground_quads": 4096, "instanced_props": 0, "public_entities": 8, "width": 960, "height": 640, "sha256": "491731fdf1457d08dff429809735e1e5f0a5018ac765d4642543b6aabe0d44f4"}
+17:13:36 | INFO: Data are loaded, start creating Blender stuff
+17:13:36 | INFO: Blender create Mesh node mycel_hq
+17:13:36 | INFO: glTF import finished in 0.02s
+17:13:36 | INFO: Data are loaded, start creating Blender stuff
+17:13:36 | INFO: Blender create Mesh node mycel_generator
+17:13:36 | INFO: glTF import finished in 0.02s
+17:13:36 | INFO: Data are loaded, start creating Blender stuff
+17:13:36 | INFO: Blender create Mesh node mycel_refinery
+17:13:36 | INFO: glTF import finished in 0.02s
+17:13:36 | INFO: Data are loaded, start creating Blender stuff
+17:13:36 | INFO: Blender create Mesh node mycel_factory
+17:13:36 | INFO: glTF import finished in 0.02s
+17:13:36 | INFO: Data are loaded, start creating Blender stuff
+17:13:36 | INFO: Blender create Mesh node mycel_scout
+17:13:36 | INFO: glTF import finished in 0.01s
+17:13:36 | INFO: Data are loaded, start creating Blender stuff
+17:13:36 | INFO: Blender create Mesh node mycel_rover
+17:13:36 | INFO: glTF import finished in 0.01s
+17:13:36 | INFO: Data are loaded, start creating Blender stuff
+17:13:36 | INFO: Blender create Mesh node mycel_harvester
+17:13:36 | INFO: glTF import finished in 0.01s
+17:13:36 | INFO: Data are loaded, start creating Blender stuff
+17:13:36 | INFO: Blender create Mesh node mycel_warden
+17:13:37 | INFO: glTF import finished in 0.02s
+Fra:1 Mem:74.02M (Peak 74.14M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text
+Fra:1 Mem:74.21M (Peak 74.21M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.001
+Fra:1 Mem:74.40M (Peak 74.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.002
+Fra:1 Mem:74.57M (Peak 74.57M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.003
+Fra:1 Mem:74.80M (Peak 74.80M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.004
+Fra:1 Mem:74.89M (Peak 74.89M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.005
+Fra:1 Mem:75.07M (Peak 75.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.006
+Fra:1 Mem:75.27M (Peak 75.27M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Text.007
+Fra:1 Mem:75.57M (Peak 75.57M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Merged public terrain
+Fra:1 Mem:75.57M (Peak 75.57M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | mycel_generator.001
+Fra:1 Mem:76.00M (Peak 76.00M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance
+Fra:1 Mem:77.77M (Peak 77.77M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Render provenance.001
+Fra:1 Mem:77.46M (Peak 77.77M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background.001
+Fra:1 Mem:77.46M (Peak 77.77M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Caption background
+Fra:1 Mem:77.46M (Peak 77.77M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | mycel_warden.001
+Fra:1 Mem:78.85M (Peak 78.85M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | mycel_refinery.001
+Fra:1 Mem:78.98M (Peak 78.98M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | mycel_factory.001
+Fra:1 Mem:79.21M (Peak 80.34M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | mycel_harvester.001
+Fra:1 Mem:79.90M (Peak 80.34M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | mycel_scout.001
+Fra:1 Mem:79.87M (Peak 80.34M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | mycel_rover.001
+Fra:1 Mem:79.52M (Peak 80.34M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:71.23M (Peak 80.34M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:71.24M (Peak 80.34M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:71.24M (Peak 80.34M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:71.24M (Peak 80.34M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:71.35M (Peak 80.34M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:71.35M (Peak 80.34M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:71.35M (Peak 80.34M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:71.35M (Peak 80.34M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:71.35M (Peak 80.34M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:71.35M (Peak 80.34M) | Time:00:00.03 | Mem:0.03M, Peak:0.03M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:71.35M (Peak 80.34M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:71.35M (Peak 80.34M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:71.35M (Peak 80.34M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:71.35M (Peak 80.34M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:71.95M (Peak 80.34M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:73.10M (Peak 80.34M) | Time:00:00.03 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:73.10M (Peak 80.34M) | Time:00:00.03 | Mem:1.18M, Peak:1.18M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:73.10M (Peak 80.34M) | Time:00:00.03 | Mem:1.18M, Peak:1.18M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:73.10M (Peak 80.34M) | Time:00:00.03 | Mem:2.38M, Peak:2.38M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:73.10M (Peak 80.34M) | Time:00:00.04 | Mem:3.69M, Peak:4.89M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:73.10M (Peak 80.34M) | Time:00:00.04 | Mem:3.69M, Peak:4.89M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:75.61M (Peak 80.34M) | Time:00:00.04 | Mem:3.69M, Peak:4.89M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:75.61M (Peak 80.34M) | Time:00:00.04 | Mem:6.20M, Peak:6.20M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:75.61M (Peak 80.34M) | Time:00:00.04 | Mem:6.20M, Peak:6.20M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:75.61M (Peak 80.34M) | Time:00:00.04 | Mem:6.20M, Peak:6.20M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:75.61M (Peak 80.34M) | Time:00:00.04 | Mem:6.20M, Peak:6.20M | Scene, ViewLayer | Updating Images | Loading regolith_normal.png
+Fra:1 Mem:76.61M (Peak 80.34M) | Time:00:00.04 | Mem:6.20M, Peak:6.20M | Scene, ViewLayer | Updating Images | Loading soil_albedo.png
+Fra:1 Mem:77.61M (Peak 80.34M) | Time:00:00.04 | Mem:6.20M, Peak:6.20M | Scene, ViewLayer | Updating Images | Loading grass_albedo.png
+Fra:1 Mem:78.61M (Peak 80.34M) | Time:00:00.04 | Mem:6.20M, Peak:6.20M | Scene, ViewLayer | Updating Images | Loading sand_albedo.png
+Fra:1 Mem:79.62M (Peak 80.34M) | Time:00:00.05 | Mem:7.20M, Peak:7.20M | Scene, ViewLayer | Updating Images | Loading grass_orm.png
+Fra:1 Mem:80.62M (Peak 80.62M) | Time:00:00.05 | Mem:8.20M, Peak:8.20M | Scene, ViewLayer | Updating Images | Loading sand_orm.png
+Fra:1 Mem:81.62M (Peak 81.62M) | Time:00:00.05 | Mem:9.20M, Peak:9.20M | Scene, ViewLayer | Updating Images | Loading soil_orm.png
+Fra:1 Mem:82.62M (Peak 82.62M) | Time:00:00.05 | Mem:10.20M, Peak:10.20M | Scene, ViewLayer | Updating Images | Loading regolith_orm.png
+Fra:1 Mem:83.62M (Peak 83.62M) | Time:00:00.05 | Mem:11.20M, Peak:11.20M | Scene, ViewLayer | Updating Images | Loading sand_normal.png
+Fra:1 Mem:84.62M (Peak 84.62M) | Time:00:00.05 | Mem:12.20M, Peak:12.20M | Scene, ViewLayer | Updating Images | Loading soil_normal.png
+Fra:1 Mem:85.62M (Peak 85.62M) | Time:00:00.06 | Mem:13.20M, Peak:13.20M | Scene, ViewLayer | Updating Images | Loading basalt_albedo.png
+Fra:1 Mem:86.62M (Peak 86.62M) | Time:00:00.06 | Mem:14.20M, Peak:14.20M | Scene, ViewLayer | Updating Images | Loading lava_normal.png
+Fra:1 Mem:87.62M (Peak 87.62M) | Time:00:00.06 | Mem:15.20M, Peak:15.20M | Scene, ViewLayer | Updating Images | Loading ice_albedo.png
+Fra:1 Mem:88.62M (Peak 88.62M) | Time:00:00.06 | Mem:16.20M, Peak:16.20M | Scene, ViewLayer | Updating Images | Loading basalt_orm.png
+Fra:1 Mem:89.62M (Peak 89.62M) | Time:00:00.06 | Mem:17.20M, Peak:17.20M | Scene, ViewLayer | Updating Images | Loading grass_normal.png
+Fra:1 Mem:90.62M (Peak 90.62M) | Time:00:00.07 | Mem:18.20M, Peak:18.20M | Scene, ViewLayer | Updating Images | Loading ice_orm.png
+Fra:1 Mem:91.62M (Peak 91.62M) | Time:00:00.07 | Mem:19.20M, Peak:19.20M | Scene, ViewLayer | Updating Images | Loading lava_orm.png
+Fra:1 Mem:92.62M (Peak 92.62M) | Time:00:00.07 | Mem:20.20M, Peak:20.20M | Scene, ViewLayer | Updating Images | Loading basalt_normal.png
+Fra:1 Mem:93.62M (Peak 93.62M) | Time:00:00.07 | Mem:21.20M, Peak:21.20M | Scene, ViewLayer | Updating Images | Loading ice_normal.png
+Fra:1 Mem:94.62M (Peak 94.62M) | Time:00:00.07 | Mem:22.20M, Peak:22.20M | Scene, ViewLayer | Updating Images | Loading metal_albedo.png
+Fra:1 Mem:95.62M (Peak 95.62M) | Time:00:00.07 | Mem:23.20M, Peak:23.20M | Scene, ViewLayer | Updating Images | Loading regolith_albedo.png
+Fra:1 Mem:96.62M (Peak 96.62M) | Time:00:00.08 | Mem:24.20M, Peak:24.20M | Scene, ViewLayer | Updating Images | Loading concrete_albedo.png
+Fra:1 Mem:97.62M (Peak 97.62M) | Time:00:00.08 | Mem:25.20M, Peak:25.20M | Scene, ViewLayer | Updating Images | Loading water_albedo.png
+Fra:1 Mem:98.62M (Peak 98.62M) | Time:00:00.08 | Mem:26.20M, Peak:26.20M | Scene, ViewLayer | Updating Images | Loading water_orm.png
+Fra:1 Mem:99.62M (Peak 99.62M) | Time:00:00.08 | Mem:27.20M, Peak:27.20M | Scene, ViewLayer | Updating Images | Loading metal_orm.png
+Fra:1 Mem:100.62M (Peak 100.62M) | Time:00:00.08 | Mem:28.20M, Peak:28.20M | Scene, ViewLayer | Updating Images | Loading lava_albedo.png
+Fra:1 Mem:101.62M (Peak 101.62M) | Time:00:00.09 | Mem:29.20M, Peak:29.20M | Scene, ViewLayer | Updating Images | Loading concrete_orm.png
+Fra:1 Mem:102.62M (Peak 102.62M) | Time:00:00.09 | Mem:30.20M, Peak:30.20M | Scene, ViewLayer | Updating Images | Loading water_normal.png
+Fra:1 Mem:103.62M (Peak 103.62M) | Time:00:00.09 | Mem:31.20M, Peak:31.20M | Scene, ViewLayer | Updating Images | Loading metal_normal.png
+Fra:1 Mem:104.62M (Peak 104.62M) | Time:00:00.09 | Mem:32.20M, Peak:32.20M | Scene, ViewLayer | Updating Images | Loading concrete_normal.png
+Fra:1 Mem:105.62M (Peak 105.62M) | Time:00:00.10 | Mem:36.20M, Peak:36.20M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:105.62M (Peak 105.62M) | Time:00:00.10 | Mem:36.20M, Peak:36.20M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:105.62M (Peak 105.62M) | Time:00:00.10 | Mem:36.28M, Peak:36.28M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:105.62M (Peak 105.62M) | Time:00:00.10 | Mem:36.28M, Peak:36.28M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:106.93M (Peak 108.77M) | Time:00:00.14 | Mem:37.59M, Peak:37.59M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:106.93M (Peak 108.77M) | Time:00:00.14 | Mem:37.59M, Peak:37.59M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:106.94M (Peak 108.77M) | Time:00:00.14 | Mem:37.51M, Peak:37.59M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:106.94M (Peak 108.77M) | Time:00:00.14 | Mem:37.60M, Peak:37.60M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:106.94M (Peak 108.77M) | Time:00:00.14 | Mem:37.60M, Peak:37.60M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:106.94M (Peak 108.77M) | Time:00:00.14 | Mem:37.60M, Peak:37.60M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:128.05M (Peak 128.05M) | Time:00:00.53 | Remaining:00:08.87 | Mem:58.70M, Peak:58.70M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:137.42M (Peak 156.17M) | Time:00:07.85 | Mem:58.70M, Peak:58.70M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:137.42M (Peak 156.17M) | Time:00:07.85 | Mem:58.70M, Peak:58.70M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/167d730eb638/pulsarark/engineering/cycle024/validation/cycle024/blender-worlds-reviewed/faction_mycel.png'
+Time: 00:08.00 (Saving: 00:00.14)
+
+PULSAR_BLENDER_FRAME {"name": "faction_mycel", "file": "faction_mycel.png", "seconds": 8.325, "ground_quads": 4096, "instanced_props": 0, "public_entities": 8, "width": 960, "height": 640, "sha256": "681eebc1e246e6de8efe1bca77236150cff2aa7c4dbf2d7b20a8e0e496f86c74"}
+PULSAR_BLENDER_WORLDS_OK {"renderer": "Blender 4.3.2 / Cycles CPU", "samples": 24, "denoising": false, "prepared_public_fixtures": true, "source_models_replaced_with_primitives": false, "godot_gpu_verified": false, "android_performance_verified": false, "files": [{"name": "earthlike_valley", "file": "earthlike_valley.png", "seconds": 9.963, "ground_quads": 16384, "instanced_props": 919, "public_entities": 8, "width": 960, "height": 640, "sha256": "42e091d35edc8924f4754ee94b9ef5c42d79d1d76a81391aab51907bea4ed428"}, {"name": "desert_badlands", "file": "desert_badlands.png", "seconds": 9.46, "ground_quads": 16384, "instanced_props": 451, "public_entities": 8, "width": 960, "height": 640, "sha256": "ab8deb46f713bc63201b2f49210269e16df6e7b87c3f53efe25ec3f445693f08"}, {"name": "volcanic_caldera", "file": "volcanic_caldera.png", "seconds": 11.159, "ground_quads": 16384, "instanced_props": 786, "public_entities": 8, "width": 960, "height": 640, "sha256": "a8e4f23a68ea13b3900ec755feadc36052c349115cb66f380bcee2835060c69b"}, {"name": "ice_shelf", "file": "ice_shelf.png", "seconds": 10.892, "ground_quads": 16384, "instanced_props": 1111, "public_entities": 8, "width": 960, "height": 640, "sha256": "d2b4178c5be587fe30e6629fd1571315f0f1521ebc669d732823c71642bfe49c"}, {"name": "ocean_platform", "file": "ocean_platform.png", "seconds": 9.691, "ground_quads": 16384, "instanced_props": 22, "public_entities": 8, "width": 960, "height": 640, "sha256": "f0574792c7648276ef31098cd2a45132c84803159818fa7d89dd5086f28629e3"}, {"name": "lunar_crater", "file": "lunar_crater.png", "seconds": 10.139, "ground_quads": 16384, "instanced_props": 451, "public_entities": 8, "width": 960, "height": 640, "sha256": "586cf8fa704265b900e36eb127ed955ecc7c63bb7206145e83c32f6fdfbb15df"}, {"name": "earthlike_base_detail", "file": "earthlike_base_detail.png", "seconds": 9.365, "ground_quads": 16384, "instanced_props": 16, "public_entities": 8, "width": 960, "height": 640, "sha256": "9d424d0a4599be06b5640f909fd8dfd8e1ad3d5263e4644dd3fe50ff16537ab0"}, {"name": "earthlike_infrastructure_detail", "file": "earthlike_infrastructure_detail.png", "seconds": 10.981, "ground_quads": 16384, "instanced_props": 155, "public_entities": 0, "width": 960, "height": 640, "sha256": "065a13eb1de91bebd8db77f3a4259ccdbb1dab1dea9b785dbb0b148325f90d3e"}, {"name": "faction_ark", "file": "faction_ark.png", "seconds": 8.328, "ground_quads": 4096, "instanced_props": 0, "public_entities": 8, "width": 960, "height": 640, "sha256": "05c9a49e2cec86e78f1aea6b157d8d9bed7c453f8953148c2f7fcb5f9636c2e0"}, {"name": "faction_meridian", "file": "faction_meridian.png", "seconds": 9.482, "ground_quads": 4096, "instanced_props": 0, "public_entities": 8, "width": 960, "height": 640, "sha256": "8fa7c45b01d5c98f47c4d73fe76ab501859074c89fb951edcacd3dceb9fe1171"}, {"name": "faction_concord", "file": "faction_concord.png", "seconds": 7.393, "ground_quads": 4096, "instanced_props": 0, "public_entities": 8, "width": 960, "height": 640, "sha256": "5840edc4ae70125c2aab0f8babad5ed00ceb110b6686ab60187dda9c8eb4a9a7"}, {"name": "faction_frontier", "file": "faction_frontier.png", "seconds": 7.138, "ground_quads": 4096, "instanced_props": 0, "public_entities": 8, "width": 960, "height": 640, "sha256": "491731fdf1457d08dff429809735e1e5f0a5018ac765d4642543b6aabe0d44f4"}, {"name": "faction_mycel", "file": "faction_mycel.png", "seconds": 8.325, "ground_quads": 4096, "instanced_props": 0, "public_entities": 8, "width": 960, "height": 640, "sha256": "681eebc1e246e6de8efe1bca77236150cff2aa7c4dbf2d7b20a8e0e496f86c74"}], "source_sha256": {"materials/grass_albedo.png": "7bea63c33d47e39ba8d1e221260750d1f70dfbc53fb2071bd09cc3e9f26c928f", "materials/grass_normal.png": "5952843365a1538f97fdb0025d0883d2b717b25d6b4b638857ca20e5f32e1d6a", "materials/grass_orm.png": "5c3f57ce04c00cd3673a14c56a6bf72087d1cc4a0178fdeaefb6296db8de402b", "materials/soil_albedo.png": "3a932fb6f8302755e6eb10a18e0a4826e7819f3a4d1fa59d11b6f600d9986f33", "materials/soil_normal.png": "608ba0189fddf890b9ffcc9fa93c4d621a6ddd406c400c52d02b7395475fc73a", "materials/soil_orm.png": "dfd5036848fab3976eb1290e2634c48852f5d97a6c7aba4284f63f297664a89e", "materials/sand_albedo.png": "c545400b9e8031d5a65b72f9dcd0f543eb3e13413b3b4af14f38bcc4292a091e", "materials/sand_normal.png": "e71e3322824423416f09f33fba61d4799aee284bdab64890351eae15a938d121", "materials/sand_orm.png": "d47965183ae9c6ba1e933e3564156a1a13031ac87aaf5d2afaec9be39447c489", "materials/basalt_albedo.png": "02a9655b3b7e697e5110a37241af6b37bfaa2029e411a682932d5214ef780477", "materials/basalt_normal.png": "93563aba92cdf45d2ab35b78d29ba643d91fe3a7d9232b5bbd94bef4d4452228", "materials/basalt_orm.png": "07ff9e16eb5d8ceec754407c6294231c6188cf9168f8989d15fae85f9434353a", "materials/ice_albedo.png": "54abf1e11415888e83146f666c02feee97a424a31347b9355525b2ff4fab0084", "materials/ice_normal.png": "7012aac12521fc09d7614c12d5a46adc16ed146f39ecc51b3a3fb8253d83b670", "materials/ice_orm.png": "516f1474f967ddd1634e1a1910758e03084e19a7081ba1bd0240c5f654183ae5", "materials/concrete_albedo.png": "0a672059bce221aa9196624f70bd0c5be0d6ca33d87de5ed11b8cdcd28ba75ad", "materials/concrete_normal.png": "5de3232ba736867e2b0e5d5c5d1b9b233de9d041d6cb27913ad35e6b3abdd4a4", "materials/concrete_orm.png": "40f644a8278459ffce0e981258c23b592cea947488ece1800fb9670ea2a63a03", "materials/metal_albedo.png": "79ef5a9d4ebaea52f6f67f163a998fe22a77a6717f60662b7030185bf86dd2af", "materials/metal_normal.png": "a9aa9d039fdcce2bf9d3fffa5343b823a644711e7d0d242eca0593bbbb57dbd2", "materials/metal_orm.png": "dd64b04c1158523f2ae7b8fee3f8b98a9b74fff0963c04c6e36519e2051ac1b7", "materials/water_albedo.png": "f5e2e1089c7f3c280528efef21dc64ffb5bb07d4da69c39e1426dd725e1ed801", "materials/water_normal.png": "98140a80f4a12295fb7bcd8c08f502872c65881e4b2721eeecc6c8d85914dd80", "materials/water_orm.png": "5d3b77567e82383eaea06c4f1778e64508159c93b15a210bf5fff91b8c435448", "materials/lava_albedo.png": "790a75293cfd7cb723a265728ea111d5c8a8d438d0b88152548c2d23b2960a34", "materials/lava_normal.png": "93563aba92cdf45d2ab35b78d29ba643d91fe3a7d9232b5bbd94bef4d4452228", "materials/lava_orm.png": "5f0e2a0375e7a3573e2998cc76a9bb570db00eef9c945ae5b40bffb0832186eb", "materials/regolith_albedo.png": "6c82795ef70e94b1d4d10d47108227d9203b7df0386d367c76d4d2ced444e01e", "materials/regolith_normal.png": "fcd5227e3e7d5cfb290e9098600449237e0dd1f4595449d6abcbacc395c50a17", "materials/regolith_orm.png": "b3d5fd27b83300ae9f86bf1ddd4e3a5f1d344f65452474593a8655119d64ef85", "props/habitat.glb": "a53d106b1009bd85a277db17c269049c855f6bb1fc50a7256ef6584d0df95102", "props/container.glb": "d5770887e4c5c272d23bc1039c7b6210c0e4a9bb3b6f87dd898b0e119f23d9f9", "props/antenna.glb": "089a24ace43bc0033de6fe3e8dd083355a183ad3f735b22a1ab53165143ceadc", "props/ruin.glb": "fc945cdc262b5687075105a00a5f85e281c1e628ddb50a496b1d03e2e741e0ac", "props/tree_broadleaf.glb": "69072026256e750a518d5c5f72118eb087411ab82ad304a97fbf3ddc9b080955", "props/tree_conifer.glb": "7ee9175e5fb81416dd2b4ea250f28c2f6927a411175dcfab0fae713cc5b89dc3", "props/boulder.glb": "5799257d1c33703887859bd031236749f198e04f7e8603dd11cdd28699b5c737", "props/shrub.glb": "7f6eea3321d7c9537d82d3d9ad22ae16e165741bab63e0b121d9b89a309a1dce", "ark/hq.glb": "0f4d08afd79ad41ab5fab2b8ed458ef62166b961d23ed84809b6629f3a5ab1c2", "ark/generator.glb": "a5d8c7efbecc1b40b69400f6189c9509445c359f11331c7f5166dcd558e50d58", "ark/refinery.glb": "ff020f3261f647dabdb393dde085b494175f5f60eee209d32ec0376285be8d90", "ark/factory.glb": "88ac8e73f3ccb0b31a51a2d1cad4790713e93a6456d5eba424548ded60ed1d84", "ark/scout.glb": "30a44c9223a73579ef83ba03963ab4813d56317b617481c5938bab0efbd1bc0a", "ark/rover.glb": "ab51be7739fa242b230f1c70dcfa46e5893d9f255209f5848b2bc3b70e240d93", "ark/harvester.glb": "99e8e83fd0884836913e547e8b9126d5fcabc7f7aa7a300d82e95aea321e7545", "ark/warden.glb": "403d3df587b7b8a03513b4b01de1b38494095302738c2ce94a522313d8a2320f", "props/basalt_spire.glb": "10b9e2e52c0df88c4230387d47f58b49343ec60f190044241d5b1bb3d3648a5b", "props/ice_spire.glb": "bdfe3e41450b067b2ff50a8a110d2564658ad3948387c1b329a30b9e2a412a86", "meridian/hq.glb": "f05ab9b4473df778aece09609551f219b111ab3df91db9019cbfb83d28314303", "meridian/generator.glb": "071182890b9ab522cc2ec3edba4893c65520983bcf447b606b14e40ee6300650", "meridian/refinery.glb": "e676d589f4e48abf7f98fd120fcdece09c1dc634cb514c18beb9c03e551d6705", "meridian/factory.glb": "81bbf6d612065c89970401851ad8ac61ea1804d364867191703a37aeef844284", "meridian/scout.glb": "41924f6535318770f28d9642322dbdf49f5e7f37dd945a7edd31a6c0226d339f", "meridian/rover.glb": "bb0e9e0f5f8683f4ab649c92f99a217ab44e16100d39f3ee800286a1d339cb24", "meridian/harvester.glb": "c6dde2670df07b6402f5994c0d825999bd8e9c5cfde8533d931569b4b2a8a2c1", "meridian/warden.glb": "6610ec91242a848ad7d4e34589e9756a7788de51c8121f0040c1b99938dd5210", "concord/hq.glb": "49cdd84c89e1390fa2939096d1b656b65ebf6fa91cc2882724bf57fbf0e8c43a", "concord/generator.glb": "28039b3fe198a9f332392cbbc74762cae79772a0ede3dee961fd490d619d407c", "concord/refinery.glb": "7ed5471ea4f03418de08409e5345ef6f6694143c13a236a06c2e2d5c301344a1", "concord/factory.glb": "c24160e70e6577b335c8b4d61e7d64f74123957f01270bc5b18038061c4ab720", "concord/scout.glb": "d8434fcd5c7dae6b2bb71c37189c6986f513c5b5f90daca8bc04f5bba5b1e64b", "concord/rover.glb": "d68bd75628a219288eafd143e6e3ed64add0e76f8a2558e4c7c5e76c10dd609c", "concord/harvester.glb": "7e823f6a96bcffd4de9076e4eccf1a000eebfc5f9dafd5809dd9f7e810380684", "concord/warden.glb": "0f28fd537b288734960ef8cc45b42b4f33f9052740e085ab516e888f2e5cd11d", "frontier/hq.glb": "3602fa582cce7cca9022bad41a350aea4d232062c4d67d32660acf5cdfdba3db", "frontier/generator.glb": "d1568b16c6ab17973d91202575b54b08bd2df00afa585b19d0c6e1c8ddd20d43", "frontier/refinery.glb": "a002f1434118dee6981c38e1be18aae0cb738aede3a45d8c9f38302f96b6cde1", "frontier/factory.glb": "acaac4d566b7bc1c43ac7ea1e86e5f23b4e8c976deeb13b61e689dac4998eda7", "frontier/scout.glb": "acafc387be583bf95519eba8cc746b98bd839d0b2f28b99c528dae6b92949e26", "frontier/rover.glb": "d579d98dc979def01c688fc773ee391a8127340adbcc18d599e19fa336877e88", "frontier/harvester.glb": "ef4edbc86f713658bd41a5fcb478e12aa2b36cd33b87e9783f02c3ba4bc1f259", "frontier/warden.glb": "9a1b0c517d7a9799f5aa4687c1e6934b7917803f57f389eeedc034262ac4eee8", "mycel/hq.glb": "e085498bf3f13e76bcb787ed2bbd31d3c437289a847b1241cb4d97246b1c95f0", "mycel/generator.glb": "e3fe426a9bca071a215ecf98879979e74d09be30d42cf7d15295eac385cadd5d", "mycel/refinery.glb": "5650e317235e602f6d53cd160aaa42f06c0f223e96fabcb47eab2a64fdbae6fd", "mycel/factory.glb": "b0d808b0799ceeefd810adf5db6e244b00f07163793fd0d98ab929c3240a046d", "mycel/scout.glb": "3dcf5a74776106b8e21f59ba8618e1ba82d8b45e59a2d77eab71939674f093d7", "mycel/rover.glb": "95bfaede3087934e0c1c8bf09520f735b63fea2909c5552004646c580dc2a05e", "mycel/harvester.glb": "0d977d573e34a01accfb665c848ea8f2f36fb7ec8e4f17c0773d7a909c61cd2d", "mycel/warden.glb": "c1f8272166b1bcbb0a7cbcb7e07f490f7af0c49a7f0bc10b7f8112d6021f124f"}}
+
+Blender quit

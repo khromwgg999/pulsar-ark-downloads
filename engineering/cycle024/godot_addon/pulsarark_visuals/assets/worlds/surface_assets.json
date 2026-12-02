@@ -1,0 +1,1981 @@
+{
+  "version": 1,
+  "origin": "Original mathematical mesh construction and deterministic procedural texture synthesis.",
+  "license": "project-original; no third-party art or proprietary game assets",
+  "source": "tools/build_surface_assets.py",
+  "source_sha256": "0ba9408a4143f18087bb6de0b21b560654036c0ee8a249ef146a2889ec81fa41",
+  "coordinates": "+Y up, -Z forward; centre-bottom pivot; one world unit = one battlefield cell",
+  "material_convention": "ORM: red=occlusion, green=roughness, blue=metallic; normal map tangent-space RGB",
+  "factions": [
+    "ark",
+    "meridian",
+    "concord",
+    "frontier",
+    "mycel"
+  ],
+  "roles": [
+    "hq",
+    "generator",
+    "refinery",
+    "factory",
+    "scout",
+    "rover",
+    "harvester",
+    "warden"
+  ],
+  "assets": [
+    {
+      "file": "ark/hq.glb",
+      "triangles": 1220,
+      "vertices": 3660,
+      "bounds": {
+        "min": [
+          -0.925,
+          0.0,
+          -0.91
+        ],
+        "max": [
+          0.925,
+          1.225,
+          0.91
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 121204,
+      "sha256": "0f4d08afd79ad41ab5fab2b8ed458ef62166b961d23ed84809b6629f3a5ab1c2",
+      "geometry_sha256": "4264af6b63bcc1b63705c41b11f0eea457e22bdd32be8f2073684084812d6938",
+      "faction": "ark",
+      "role": "hq",
+      "footprint": [
+        2,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "ark/generator.glb",
+      "triangles": 892,
+      "vertices": 2676,
+      "bounds": {
+        "min": [
+          -0.425,
+          0.0,
+          -0.428
+        ],
+        "max": [
+          0.425,
+          0.69,
+          0.428
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 89816,
+      "sha256": "a5d8c7efbecc1b40b69400f6189c9509445c359f11331c7f5166dcd558e50d58",
+      "geometry_sha256": "29d725b2f7999c7bca69c2180eeb9090535f88dfc07f0efe480c9473e8a3f2a2",
+      "faction": "ark",
+      "role": "generator",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "ark/refinery.glb",
+      "triangles": 1496,
+      "vertices": 4488,
+      "bounds": {
+        "min": [
+          -0.925,
+          0.0,
+          -0.91
+        ],
+        "max": [
+          0.925,
+          0.95,
+          0.91
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 147752,
+      "sha256": "ff020f3261f647dabdb393dde085b494175f5f60eee209d32ec0376285be8d90",
+      "geometry_sha256": "d39027d795819f434382f8b31a6319573451d9eaddb4497e656a2ca7cd3973d3",
+      "faction": "ark",
+      "role": "refinery",
+      "footprint": [
+        2,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "ark/factory.glb",
+      "triangles": 1152,
+      "vertices": 3456,
+      "bounds": {
+        "min": [
+          -1.425,
+          0.0,
+          -0.91
+        ],
+        "max": [
+          1.425,
+          0.875,
+          0.91
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 114748,
+      "sha256": "88ac8e73f3ccb0b31a51a2d1cad4790713e93a6456d5eba424548ded60ed1d84",
+      "geometry_sha256": "7c71ce0fb4be7fdbb2ecb754775b235ecf7606bd9589c24ec822d7c833cd53e8",
+      "faction": "ark",
+      "role": "factory",
+      "footprint": [
+        3,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "ark/scout.glb",
+      "triangles": 804,
+      "vertices": 2412,
+      "bounds": {
+        "min": [
+          -0.325,
+          0.0,
+          -0.35
+        ],
+        "max": [
+          0.325,
+          0.65,
+          0.35
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 81332,
+      "sha256": "30a44c9223a73579ef83ba03963ab4813d56317b617481c5938bab0efbd1bc0a",
+      "geometry_sha256": "c032f75819b712d33a261a3b11dc466f230c5701331af951c3d6a5326429ca9d",
+      "faction": "ark",
+      "role": "scout",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "ark/rover.glb",
+      "triangles": 856,
+      "vertices": 2568,
+      "bounds": {
+        "min": [
+          -0.325,
+          0.0,
+          -0.39
+        ],
+        "max": [
+          0.325,
+          0.5375,
+          0.39
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 85588,
+      "sha256": "ab51be7739fa242b230f1c70dcfa46e5893d9f255209f5848b2bc3b70e240d93",
+      "geometry_sha256": "7a37571d6069f469a1789e913bda8d289d2243e2af1779e8e3647324f5891afe",
+      "faction": "ark",
+      "role": "rover",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "ark/harvester.glb",
+      "triangles": 976,
+      "vertices": 2928,
+      "bounds": {
+        "min": [
+          -0.325,
+          0.0,
+          -0.407415
+        ],
+        "max": [
+          0.325,
+          0.5725,
+          0.407415
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 97164,
+      "sha256": "99e8e83fd0884836913e547e8b9126d5fcabc7f7aa7a300d82e95aea321e7545",
+      "geometry_sha256": "63b97c54f852b76c5b256c376ad08a8f69c1b6fa8b351e1845c5c3084a0afd52",
+      "faction": "ark",
+      "role": "harvester",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "ark/warden.glb",
+      "triangles": 900,
+      "vertices": 2700,
+      "bounds": {
+        "min": [
+          -0.325,
+          0.0,
+          -0.38963
+        ],
+        "max": [
+          0.325,
+          0.587885,
+          0.38963
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 89868,
+      "sha256": "403d3df587b7b8a03513b4b01de1b38494095302738c2ce94a522313d8a2320f",
+      "geometry_sha256": "32a00fe70ea99157077284aa6e76c747b17d26c2b1337ff150e5898ce1b1af2e",
+      "faction": "ark",
+      "role": "warden",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "meridian/hq.glb",
+      "triangles": 1000,
+      "vertices": 3000,
+      "bounds": {
+        "min": [
+          -0.925,
+          0.0,
+          -0.94
+        ],
+        "max": [
+          0.925,
+          1.225,
+          0.94
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 100400,
+      "sha256": "f05ab9b4473df778aece09609551f219b111ab3df91db9019cbfb83d28314303",
+      "geometry_sha256": "c1d97da33eba4c611e8508b2224a0d19ddae06ae3ea261b15bd44a217899d2c9",
+      "faction": "meridian",
+      "role": "hq",
+      "footprint": [
+        2,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "meridian/generator.glb",
+      "triangles": 800,
+      "vertices": 2400,
+      "bounds": {
+        "min": [
+          -0.422122,
+          0.0,
+          -0.44
+        ],
+        "max": [
+          0.422122,
+          0.844244,
+          0.44
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 81248,
+      "sha256": "071182890b9ab522cc2ec3edba4893c65520983bcf447b606b14e40ee6300650",
+      "geometry_sha256": "76888745f04099357076bff6dae47f0616424dd70085c5f4525eb22226e47557",
+      "faction": "meridian",
+      "role": "generator",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "meridian/refinery.glb",
+      "triangles": 1024,
+      "vertices": 3072,
+      "bounds": {
+        "min": [
+          -0.925,
+          0.0,
+          -0.94
+        ],
+        "max": [
+          0.925,
+          1.0,
+          0.94
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 102688,
+      "sha256": "e676d589f4e48abf7f98fd120fcdece09c1dc634cb514c18beb9c03e551d6705",
+      "geometry_sha256": "8651dd8ea8fcec38c9540bace4e3eba87f1be918d9c19103ac2abbe5842674d8",
+      "faction": "meridian",
+      "role": "refinery",
+      "footprint": [
+        2,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "meridian/factory.glb",
+      "triangles": 1016,
+      "vertices": 3048,
+      "bounds": {
+        "min": [
+          -1.425,
+          0.0,
+          -0.94
+        ],
+        "max": [
+          1.425,
+          0.915,
+          0.94
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 101912,
+      "sha256": "81bbf6d612065c89970401851ad8ac61ea1804d364867191703a37aeef844284",
+      "geometry_sha256": "e4a2eb2516bfacb3ca86ddb4673daa743d37faf909405325a008cbf17c54a13d",
+      "faction": "meridian",
+      "role": "factory",
+      "footprint": [
+        3,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "meridian/scout.glb",
+      "triangles": 828,
+      "vertices": 2484,
+      "bounds": {
+        "min": [
+          -0.405,
+          0.0,
+          -0.3925
+        ],
+        "max": [
+          0.405,
+          0.455,
+          0.3925
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 82952,
+      "sha256": "41924f6535318770f28d9642322dbdf49f5e7f37dd945a7edd31a6c0226d339f",
+      "geometry_sha256": "896a808ed80de5ea4a718f50fe15253b443478fc0b5419020a30cd8887d91726",
+      "faction": "meridian",
+      "role": "scout",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "meridian/rover.glb",
+      "triangles": 948,
+      "vertices": 2844,
+      "bounds": {
+        "min": [
+          -0.405,
+          0.0,
+          -0.4
+        ],
+        "max": [
+          0.405,
+          0.5025,
+          0.4
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 94504,
+      "sha256": "bb0e9e0f5f8683f4ab649c92f99a217ab44e16100d39f3ee800286a1d339cb24",
+      "geometry_sha256": "bd6469d2b3d835d5fc1614230b2566ebdab14c66ff1a6904694ba1b7ba8ad383",
+      "faction": "meridian",
+      "role": "rover",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "meridian/harvester.glb",
+      "triangles": 1100,
+      "vertices": 3300,
+      "bounds": {
+        "min": [
+          -0.405,
+          0.0,
+          -0.417415
+        ],
+        "max": [
+          0.405,
+          0.5375,
+          0.417415
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 109168,
+      "sha256": "c6dde2670df07b6402f5994c0d825999bd8e9c5cfde8533d931569b4b2a8a2c1",
+      "geometry_sha256": "427473f8689d2c55111a95a9ea8f6a8faed966764d7f9ed859b67272e6c077ae",
+      "faction": "meridian",
+      "role": "harvester",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "meridian/warden.glb",
+      "triangles": 1024,
+      "vertices": 3072,
+      "bounds": {
+        "min": [
+          -0.405,
+          0.0,
+          -0.39963
+        ],
+        "max": [
+          0.405,
+          0.552885,
+          0.39963
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 101844,
+      "sha256": "6610ec91242a848ad7d4e34589e9756a7788de51c8121f0040c1b99938dd5210",
+      "geometry_sha256": "8afa672f7e39c2ffb8a697608d562b47f1f8a77e9c6368570f57f897033cd616",
+      "faction": "meridian",
+      "role": "warden",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "concord/hq.glb",
+      "triangles": 1608,
+      "vertices": 4824,
+      "bounds": {
+        "min": [
+          -0.91,
+          0.0,
+          -0.91
+        ],
+        "max": [
+          0.91,
+          1.225,
+          0.91
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 158528,
+      "sha256": "49cdd84c89e1390fa2939096d1b656b65ebf6fa91cc2882724bf57fbf0e8c43a",
+      "geometry_sha256": "bd47baa553d9d5181ffdf9243e29d2beb1d8c5e4499743979125d0eeb7d2055b",
+      "faction": "concord",
+      "role": "hq",
+      "footprint": [
+        2,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "concord/generator.glb",
+      "triangles": 1332,
+      "vertices": 3996,
+      "bounds": {
+        "min": [
+          -0.416,
+          0.0,
+          -0.428
+        ],
+        "max": [
+          0.416,
+          0.705189,
+          0.428
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 132216,
+      "sha256": "28039b3fe198a9f332392cbbc74762cae79772a0ede3dee961fd490d619d407c",
+      "geometry_sha256": "7ee4c72f7d461809188df1ee8c6f1a40d6d806e578bf82e9533aacff472102b1",
+      "faction": "concord",
+      "role": "generator",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "concord/refinery.glb",
+      "triangles": 1744,
+      "vertices": 5232,
+      "bounds": {
+        "min": [
+          -0.91,
+          0.0,
+          -0.91
+        ],
+        "max": [
+          0.91,
+          0.972798,
+          0.91
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 171628,
+      "sha256": "7ed5471ea4f03418de08409e5345ef6f6694143c13a236a06c2e2d5c301344a1",
+      "geometry_sha256": "d26775cb3fd96f611169b791bf311eeffe2a82f1ab01538ccbce67e95da727db",
+      "faction": "concord",
+      "role": "refinery",
+      "footprint": [
+        2,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "concord/factory.glb",
+      "triangles": 1552,
+      "vertices": 4656,
+      "bounds": {
+        "min": [
+          -1.41,
+          0.0,
+          -0.91
+        ],
+        "max": [
+          1.41,
+          1.11614,
+          0.91
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 153232,
+      "sha256": "c24160e70e6577b335c8b4d61e7d64f74123957f01270bc5b18038061c4ab720",
+      "geometry_sha256": "255fa5b084c7a195d65226f9836b379d8cef539100d812c2766d490ddb5cd031",
+      "faction": "concord",
+      "role": "factory",
+      "footprint": [
+        3,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "concord/scout.glb",
+      "triangles": 1020,
+      "vertices": 3060,
+      "bounds": {
+        "min": [
+          -0.38,
+          0.0,
+          -0.35
+        ],
+        "max": [
+          0.38,
+          0.433,
+          0.35
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 101464,
+      "sha256": "d8434fcd5c7dae6b2bb71c37189c6986f513c5b5f90daca8bc04f5bba5b1e64b",
+      "geometry_sha256": "1a815d22712a017492f0c1466d647b0106f74510ee529c97a7a96666d509356d",
+      "faction": "concord",
+      "role": "scout",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "concord/rover.glb",
+      "triangles": 1004,
+      "vertices": 3012,
+      "bounds": {
+        "min": [
+          -0.38,
+          0.0,
+          -0.37
+        ],
+        "max": [
+          0.38,
+          0.428,
+          0.37
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 99912,
+      "sha256": "d68bd75628a219288eafd143e6e3ed64add0e76f8a2558e4c7c5e76c10dd609c",
+      "geometry_sha256": "7e2cb88b58d7fbdea11155760bdea7b2b6ff7e9940da8febd8e2b28f26cb0f26",
+      "faction": "concord",
+      "role": "rover",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "concord/harvester.glb",
+      "triangles": 1048,
+      "vertices": 3144,
+      "bounds": {
+        "min": [
+          -0.38,
+          0.0,
+          -0.37928
+        ],
+        "max": [
+          0.38,
+          0.5025,
+          0.37928
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 104220,
+      "sha256": "7e823f6a96bcffd4de9076e4eccf1a000eebfc5f9dafd5809dd9f7e810380684",
+      "geometry_sha256": "bd0c7e33e6cb31e53b0bcddd5fbf8c3c1782fe2b4be4237ecc572106dd0b5486",
+      "faction": "concord",
+      "role": "harvester",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "concord/warden.glb",
+      "triangles": 1100,
+      "vertices": 3300,
+      "bounds": {
+        "min": [
+          -0.38,
+          0.0,
+          -0.3575
+        ],
+        "max": [
+          0.38,
+          0.437661,
+          0.3575
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 109164,
+      "sha256": "0f28fd537b288734960ef8cc45b42b4f33f9052740e085ab516e888f2e5cd11d",
+      "geometry_sha256": "02f55e4659848ada138d8b645aed936cfa521f930b201e0a521ef7ccb1de1419",
+      "faction": "concord",
+      "role": "warden",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "frontier/hq.glb",
+      "triangles": 1032,
+      "vertices": 3096,
+      "bounds": {
+        "min": [
+          -0.91,
+          0.0,
+          -0.91
+        ],
+        "max": [
+          0.91,
+          1.225,
+          0.91
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 103252,
+      "sha256": "3602fa582cce7cca9022bad41a350aea4d232062c4d67d32660acf5cdfdba3db",
+      "geometry_sha256": "3d2d89d590ad8c8333290ce951aeca56a9c76a1564257ebbe832ad214933ac6e",
+      "faction": "frontier",
+      "role": "hq",
+      "footprint": [
+        2,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "frontier/generator.glb",
+      "triangles": 808,
+      "vertices": 2424,
+      "bounds": {
+        "min": [
+          -0.416,
+          0.0,
+          -0.428
+        ],
+        "max": [
+          0.416,
+          0.7,
+          0.428
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 81864,
+      "sha256": "d1568b16c6ab17973d91202575b54b08bd2df00afa585b19d0c6e1c8ddd20d43",
+      "geometry_sha256": "de85be2785da6ce74845639cfd2356c5db88da8eb76a064946ad13aa6c634130",
+      "faction": "frontier",
+      "role": "generator",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "frontier/refinery.glb",
+      "triangles": 1456,
+      "vertices": 4368,
+      "bounds": {
+        "min": [
+          -0.91,
+          0.0,
+          -0.91
+        ],
+        "max": [
+          0.91,
+          1.03,
+          0.91
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 144012,
+      "sha256": "a002f1434118dee6981c38e1be18aae0cb738aede3a45d8c9f38302f96b6cde1",
+      "geometry_sha256": "b9f8d99dedb66088d8ce42af4cd46cae264d7f3b8a92ecd23efe234fcc470b92",
+      "faction": "frontier",
+      "role": "refinery",
+      "footprint": [
+        2,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "frontier/factory.glb",
+      "triangles": 1108,
+      "vertices": 3324,
+      "bounds": {
+        "min": [
+          -1.41,
+          0.0,
+          -0.91
+        ],
+        "max": [
+          1.41,
+          1.089,
+          0.91
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 110548,
+      "sha256": "acaac4d566b7bc1c43ac7ea1e86e5f23b4e8c976deeb13b61e689dac4998eda7",
+      "geometry_sha256": "15b1c9002e4803ea93eae5c209ac821711758189eef2f05cf720887a3950238f",
+      "faction": "frontier",
+      "role": "factory",
+      "footprint": [
+        3,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "frontier/scout.glb",
+      "triangles": 1016,
+      "vertices": 3048,
+      "bounds": {
+        "min": [
+          -0.335,
+          0.0,
+          -0.36
+        ],
+        "max": [
+          0.335,
+          0.6275,
+          0.36
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 101700,
+      "sha256": "acafc387be583bf95519eba8cc746b98bd839d0b2f28b99c528dae6b92949e26",
+      "geometry_sha256": "9407f8070459b91a59aca5ce0852265c70e52180498db980a9afc4e2ea04afac",
+      "faction": "frontier",
+      "role": "scout",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "frontier/rover.glb",
+      "triangles": 1100,
+      "vertices": 3300,
+      "bounds": {
+        "min": [
+          -0.335,
+          0.0,
+          -0.395
+        ],
+        "max": [
+          0.335,
+          0.5375,
+          0.395
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 109048,
+      "sha256": "d579d98dc979def01c688fc773ee391a8127340adbcc18d599e19fa336877e88",
+      "geometry_sha256": "70c89dae2e0fd8545d2ed808d4b0d38242f4db781182e4e64b590643a21ef459",
+      "faction": "frontier",
+      "role": "rover",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "frontier/harvester.glb",
+      "triangles": 1220,
+      "vertices": 3660,
+      "bounds": {
+        "min": [
+          -0.335,
+          0.0,
+          -0.412415
+        ],
+        "max": [
+          0.335,
+          0.5725,
+          0.412415
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 120652,
+      "sha256": "ef4edbc86f713658bd41a5fcb478e12aa2b36cd33b87e9783f02c3ba4bc1f259",
+      "geometry_sha256": "b77f22efd9f4c51272a3c13af7e3f7ac7c21176ee8e683f4fb9553c9f77c0288",
+      "faction": "frontier",
+      "role": "harvester",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "frontier/warden.glb",
+      "triangles": 1184,
+      "vertices": 3552,
+      "bounds": {
+        "min": [
+          -0.335,
+          0.0,
+          -0.39463
+        ],
+        "max": [
+          0.335,
+          0.587885,
+          0.39463
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 117192,
+      "sha256": "9a1b0c517d7a9799f5aa4687c1e6934b7917803f57f389eeedc034262ac4eee8",
+      "geometry_sha256": "660b4e2582dd95c8306944741af826b84710943fefdd83274490cb85d7cd1056",
+      "faction": "frontier",
+      "role": "warden",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "mycel/hq.glb",
+      "triangles": 1360,
+      "vertices": 4080,
+      "bounds": {
+        "min": [
+          -0.91,
+          0.0,
+          -0.91
+        ],
+        "max": [
+          0.91,
+          1.225,
+          0.91
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 134808,
+      "sha256": "e085498bf3f13e76bcb787ed2bbd31d3c437289a847b1241cb4d97246b1c95f0",
+      "geometry_sha256": "8314a84464a60f67ffa1009a44e6fe576a70067933bdde2d894fbf98d7da3626",
+      "faction": "mycel",
+      "role": "hq",
+      "footprint": [
+        2,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "mycel/generator.glb",
+      "triangles": 1172,
+      "vertices": 3516,
+      "bounds": {
+        "min": [
+          -0.416,
+          0.0,
+          -0.428
+        ],
+        "max": [
+          0.416,
+          0.917561,
+          0.428
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 116876,
+      "sha256": "e3fe426a9bca071a215ecf98879979e74d09be30d42cf7d15295eac385cadd5d",
+      "geometry_sha256": "cac9238661cffa9ea598e36a42d01190d631f80fe6dc5c24ba84b2bfa7623cd4",
+      "faction": "mycel",
+      "role": "generator",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "mycel/refinery.glb",
+      "triangles": 1640,
+      "vertices": 4920,
+      "bounds": {
+        "min": [
+          -0.91,
+          0.0,
+          -0.91
+        ],
+        "max": [
+          0.91,
+          0.78,
+          0.91
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 161732,
+      "sha256": "5650e317235e602f6d53cd160aaa42f06c0f223e96fabcb47eab2a64fdbae6fd",
+      "geometry_sha256": "7aa664dfe09a860d362fa6999ca7c718a701d0af318a0d1f2fc706f9fef4a907",
+      "faction": "mycel",
+      "role": "refinery",
+      "footprint": [
+        2,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "mycel/factory.glb",
+      "triangles": 1572,
+      "vertices": 4716,
+      "bounds": {
+        "min": [
+          -1.41,
+          0.0,
+          -0.91
+        ],
+        "max": [
+          1.41,
+          0.992967,
+          0.91
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 155188,
+      "sha256": "b0d808b0799ceeefd810adf5db6e244b00f07163793fd0d98ab929c3240a046d",
+      "geometry_sha256": "2ea8567f6300d5dbda6e3b792d60d7ae30a4d9e1055ef6ea0f21d0e9d4421f30",
+      "faction": "mycel",
+      "role": "factory",
+      "footprint": [
+        3,
+        2
+      ],
+      "lod": 0
+    },
+    {
+      "file": "mycel/scout.glb",
+      "triangles": 1180,
+      "vertices": 3540,
+      "bounds": {
+        "min": [
+          -0.41132,
+          0.0,
+          -0.384643
+        ],
+        "max": [
+          0.41132,
+          0.59558,
+          0.384643
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 116924,
+      "sha256": "3dcf5a74776106b8e21f59ba8618e1ba82d8b45e59a2d77eab71939674f093d7",
+      "geometry_sha256": "a52c2e68b563926dd41bc514783ade3946b6b2e79b176956961be032bf08bf6f",
+      "faction": "mycel",
+      "role": "scout",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "mycel/rover.glb",
+      "triangles": 1272,
+      "vertices": 3816,
+      "bounds": {
+        "min": [
+          -0.41132,
+          0.0,
+          -0.406878
+        ],
+        "max": [
+          0.41132,
+          0.5125,
+          0.406878
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 125740,
+      "sha256": "95bfaede3087934e0c1c8bf09520f735b63fea2909c5552004646c580dc2a05e",
+      "geometry_sha256": "2fbe7f1ef361364d79c3545aba797a3ac52aa18b855c5dee9d3285f6393ed132",
+      "faction": "mycel",
+      "role": "rover",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "mycel/harvester.glb",
+      "triangles": 1228,
+      "vertices": 3684,
+      "bounds": {
+        "min": [
+          -0.41132,
+          0.0,
+          -0.391547
+        ],
+        "max": [
+          0.41132,
+          0.5925,
+          0.391547
+        ]
+      },
+      "materials": [
+        "dark",
+        "signal",
+        "trim"
+      ],
+      "bytes": 120728,
+      "sha256": "0d977d573e34a01accfb665c848ea8f2f36fb7ec8e4f17c0773d7a909c61cd2d",
+      "geometry_sha256": "bb48d32fb81c1dbf868c3efe5631ac01fa56145be76009208fbdb3b14005a683",
+      "faction": "mycel",
+      "role": "harvester",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "mycel/warden.glb",
+      "triangles": 1532,
+      "vertices": 4596,
+      "bounds": {
+        "min": [
+          -0.41132,
+          0.0,
+          -0.401527
+        ],
+        "max": [
+          0.41132,
+          0.564035,
+          0.401527
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 150720,
+      "sha256": "c1f8272166b1bcbb0a7cbcb7e07f490f7af0c49a7f0bc10b7f8112d6021f124f",
+      "geometry_sha256": "d82f09ed6ada3e416f5bfc41dd351439ddb50d6d61533ca7a5017ffa18c9b5e7",
+      "faction": "mycel",
+      "role": "warden",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "props/tree_broadleaf.glb",
+      "triangles": 232,
+      "vertices": 696,
+      "bounds": {
+        "min": [
+          -0.4,
+          0.0,
+          -0.337695
+        ],
+        "max": [
+          0.4,
+          1.19108,
+          0.337695
+        ]
+      },
+      "materials": [
+        "bark_trunk",
+        "foliage_leaf",
+        "foliage_shadow"
+      ],
+      "bytes": 25064,
+      "sha256": "69072026256e750a518d5c5f72118eb087411ab82ad304a97fbf3ddc9b080955",
+      "geometry_sha256": "409ffcaf5a02cbf2550e6e6e8592cbe47247c498be557506e8e2f598beee9b28",
+      "kind": "tree_broadleaf",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "props/tree_conifer.glb",
+      "triangles": 100,
+      "vertices": 300,
+      "bounds": {
+        "min": [
+          -0.294828,
+          0.0,
+          -0.31
+        ],
+        "max": [
+          0.294828,
+          1.35,
+          0.31
+        ]
+      },
+      "materials": [
+        "bark_trunk",
+        "foliage_leaf",
+        "foliage_shadow"
+      ],
+      "bytes": 12240,
+      "sha256": "7ee9175e5fb81416dd2b4ea250f28c2f6927a411175dcfab0fae713cc5b89dc3",
+      "geometry_sha256": "2e55761bc5a17e85c33cc3a680b6f343af133b7dfbe425df6350801206e5fab1",
+      "kind": "tree_conifer",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "props/shrub.glb",
+      "triangles": 144,
+      "vertices": 432,
+      "bounds": {
+        "min": [
+          -0.380714,
+          0.0,
+          -0.336113
+        ],
+        "max": [
+          0.380714,
+          0.345,
+          0.336113
+        ]
+      },
+      "materials": [
+        "foliage_leaf",
+        "foliage_shadow"
+      ],
+      "bytes": 15824,
+      "sha256": "7f6eea3321d7c9537d82d3d9ad22ae16e165741bab63e0b121d9b89a309a1dce",
+      "geometry_sha256": "8189e072ee31da7cc14a5eafcffd67d11acf7d78ff580dbe3ece2b53f0a331e1",
+      "kind": "shrub",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "props/boulder.glb",
+      "triangles": 114,
+      "vertices": 342,
+      "bounds": {
+        "min": [
+          -0.387851,
+          0.0,
+          -0.347242
+        ],
+        "max": [
+          0.387851,
+          0.57,
+          0.347242
+        ]
+      },
+      "materials": [
+        "stone"
+      ],
+      "bytes": 12160,
+      "sha256": "5799257d1c33703887859bd031236749f198e04f7e8603dd11cdd28699b5c737",
+      "geometry_sha256": "2036ac0944ca14c53581c3c2e2fe8ec984be7d263bf7186a010af84d72aaa82b",
+      "kind": "boulder",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "props/basalt_spire.glb",
+      "triangles": 120,
+      "vertices": 360,
+      "bounds": {
+        "min": [
+          -0.363376,
+          0.0,
+          -0.303826
+        ],
+        "max": [
+          0.363376,
+          0.815142,
+          0.303826
+        ]
+      },
+      "materials": [
+        "basalt"
+      ],
+      "bytes": 12748,
+      "sha256": "10b9e2e52c0df88c4230387d47f58b49343ec60f190044241d5b1bb3d3648a5b",
+      "geometry_sha256": "266694d0c9f8eba4751dc7d67856d5bbff01fa1555b5cce44ea6b48b22bd5503",
+      "kind": "basalt_spire",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "props/ice_spire.glb",
+      "triangles": 112,
+      "vertices": 336,
+      "bounds": {
+        "min": [
+          -0.322375,
+          0.0,
+          -0.284885
+        ],
+        "max": [
+          0.322375,
+          0.949057,
+          0.284885
+        ]
+      },
+      "materials": [
+        "ice"
+      ],
+      "bytes": 11968,
+      "sha256": "bdfe3e41450b067b2ff50a8a110d2564658ad3948387c1b329a30b9e2a412a86",
+      "geometry_sha256": "e2a2cb14c76422fad07a4c1c0d1048f903e64cf0b86f31c325c47222be155c59",
+      "kind": "ice_spire",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "props/container.glb",
+      "triangles": 116,
+      "vertices": 348,
+      "bounds": {
+        "min": [
+          -0.374,
+          0.0,
+          -0.23
+        ],
+        "max": [
+          0.374,
+          0.41,
+          0.23
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "trim"
+      ],
+      "bytes": 13676,
+      "sha256": "d5770887e4c5c272d23bc1039c7b6210c0e4a9bb3b6f87dd898b0e119f23d9f9",
+      "geometry_sha256": "2a6dd3d3babdfd9eba150ab47d4bda39aa75f25644d6fd8cee2b9e0ae94f2f26",
+      "kind": "container",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "props/antenna.glb",
+      "triangles": 248,
+      "vertices": 744,
+      "bounds": {
+        "min": [
+          -0.25,
+          0.0,
+          -0.16
+        ],
+        "max": [
+          0.25,
+          1.0775,
+          0.16
+        ]
+      },
+      "materials": [
+        "dark",
+        "hull",
+        "signal",
+        "trim"
+      ],
+      "bytes": 27136,
+      "sha256": "089a24ace43bc0033de6fe3e8dd083355a183ad3f735b22a1ab53165143ceadc",
+      "geometry_sha256": "06aaaec8a4155867d5d5681acd973becaecb4a99b32e29243ee73a5f79693b78",
+      "kind": "antenna",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "props/ruin.glb",
+      "triangles": 136,
+      "vertices": 408,
+      "bounds": {
+        "min": [
+          -0.395,
+          0.0,
+          -0.325
+        ],
+        "max": [
+          0.395,
+          0.57,
+          0.325
+        ]
+      },
+      "materials": [
+        "hull",
+        "stone"
+      ],
+      "bytes": 14924,
+      "sha256": "fc945cdc262b5687075105a00a5f85e281c1e628ddb50a496b1d03e2e741e0ac",
+      "geometry_sha256": "f2d275ea0e2d75d7cfc8ed1eefb4b5899069ff4d2150baaf1670f6d50ebbd15e",
+      "kind": "ruin",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    },
+    {
+      "file": "props/habitat.glb",
+      "triangles": 220,
+      "vertices": 660,
+      "bounds": {
+        "min": [
+          -0.38,
+          0.0,
+          -0.3245
+        ],
+        "max": [
+          0.38,
+          0.505,
+          0.3245
+        ]
+      },
+      "materials": [
+        "dark",
+        "glass",
+        "hull",
+        "trim"
+      ],
+      "bytes": 24448,
+      "sha256": "a53d106b1009bd85a277db17c269049c855f6bb1fc50a7256ef6584d0df95102",
+      "geometry_sha256": "e876b24286230d53bc9a8ae0c71ccf77c12a2ace119d3f72e3493982eb31dcec",
+      "kind": "habitat",
+      "footprint": [
+        1,
+        1
+      ],
+      "lod": 0
+    }
+  ],
+  "textures": [
+    {
+      "file": "materials/grass_albedo.png",
+      "surface": "grass",
+      "channel": "albedo",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 208091,
+      "sha256": "7bea63c33d47e39ba8d1e221260750d1f70dfbc53fb2071bd09cc3e9f26c928f"
+    },
+    {
+      "file": "materials/grass_normal.png",
+      "surface": "grass",
+      "channel": "normal",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 597743,
+      "sha256": "5952843365a1538f97fdb0025d0883d2b717b25d6b4b638857ca20e5f32e1d6a"
+    },
+    {
+      "file": "materials/grass_orm.png",
+      "surface": "grass",
+      "channel": "orm",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 181564,
+      "sha256": "5c3f57ce04c00cd3673a14c56a6bf72087d1cc4a0178fdeaefb6296db8de402b"
+    },
+    {
+      "file": "materials/soil_albedo.png",
+      "surface": "soil",
+      "channel": "albedo",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 174462,
+      "sha256": "3a932fb6f8302755e6eb10a18e0a4826e7819f3a4d1fa59d11b6f600d9986f33"
+    },
+    {
+      "file": "materials/soil_normal.png",
+      "surface": "soil",
+      "channel": "normal",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 580917,
+      "sha256": "608ba0189fddf890b9ffcc9fa93c4d621a6ddd406c400c52d02b7395475fc73a"
+    },
+    {
+      "file": "materials/soil_orm.png",
+      "surface": "soil",
+      "channel": "orm",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 169402,
+      "sha256": "dfd5036848fab3976eb1290e2634c48852f5d97a6c7aba4284f63f297664a89e"
+    },
+    {
+      "file": "materials/sand_albedo.png",
+      "surface": "sand",
+      "channel": "albedo",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 206685,
+      "sha256": "c545400b9e8031d5a65b72f9dcd0f543eb3e13413b3b4af14f38bcc4292a091e"
+    },
+    {
+      "file": "materials/sand_normal.png",
+      "surface": "sand",
+      "channel": "normal",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 582844,
+      "sha256": "e71e3322824423416f09f33fba61d4799aee284bdab64890351eae15a938d121"
+    },
+    {
+      "file": "materials/sand_orm.png",
+      "surface": "sand",
+      "channel": "orm",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 172843,
+      "sha256": "d47965183ae9c6ba1e933e3564156a1a13031ac87aaf5d2afaec9be39447c489"
+    },
+    {
+      "file": "materials/basalt_albedo.png",
+      "surface": "basalt",
+      "channel": "albedo",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 164004,
+      "sha256": "02a9655b3b7e697e5110a37241af6b37bfaa2029e411a682932d5214ef780477"
+    },
+    {
+      "file": "materials/basalt_normal.png",
+      "surface": "basalt",
+      "channel": "normal",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 593234,
+      "sha256": "93563aba92cdf45d2ab35b78d29ba643d91fe3a7d9232b5bbd94bef4d4452228"
+    },
+    {
+      "file": "materials/basalt_orm.png",
+      "surface": "basalt",
+      "channel": "orm",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 181327,
+      "sha256": "07ff9e16eb5d8ceec754407c6294231c6188cf9168f8989d15fae85f9434353a"
+    },
+    {
+      "file": "materials/ice_albedo.png",
+      "surface": "ice",
+      "channel": "albedo",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 249382,
+      "sha256": "54abf1e11415888e83146f666c02feee97a424a31347b9355525b2ff4fab0084"
+    },
+    {
+      "file": "materials/ice_normal.png",
+      "surface": "ice",
+      "channel": "normal",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 590543,
+      "sha256": "7012aac12521fc09d7614c12d5a46adc16ed146f39ecc51b3a3fb8253d83b670"
+    },
+    {
+      "file": "materials/ice_orm.png",
+      "surface": "ice",
+      "channel": "orm",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 179077,
+      "sha256": "516f1474f967ddd1634e1a1910758e03084e19a7081ba1bd0240c5f654183ae5"
+    },
+    {
+      "file": "materials/concrete_albedo.png",
+      "surface": "concrete",
+      "channel": "albedo",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 183915,
+      "sha256": "0a672059bce221aa9196624f70bd0c5be0d6ca33d87de5ed11b8cdcd28ba75ad"
+    },
+    {
+      "file": "materials/concrete_normal.png",
+      "surface": "concrete",
+      "channel": "normal",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 584699,
+      "sha256": "5de3232ba736867e2b0e5d5c5d1b9b233de9d041d6cb27913ad35e6b3abdd4a4"
+    },
+    {
+      "file": "materials/concrete_orm.png",
+      "surface": "concrete",
+      "channel": "orm",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 175322,
+      "sha256": "40f644a8278459ffce0e981258c23b592cea947488ece1800fb9670ea2a63a03"
+    },
+    {
+      "file": "materials/metal_albedo.png",
+      "surface": "metal",
+      "channel": "albedo",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 212189,
+      "sha256": "79ef5a9d4ebaea52f6f67f163a998fe22a77a6717f60662b7030185bf86dd2af"
+    },
+    {
+      "file": "materials/metal_normal.png",
+      "surface": "metal",
+      "channel": "normal",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 588772,
+      "sha256": "a9aa9d039fdcce2bf9d3fffa5343b823a644711e7d0d242eca0593bbbb57dbd2"
+    },
+    {
+      "file": "materials/metal_orm.png",
+      "surface": "metal",
+      "channel": "orm",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 178178,
+      "sha256": "dd64b04c1158523f2ae7b8fee3f8b98a9b74fff0963c04c6e36519e2051ac1b7"
+    },
+    {
+      "file": "materials/regolith_albedo.png",
+      "surface": "regolith",
+      "channel": "albedo",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 187979,
+      "sha256": "6c82795ef70e94b1d4d10d47108227d9203b7df0386d367c76d4d2ced444e01e"
+    },
+    {
+      "file": "materials/regolith_normal.png",
+      "surface": "regolith",
+      "channel": "normal",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 581588,
+      "sha256": "fcd5227e3e7d5cfb290e9098600449237e0dd1f4595449d6abcbacc395c50a17"
+    },
+    {
+      "file": "materials/regolith_orm.png",
+      "surface": "regolith",
+      "channel": "orm",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 170028,
+      "sha256": "b3d5fd27b83300ae9f86bf1ddd4e3a5f1d344f65452474593a8655119d64ef85"
+    },
+    {
+      "file": "materials/water_albedo.png",
+      "surface": "water",
+      "channel": "albedo",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 212719,
+      "sha256": "f5e2e1089c7f3c280528efef21dc64ffb5bb07d4da69c39e1426dd725e1ed801"
+    },
+    {
+      "file": "materials/water_normal.png",
+      "surface": "water",
+      "channel": "normal",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 192010,
+      "sha256": "98140a80f4a12295fb7bcd8c08f502872c65881e4b2721eeecc6c8d85914dd80"
+    },
+    {
+      "file": "materials/water_orm.png",
+      "surface": "water",
+      "channel": "orm",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 185092,
+      "sha256": "5d3b77567e82383eaea06c4f1778e64508159c93b15a210bf5fff91b8c435448"
+    },
+    {
+      "file": "materials/lava_albedo.png",
+      "surface": "lava",
+      "channel": "albedo",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 190437,
+      "sha256": "790a75293cfd7cb723a265728ea111d5c8a8d438d0b88152548c2d23b2960a34"
+    },
+    {
+      "file": "materials/lava_normal.png",
+      "surface": "lava",
+      "channel": "normal",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 593234,
+      "sha256": "93563aba92cdf45d2ab35b78d29ba643d91fe3a7d9232b5bbd94bef4d4452228"
+    },
+    {
+      "file": "materials/lava_orm.png",
+      "surface": "lava",
+      "channel": "orm",
+      "width": 512,
+      "height": 512,
+      "seamless_edges": true,
+      "bytes": 181178,
+      "sha256": "5f0e2a0375e7a3573e2998cc76a9bb570db00eef9c945ae5b40bffb0832186eb"
+    }
+  ],
+  "limitations": [
+    "Procedural development art, not C&C3 visual parity",
+    "LOD0 only; no authored LOD1 or rig",
+    "No animations or damage meshes",
+    "GPU and Android performance require separate measurement"
+  ]
+}

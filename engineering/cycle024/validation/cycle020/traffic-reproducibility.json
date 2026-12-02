@@ -1,0 +1,553 @@
+{
+  "byte_identical": true,
+  "cycle": 20,
+  "existing_output_refused": {
+    "bytes_unchanged": true,
+    "exit_code": 2
+  },
+  "program": "tools/rts_traffic_demo.py",
+  "program_sha256": "dd04bf13b4e56f5ce2061b386e73204f313cc715a5145b3fe9f2535bd84e6fb2",
+  "runs": [
+    {
+      "bytes": 384754,
+      "exit_code": 0,
+      "file": "cycle020_traffic_final_first.json",
+      "run": 1,
+      "sha256": "3c102d6c757fc315639da646def98570c1db104da4379606ae2583f28c11be0a"
+    },
+    {
+      "bytes": 384754,
+      "exit_code": 0,
+      "file": "cycle020_traffic_final_second.json",
+      "run": 2,
+      "sha256": "3c102d6c757fc315639da646def98570c1db104da4379606ae2583f28c11be0a"
+    }
+  ],
+  "source_sha256": {
+    "pulsarark_lab/__init__.py": "c18163685b54949a4aa7a39f6336f2b69df3fccad3699bdeba1f8d60fb839a1c",
+    "pulsarark_lab/android_policy.py": "55fc5b5ad9cb91eb20c7c3f34ae9453a16b1ce75daa3f5188893195f3927ce31",
+    "pulsarark_lab/battle_state.py": "9850606d6f40d32d194cbfe914d93694406910b15c21a41cf8dc0148ddbf7379",
+    "pulsarark_lab/body_materials.py": "88e7006299adc1774d6862d8cbb36f3c292f7adc04578d9101aceceec9cfcf2a",
+    "pulsarark_lab/celestial_profiles.py": "e93086420e2fdef4c8ba105e29501214be19705df86d1713106eb24a1849cdf6",
+    "pulsarark_lab/colony_specialization.py": "f4e685036c8d6af70fb7dd36b0e91c6c9518e9270d275d81aee3c6fb6650d1ab",
+    "pulsarark_lab/coordinates.py": "afe44e963608d2b39ae9301dec1019df070d93e2b16f48ba9baf2f46b32ca351",
+    "pulsarark_lab/diplomacy.py": "f6195ee869a033e654419f391e7e484d5d04bf57ed1aa56a18a56d5f3aab803c",
+    "pulsarark_lab/economy.py": "f8aceaad054a541ea6d1d92411718590be70f837e5881f307a3aca88c610d89f",
+    "pulsarark_lab/expeditions.py": "e74695e7ba94685ea30d507d32c4ab097c6261a78cf387c2e815789fbeb53d87",
+    "pulsarark_lab/exploration.py": "71f30d0c090933061ee8231f04a5634684bc3697e632e0e57b4ae9719aa406fe",
+    "pulsarark_lab/fleet.py": "324caa6da9a76acc76540c2427c2ce97fa9f3c89f0a87387bbef83b31f3481bf",
+    "pulsarark_lab/fleet_condition.py": "6dc24750dd1794550c6c9b99dcb74acc96758db969f6312e02ec2363e733a44f",
+    "pulsarark_lab/fleet_fitting.py": "7d83aa6a2c4173072aab2cd773379978254355b995892ad0686482099a350b9d",
+    "pulsarark_lab/fleet_roster.py": "b8ff495db4bb57111cbb00187476c9d01254cf1beff426840688d37af90e8168",
+    "pulsarark_lab/fleet_roster_state.py": "b92f9e38930775a022b1249c814cd395773407cd992a852df80f6a161f9d2d61",
+    "pulsarark_lab/frontier.py": "57520bfa67b26681fd8d9b8a71d731713ed3ff8117df77d146d2808ad96b9a8d",
+    "pulsarark_lab/galaxy.py": "101e762bf5642c2b7b5d3c7e97517ca473fdc91bee62955ca2a1bf5718e2d1dc",
+    "pulsarark_lab/lifecycle.py": "9f40b71a188194454549d7c4f724de9dd92968fd0c6c9f56659d815e9d2d811a",
+    "pulsarark_lab/living_world.py": "e97f0d6ef5c7a7ecb04568554c6ddc2e59443736a1763665cef642e578eaa24a",
+    "pulsarark_lab/merge_plan.py": "bc207fa626a0716bc47d23737df9ed3ffa5414093e3144d1c73c7963f579d017",
+    "pulsarark_lab/merge_rehearsal.py": "f3bc584e855ac7527e0700c51d60126da55b742fc86068b998063859a190d71f",
+    "pulsarark_lab/navigation.py": "0dc5da10165fd1e24170e61e827c61f0aef1f8c90e7a8776a0f14e68a5e8b340",
+    "pulsarark_lab/orbital_stations.py": "a5fd07aebf9d05a2f264413a2bf5e210e77cceb0a8af7ec07ff1db38bfb16879",
+    "pulsarark_lab/orbits.py": "b2d909cf19c24f65b91c82d9f7cfc8f1362914e81f7c2e9426b9f61856c05af1",
+    "pulsarark_lab/planet_rts.py": "f1a3f67cb5ece2e9e91ae5990bcc38324100695399bbad03c1ecd6e379f007f6",
+    "pulsarark_lab/planetary_autopilot.py": "0290d8824a3905c13780478187380394809383e076fc9e69723634e1edd5abc7",
+    "pulsarark_lab/planetary_combat.py": "331e3aad67865bce8aa90403dfa10cf7363289bbc602dbb3cf4f3a2e89f6e0d6",
+    "pulsarark_lab/planetary_layout.py": "934b9666197ffa9631b6c64f157a0cae04ed315d9cbd9cd83b85886bda6ce425",
+    "pulsarark_lab/planetary_logistics.py": "6e7299d94f9d71aa120bcebf6d27096b5f93d5bd0b44e070436725f89b2c119c",
+    "pulsarark_lab/planetary_movement.py": "2cd57fc34ace6c3da9eb0fc4f4478b7d6ec6639c82c99bccacf1cc759001a7c4",
+    "pulsarark_lab/planetary_operations.py": "948f6fff563b835231eda8412058ab105b0e6884a47303f7b57798d606c9a7d7",
+    "pulsarark_lab/planetary_spatial.py": "ca140c4f6b65ec978f2b0a2713a1dfb403f4929517489684b4f1fe0a22c974b2",
+    "pulsarark_lab/planetary_tactics.py": "9b842490969258a2c2edab39557642823dbd7a9bc622127cc3afecf68769a318",
+    "pulsarark_lab/planetary_terrain.py": "860992149874d19ae2d5c304bc3936d6d3103aaae3c360ea679be3fb56e46647",
+    "pulsarark_lab/production.py": "5a545efeb1162c071a6100f436387fc6dbce6e7561ff22d6cc03f936ab1a6963",
+    "pulsarark_lab/quests.py": "b75f1157080b8e2c17b9411edab29c4e10d6921a31092543fab503adf96b56b8",
+    "pulsarark_lab/refinery_service.py": "3866082f25774401fa1abd81329d950f35e3dc61c94b91374b2b77b4d26f1987",
+    "pulsarark_lab/replication.py": "62da1df4ba5f6cb11c4d9d8c0bf744b3d0f0beb5dac5ae35640a4fd6f6e10f36",
+    "pulsarark_lab/research.py": "664fbba9463f7560b91a364b43d77fa2019d5dab4ac5107696427eb9b6afc581",
+    "pulsarark_lab/revision.py": "2b0e16dc0d40ffd86c4f80b0ed5b7600f879798d34798d2bfaa1ff717391e9e8",
+    "pulsarark_lab/rts_objective_strategy.py": "6692bc11edec7b847978f2db1b85789cc47dbe385ea3a8c8f5911e4c23a03eb2",
+    "pulsarark_lab/rts_rules.py": "ab9b05a112c3f47d4e0bf2c884a3bfc41f49f047ca81fa617105517d835e7320",
+    "pulsarark_lab/rts_strategy.py": "980102dfccfdbacc01c3f999d3efd5b491ee661f44703aa2111b97f3a41c314b",
+    "pulsarark_lab/ship_systems.py": "b55aed9050e41e3f26146d3a336e2f1535dba4e6284ca5c9749b2b20ff232a6e",
+    "pulsarark_lab/space_combat.py": "ac8408b6cebc1762fa8598faeb7437fff4845a65e57f5a53e07f05f826a3e027",
+    "pulsarark_lab/story.py": "4b44892f132286be80d7eadb7cbb16f22fc4d60c1d21bec2bff864c68de8bafe",
+    "pulsarark_lab/tactical_groups.py": "4491c1ab4245bace022a71dbaddc95ebe2ae9cf5a1e30c772413859122cabdf5",
+    "pulsarark_lab/universe.py": "8f85ccaa3f59c219156ac81b1c46dc2bf9ef93a8556f4fc3367503c88a25bfbd",
+    "tools/apk_inspect.py": "c2a699261e1ac9c66fba9166d3c45681f31b8229397030cd1d14ade2264b7493",
+    "tools/benchmark_aoi.py": "bdf0fc25474683690c6ccac027215fe177ef0925bd94758a496dea4c2cd3a0ef",
+    "tools/benchmark_colonies.py": "ea21645f3e83880f076e9339fb01bfbd150e7b304ecabea4992509de7033fc93",
+    "tools/build_ark_assets.py": "8d5db415c923b7c1291dee038c9120e80c98e5fd57875a781e881e9bc21ebcbe",
+    "tools/build_operation_assets.py": "e486c9e2760dd5b4b7448f57ba663718288f2d00411059260ed34d0df30cd9d4",
+    "tools/build_station_assets.py": "5596e5eae84819edf711ab8ab6bb2f3095d61e499c23fbed612808657c815098",
+    "tools/combat_control_demo.py": "bd4c428b7635629fdfbf999ca3e11be7360ff63bf437c35ef4816b2d519d5b60",
+    "tools/diplomacy_demo.py": "a7cd499261cbc26a0fd2e6ac8e01dbc30cd3ba8b78442233677b356744bcfc6a",
+    "tools/export_demo_catalog.py": "cc349a6376c924a43e1980113e32d95fca971c6064bb6ac5cf1e1252efa049a1",
+    "tools/frontier_demo.py": "2cd1980e52d648c2f4b242892efaaed71e049e9594f8212ad2f2b1a19c91a1a6",
+    "tools/operation_demo.py": "2d2bd2b905930726d126b52887f329703c3efebbe889aa263fb31893264ff4dd",
+    "tools/rts_base_demo.py": "ecb0dfbe92922c6082ec7a1d4ab63912a65d466c8b603c3dfcc0994927fe04f9",
+    "tools/rts_foundation_demo.py": "73eb8dbf8520457b0d56f5df0fc24da3c53c318d00e369bd9cb71850c036f6d6",
+    "tools/rts_logistics_demo.py": "6abfd1d64715945944e1661bde3ac1387df605bf50347f93fed4ac60c136faaa",
+    "tools/rts_tactics_demo.py": "0359945fec653dc6dbfbcca4bcf47b6afda84bc35ed2aa251f89bcb138120344",
+    "tools/rts_traffic_demo.py": "dd04bf13b4e56f5ce2061b386e73204f313cc715a5145b3fe9f2535bd84e6fb2",
+    "tools/space_combat_demo.py": "1c5ef7f9250deea1e46cd25b2a373c9482f90f6641514abcb3499aaa55e65c76",
+    "tools/squadron_demo.py": "12f1713e455283a09902af17fb34954fb7fcab0cf193a7f123dcf78ebc1a5c68",
+    "tools/story_demo.py": "50c5e9dd5fc58f19fcd542f41ed3710927f15c6d68f2cba9a8aac32db6aa6808",
+    "tools/validate_godot_preview.py": "9a4299ff11ae124e4266db8e4f71dbf317bcfe29dab168df05f9a96106ec8912"
+  },
+  "sources_checked": 69,
+  "sources_unchanged_before_between_and_after_runs": true,
+  "summary": {
+    "auto_outcomes": {
+      "tick_limit_reached": 8
+    },
+    "checked_auto_ticks": 3200,
+    "deployment_all_traces_equal": true,
+    "legacy_019": {
+      "bytes": 356281,
+      "legacy_018_verification": {
+        "bytes": 221160,
+        "matches_published_018_report": true,
+        "rulesets": [
+          3,
+          4
+        ],
+        "scenario": "unchanged tools.rts_tactics_demo.run()",
+        "sha256": "d70195e956f0cf9aba945078b5846c1a9535bceb80dc29276d83cf1c0794f205"
+      },
+      "matches_published_019_report": true,
+      "scenario": "Unchanged tools.rts_base_demo.run(), including its complete 018 regression.",
+      "sha256": "e3c02d4a4ef77076a15b487d8b61efa1a4cfd9c3f5f3f0c2cd264bf0d4c40789",
+      "v5_reference_matches": [
+        {
+          "map_id": "auto014-rocky-0",
+          "ticks": 147,
+          "winner": "human"
+        },
+        {
+          "map_id": "auto014-rocky-1",
+          "ticks": 149,
+          "winner": "human"
+        },
+        {
+          "map_id": "auto014-rocky-2",
+          "ticks": 149,
+          "winner": "human"
+        },
+        {
+          "map_id": "auto014-rocky-3",
+          "ticks": 149,
+          "winner": "human"
+        },
+        {
+          "map_id": "auto014-ice-0",
+          "ticks": 149,
+          "winner": "human"
+        },
+        {
+          "map_id": "auto014-ice-1",
+          "ticks": 149,
+          "winner": "human"
+        },
+        {
+          "map_id": "auto014-ice-2",
+          "ticks": 133,
+          "winner": "human"
+        },
+        {
+          "map_id": "auto014-ice-3",
+          "ticks": 133,
+          "winner": "human"
+        }
+      ]
+    },
+    "matches": [
+      {
+        "all_four_types_both_sides": true,
+        "map_id": "auto014-rocky-0",
+        "max_waiting_ticks": 0,
+        "remaining_paid_queues": {},
+        "remaining_units": [
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "android-9",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              22,
+              18
+            ],
+            "ready_tick": 12,
+            "side": "android",
+            "waiting_ticks": 0
+          },
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "human-10",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              1,
+              5
+            ],
+            "ready_tick": 12,
+            "side": "human",
+            "waiting_ticks": 0
+          }
+        ],
+        "status": "tick_limit_reached",
+        "ticks": 400,
+        "winner": null
+      },
+      {
+        "all_four_types_both_sides": true,
+        "map_id": "auto014-rocky-1",
+        "max_waiting_ticks": 0,
+        "remaining_paid_queues": {},
+        "remaining_units": [
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "android-9",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              22,
+              18
+            ],
+            "ready_tick": 12,
+            "side": "android",
+            "waiting_ticks": 0
+          },
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "human-10",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              1,
+              5
+            ],
+            "ready_tick": 12,
+            "side": "human",
+            "waiting_ticks": 0
+          }
+        ],
+        "status": "tick_limit_reached",
+        "ticks": 400,
+        "winner": null
+      },
+      {
+        "all_four_types_both_sides": true,
+        "map_id": "auto014-rocky-2",
+        "max_waiting_ticks": 0,
+        "remaining_paid_queues": {},
+        "remaining_units": [
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "android-9",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              22,
+              18
+            ],
+            "ready_tick": 12,
+            "side": "android",
+            "waiting_ticks": 0
+          },
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "human-10",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              1,
+              5
+            ],
+            "ready_tick": 12,
+            "side": "human",
+            "waiting_ticks": 0
+          }
+        ],
+        "status": "tick_limit_reached",
+        "ticks": 400,
+        "winner": null
+      },
+      {
+        "all_four_types_both_sides": true,
+        "map_id": "auto014-rocky-3",
+        "max_waiting_ticks": 0,
+        "remaining_paid_queues": {},
+        "remaining_units": [
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "android-9",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              22,
+              18
+            ],
+            "ready_tick": 12,
+            "side": "android",
+            "waiting_ticks": 0
+          },
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "human-10",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              1,
+              5
+            ],
+            "ready_tick": 12,
+            "side": "human",
+            "waiting_ticks": 0
+          }
+        ],
+        "status": "tick_limit_reached",
+        "ticks": 400,
+        "winner": null
+      },
+      {
+        "all_four_types_both_sides": true,
+        "map_id": "auto014-ice-0",
+        "max_waiting_ticks": 0,
+        "remaining_paid_queues": {},
+        "remaining_units": [
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "android-9",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              22,
+              18
+            ],
+            "ready_tick": 12,
+            "side": "android",
+            "waiting_ticks": 0
+          },
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "human-10",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              1,
+              5
+            ],
+            "ready_tick": 12,
+            "side": "human",
+            "waiting_ticks": 0
+          }
+        ],
+        "status": "tick_limit_reached",
+        "ticks": 400,
+        "winner": null
+      },
+      {
+        "all_four_types_both_sides": true,
+        "map_id": "auto014-ice-1",
+        "max_waiting_ticks": 0,
+        "remaining_paid_queues": {},
+        "remaining_units": [
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "android-9",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              22,
+              18
+            ],
+            "ready_tick": 12,
+            "side": "android",
+            "waiting_ticks": 0
+          },
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "human-10",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              1,
+              5
+            ],
+            "ready_tick": 12,
+            "side": "human",
+            "waiting_ticks": 0
+          }
+        ],
+        "status": "tick_limit_reached",
+        "ticks": 400,
+        "winner": null
+      },
+      {
+        "all_four_types_both_sides": true,
+        "map_id": "auto014-ice-2",
+        "max_waiting_ticks": 0,
+        "remaining_paid_queues": {},
+        "remaining_units": [
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "android-9",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              22,
+              18
+            ],
+            "ready_tick": 12,
+            "side": "android",
+            "waiting_ticks": 0
+          },
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "human-10",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              1,
+              5
+            ],
+            "ready_tick": 12,
+            "side": "human",
+            "waiting_ticks": 0
+          }
+        ],
+        "status": "tick_limit_reached",
+        "ticks": 400,
+        "winner": null
+      },
+      {
+        "all_four_types_both_sides": true,
+        "map_id": "auto014-ice-3",
+        "max_waiting_ticks": 0,
+        "remaining_paid_queues": {},
+        "remaining_units": [
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "android-9",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              22,
+              18
+            ],
+            "ready_tick": 12,
+            "side": "android",
+            "waiting_ticks": 0
+          },
+          {
+            "cargo": 0,
+            "hp": 90,
+            "id": "human-10",
+            "kind": "harvester",
+            "order": null,
+            "position": [
+              1,
+              5
+            ],
+            "ready_tick": 12,
+            "side": "human",
+            "waiting_ticks": 0
+          }
+        ],
+        "status": "tick_limit_reached",
+        "ticks": 400,
+        "winner": null
+      }
+    ],
+    "persistent": {
+      "control_transitions": [
+        {
+          "from": "manual",
+          "tick": 30,
+          "to": "assist"
+        },
+        {
+          "from": "assist",
+          "tick": 33,
+          "to": "manual"
+        },
+        {
+          "from": "manual",
+          "tick": 34,
+          "to": "auto"
+        }
+      ],
+      "final": {
+        "checkpoint_sha256": "2b67b0d123386fa191cebbb012553d476c3995a5478fb2fb2363f60284c6a891",
+        "economy": {
+          "accounted_ore": 460,
+          "conserved": true,
+          "initial_ore": 460,
+          "remaining_ore": 300,
+          "sides": {
+            "android": {
+              "conserved": true,
+              "delivered": 90,
+              "extracted": 90,
+              "held": 0,
+              "lost": 0
+            },
+            "human": {
+              "conserved": true,
+              "delivered": 60,
+              "extracted": 70,
+              "held": 10,
+              "lost": 0
+            }
+          }
+        },
+        "events": [
+          "battle_lost"
+        ],
+        "final_owner": "ai-00bddd7cbcac9e6ed6a9ad11",
+        "frozen_after_step_and_reopen": true,
+        "geometry": {
+          "entities": 13,
+          "inside_map": true,
+          "no_entity_overlap": true,
+          "no_terrain_overlap": true,
+          "occupied_cells": 35
+        },
+        "initial_owner": "ai-00bddd7cbcac9e6ed6a9ad11",
+        "moved_units": 0,
+        "outcome": "lost",
+        "tick": 41,
+        "winner": "android"
+      },
+      "first_delivery": {
+        "amount": 30,
+        "tick": 25
+      },
+      "wait_checkpoint": {
+        "actual_restart_exact": true,
+        "checkpoint_sha256": "ee46af2c78c41961acf7ee5d7bd61545422a5f35f94d18541f8839f4aa673864",
+        "compared_continuation_steps": 14,
+        "comparison": "Independent SQLite backup receives identical subsequent ordinary commands and ticks.",
+        "continuation_exact": true,
+        "tick": 27,
+        "waiting_ticks": 2,
+        "waiting_unit": "human-10"
+      }
+    }
+  }
+}

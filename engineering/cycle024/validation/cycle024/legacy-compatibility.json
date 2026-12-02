@@ -1,0 +1,148 @@
+{
+  "scope": "Separate Python processes, ordinary auto play, 201 checkpoints and 402 observer views per version.",
+  "baseline_package": "cycle023",
+  "current_package": "cycle024",
+  "versions_match": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "8": true,
+    "9": true
+  },
+  "all_match": true,
+  "baseline": {
+    "1": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "cbfc88034d3441d17ab5d55d83eb660210998be19a64b059ae724940b73ca940",
+      "final_tick": 83,
+      "public_view_count": 402,
+      "views_sha256": "f332ac96dad7d7d4e34d82e4cb63977686c317ed767264c1710614ad7265be47",
+      "winner": "human"
+    },
+    "2": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "49d2d496f97e505a1e99ec69c436f3cdca797a283d820c68c6b00579826b0f86",
+      "final_tick": 93,
+      "public_view_count": 402,
+      "views_sha256": "d1ea480db94d8a07588a7048b0b1530b8a3f1aa4e34f983f3b87321c140d1bd8",
+      "winner": "android"
+    },
+    "3": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "021e7ea5303ca5c2363787a8872c122257fa81f798649a90dd6a8ceceb428bae",
+      "final_tick": 94,
+      "public_view_count": 402,
+      "views_sha256": "09d7da8367989842f95887965c84dd103c45b6b8446f269bf5c91612da3ba9a1",
+      "winner": "android"
+    },
+    "4": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "b72bb8e32089a123616e718b4723f94f01638afa7df65fe0ba6bd532bc688479",
+      "final_tick": 179,
+      "public_view_count": 402,
+      "views_sha256": "7248f2e7b1ca72cd7829583adc29a2341ac583668e09b3c180b310bb83ae2fb8",
+      "winner": "human"
+    },
+    "5": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "d9ffc875a6fffb643f8ed456e622ad1b86930c9b8408c921d4c339b15b90ce45",
+      "final_tick": 149,
+      "public_view_count": 402,
+      "views_sha256": "b851a16c6139fff124a317f78adc3f75d321559dc6b4e92612da5351916f81d4",
+      "winner": "human"
+    },
+    "6": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "b8766b05c97729a8cb40dcf31c9eec76460587622170a6248729aae6ac055aa5",
+      "final_tick": 200,
+      "public_view_count": 402,
+      "views_sha256": "8848bdde315a1ac6cea93eb28d02ab5d659be81d09302c46976579d19450e4a1",
+      "winner": null
+    },
+    "8": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "233782fb3e11de2852c226133758e5f417352dccc9c9de17ea6cd07fd5f14844",
+      "final_tick": 200,
+      "public_view_count": 402,
+      "views_sha256": "eeb51627c1fcb1b09a3377b46938944ecc955a2f1ea6a60261393be95f8259d6",
+      "winner": null
+    },
+    "9": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "3312b223f7156d12d5460977db66fa162c6c97b4d81e3cd8a55a840e06f22a36",
+      "final_tick": 132,
+      "public_view_count": 402,
+      "views_sha256": "b36178e55bed9310961ae0c624e9467681dd6b2cda5fbc3560bd03ed2c066c58",
+      "winner": "draw"
+    }
+  },
+  "current": {
+    "1": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "cbfc88034d3441d17ab5d55d83eb660210998be19a64b059ae724940b73ca940",
+      "final_tick": 83,
+      "public_view_count": 402,
+      "views_sha256": "f332ac96dad7d7d4e34d82e4cb63977686c317ed767264c1710614ad7265be47",
+      "winner": "human"
+    },
+    "2": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "49d2d496f97e505a1e99ec69c436f3cdca797a283d820c68c6b00579826b0f86",
+      "final_tick": 93,
+      "public_view_count": 402,
+      "views_sha256": "d1ea480db94d8a07588a7048b0b1530b8a3f1aa4e34f983f3b87321c140d1bd8",
+      "winner": "android"
+    },
+    "3": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "021e7ea5303ca5c2363787a8872c122257fa81f798649a90dd6a8ceceb428bae",
+      "final_tick": 94,
+      "public_view_count": 402,
+      "views_sha256": "09d7da8367989842f95887965c84dd103c45b6b8446f269bf5c91612da3ba9a1",
+      "winner": "android"
+    },
+    "4": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "b72bb8e32089a123616e718b4723f94f01638afa7df65fe0ba6bd532bc688479",
+      "final_tick": 179,
+      "public_view_count": 402,
+      "views_sha256": "7248f2e7b1ca72cd7829583adc29a2341ac583668e09b3c180b310bb83ae2fb8",
+      "winner": "human"
+    },
+    "5": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "d9ffc875a6fffb643f8ed456e622ad1b86930c9b8408c921d4c339b15b90ce45",
+      "final_tick": 149,
+      "public_view_count": 402,
+      "views_sha256": "b851a16c6139fff124a317f78adc3f75d321559dc6b4e92612da5351916f81d4",
+      "winner": "human"
+    },
+    "6": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "b8766b05c97729a8cb40dcf31c9eec76460587622170a6248729aae6ac055aa5",
+      "final_tick": 200,
+      "public_view_count": 402,
+      "views_sha256": "8848bdde315a1ac6cea93eb28d02ab5d659be81d09302c46976579d19450e4a1",
+      "winner": null
+    },
+    "8": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "233782fb3e11de2852c226133758e5f417352dccc9c9de17ea6cd07fd5f14844",
+      "final_tick": 200,
+      "public_view_count": 402,
+      "views_sha256": "eeb51627c1fcb1b09a3377b46938944ecc955a2f1ea6a60261393be95f8259d6",
+      "winner": null
+    },
+    "9": {
+      "checkpoint_count": 201,
+      "checkpoint_sha256": "3312b223f7156d12d5460977db66fa162c6c97b4d81e3cd8a55a840e06f22a36",
+      "final_tick": 132,
+      "public_view_count": 402,
+      "views_sha256": "b36178e55bed9310961ae0c624e9467681dd6b2cda5fbc3560bd03ed2c066c58",
+      "winner": "draw"
+    }
+  }
+}

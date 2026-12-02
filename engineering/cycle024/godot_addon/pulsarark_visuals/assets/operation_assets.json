@@ -1,0 +1,35 @@
+{
+  "origin": "original procedural proxy geometry",
+  "limitations": [
+    "not production art",
+    "no rig",
+    "no authored UV atlas",
+    "Godot import unverified"
+  ],
+  "assets": [
+    {
+      "file": "pa_observatory.glb",
+      "triangles": 464,
+      "materials": 4,
+      "bytes": 15204
+    },
+    {
+      "file": "pa_scout.glb",
+      "triangles": 372,
+      "materials": 4,
+      "bytes": 11824
+    },
+    {
+      "file": "pa_harvester.glb",
+      "triangles": 384,
+      "materials": 4,
+      "bytes": 12128
+    },
+    {
+      "file": "pa_warden.glb",
+      "triangles": 420,
+      "materials": 4,
+      "bytes": 13752
+    }
+  ]
+}

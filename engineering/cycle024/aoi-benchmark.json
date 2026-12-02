@@ -1,0 +1,10 @@
+{
+  "entities": 10000,
+  "viewers": 100,
+  "visible_total": 1459,
+  "reference_seconds": 0.7960479260000284,
+  "grid_build_seconds": 0.018157683000026736,
+  "grid_query_seconds": 0.012314998999954696,
+  "outputs_equal": true,
+  "environment": "local Python synthetic computation; no network, Godot or DB"
+}

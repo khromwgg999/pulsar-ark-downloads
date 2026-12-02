@@ -1,0 +1,84 @@
+{
+  "status": "passed",
+  "baseline_commit": "3301d3fe9e9cdec3996f4ae4a23764b538b5624d",
+  "fixture": "Default training map, both ordinary auto controllers; 81 private checkpoints + both public views per ruleset1–6. Synthetic compatibility trace, not balance or performance measurement.",
+  "trace_script": "\nimport hashlib,json\nfrom pulsarark_lab.planetary_operations import Operation\nfrom pulsarark_lab.battle_state import encode\nfrom pulsarark_lab import planetary_autopilot\nresults={}\nfor version in range(1,7):\n    op=Operation(ruleset=version)\n    hashes=hashlib.sha256()\n    for step in range(81):\n        hashes.update(encode(op).encode())\n        for side in ('human','android'):\n            hashes.update(json.dumps(op.view(side),sort_keys=True,separators=(',',':')).encode())\n        if step==80:break\n        if op.winner is None:\n            planetary_autopilot.apply(op,'auto')\n            op.android_turn()\n            op.step()\n    results[str(version)]={'sha256':hashes.hexdigest(),'snapshots':81,'final_tick':op.tick,'winner':op.winner}\nprint(json.dumps(results,sort_keys=True))\n",
+  "results": {
+    "published020": {
+      "1": {
+        "final_tick": 80,
+        "sha256": "93197b33918506a2f2a88181fece1ddb54f130e657484ebdd185afb86a525099",
+        "snapshots": 81,
+        "winner": null
+      },
+      "2": {
+        "final_tick": 80,
+        "sha256": "b1b4fa10aaae154976610d20e4d5641571fa90d227e2c5f1595a477206499001",
+        "snapshots": 81,
+        "winner": null
+      },
+      "3": {
+        "final_tick": 80,
+        "sha256": "9a7d18858ce32293ca32d365a9c70591f2cd8b597b5ce398a5a3d1d4fa5f1226",
+        "snapshots": 81,
+        "winner": null
+      },
+      "4": {
+        "final_tick": 80,
+        "sha256": "8ddec1b1e3fcb8f80971d8db4fab0eb530aedaa47fdcdfa1b03a7ac286cd2e5a",
+        "snapshots": 81,
+        "winner": null
+      },
+      "5": {
+        "final_tick": 80,
+        "sha256": "70ebf078f6106f7a4cffa211ab41c878b00990bfa657c4183a9a5c80cf3f8e7d",
+        "snapshots": 81,
+        "winner": null
+      },
+      "6": {
+        "final_tick": 80,
+        "sha256": "9819f75fcfee49b6d7a7a8d4d2c3f426571308f0c93dfdc4aa7d86fc6aae9ce0",
+        "snapshots": 81,
+        "winner": null
+      }
+    },
+    "candidate022": {
+      "1": {
+        "final_tick": 80,
+        "sha256": "93197b33918506a2f2a88181fece1ddb54f130e657484ebdd185afb86a525099",
+        "snapshots": 81,
+        "winner": null
+      },
+      "2": {
+        "final_tick": 80,
+        "sha256": "b1b4fa10aaae154976610d20e4d5641571fa90d227e2c5f1595a477206499001",
+        "snapshots": 81,
+        "winner": null
+      },
+      "3": {
+        "final_tick": 80,
+        "sha256": "9a7d18858ce32293ca32d365a9c70591f2cd8b597b5ce398a5a3d1d4fa5f1226",
+        "snapshots": 81,
+        "winner": null
+      },
+      "4": {
+        "final_tick": 80,
+        "sha256": "8ddec1b1e3fcb8f80971d8db4fab0eb530aedaa47fdcdfa1b03a7ac286cd2e5a",
+        "snapshots": 81,
+        "winner": null
+      },
+      "5": {
+        "final_tick": 80,
+        "sha256": "70ebf078f6106f7a4cffa211ab41c878b00990bfa657c4183a9a5c80cf3f8e7d",
+        "snapshots": 81,
+        "winner": null
+      },
+      "6": {
+        "final_tick": 80,
+        "sha256": "9819f75fcfee49b6d7a7a8d4d2c3f426571308f0c93dfdc4aa7d86fc6aae9ce0",
+        "snapshots": 81,
+        "winner": null
+      }
+    }
+  }
+}

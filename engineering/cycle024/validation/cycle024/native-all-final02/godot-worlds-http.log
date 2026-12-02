@@ -1,0 +1,8 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PULSAR_WORLDS_HTTP_OK {"current_tick":12.0,"faction":"frontier","final_credits":50.0,"local_camera":true,"minimap_input":true,"paid_buildings":3,"paid_rover":true,"profile":"earthlike_valley","rendered_pixels_verified":false,"size":128,"static_cache_retained":true,"surface_digest":"bf60f40bcac9d5ae42a86c44df3604a5af253106111b86a4b0ef854bd8a5b537"}
+WARNING: Nodes with non-equal opposite anchors will have their size overridden after _ready(). 
+If you want to set size, change the anchors or consider using set_deferred().
+     at: _set_size (scene/gui/control.cpp:1519)
+     GDScript backtrace (most recent call first):
+         [0] run (res://worlds_http_smoke.gd:52)

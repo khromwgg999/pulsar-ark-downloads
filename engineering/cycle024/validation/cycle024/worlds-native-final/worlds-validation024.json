@@ -1,0 +1,119 @@
+{
+  "status": "passed",
+  "mode": "native",
+  "size": 128,
+  "fixture_sha256": "279ffb304bd4ca06936a28854e57dd251ba960399d9f4136d3a22ec3197b1e1f",
+  "fixture_scope": "Public human-view projections of prepared unpaid visual fixtures. Not ordinary paid matches.",
+  "stages": [
+    {
+      "name": "godot-import",
+      "returncode": 0,
+      "status": "passed",
+      "seconds": 8.494
+    },
+    {
+      "name": "godot-worlds-contract",
+      "returncode": 0,
+      "status": "passed",
+      "seconds": 1.106
+    }
+  ],
+  "not_verified": [
+    "Godot rendered pixels",
+    "Android device performance",
+    "Production or network load"
+  ],
+  "native": {
+    "camera_pan_zoom_focus": true,
+    "faction_role_models_loaded": 40,
+    "legacy_fallback": true,
+    "local_multimesh_bounds": true,
+    "maps": [
+      {
+        "profile": "earthlike_valley",
+        "size": 128,
+        "stats": {
+          "ground_chunks": 64,
+          "ground_surfaces": 179,
+          "landmarks": 7,
+          "link_segments": 10,
+          "prop_batches": 71,
+          "props": 919
+        }
+      },
+      {
+        "profile": "desert_badlands",
+        "size": 128,
+        "stats": {
+          "ground_chunks": 64,
+          "ground_surfaces": 159,
+          "landmarks": 7,
+          "link_segments": 10,
+          "prop_batches": 60,
+          "props": 451
+        }
+      },
+      {
+        "profile": "volcanic_caldera",
+        "size": 128,
+        "stats": {
+          "ground_chunks": 64,
+          "ground_surfaces": 161,
+          "landmarks": 7,
+          "link_segments": 10,
+          "prop_batches": 45,
+          "props": 786
+        }
+      },
+      {
+        "profile": "ice_shelf",
+        "size": 128,
+        "stats": {
+          "ground_chunks": 64,
+          "ground_surfaces": 150,
+          "landmarks": 7,
+          "link_segments": 10,
+          "prop_batches": 43,
+          "props": 1111
+        }
+      },
+      {
+        "profile": "ocean_platform",
+        "size": 128,
+        "stats": {
+          "ground_chunks": 64,
+          "ground_surfaces": 106,
+          "landmarks": 7,
+          "link_segments": 10,
+          "prop_batches": 15,
+          "props": 22
+        }
+      },
+      {
+        "profile": "lunar_crater",
+        "size": 128,
+        "stats": {
+          "ground_chunks": 64,
+          "ground_surfaces": 129,
+          "landmarks": 7,
+          "link_segments": 10,
+          "prop_batches": 29,
+          "props": 451
+        }
+      }
+    ],
+    "only_public_entities": true,
+    "profiles": [
+      "earthlike_valley",
+      "desert_badlands",
+      "volcanic_caldera",
+      "ice_shelf",
+      "ocean_platform",
+      "lunar_crater"
+    ],
+    "rendered_pixels_verified": false,
+    "static_cache_retained": true,
+    "terrain_normal_tangents": true,
+    "world_replacement_freed_previous_layer": true
+  }
+}

@@ -1,0 +1,3 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PULSAR_LOGISTICS_SMOKE_OK {"cargo_projection":true,"control_modes":true,"delivery_tick":15,"legacy_fallback":true,"partial_return":true,"production_plan":true,"returned_amount":5,"ruleset":3,"single_delivery":true,"unload_before_credit":true,"view_toggle":true}

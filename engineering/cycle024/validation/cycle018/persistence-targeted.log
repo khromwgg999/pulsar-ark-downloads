@@ -1,0 +1,20 @@
+test_each_new_group_kind_charges_per_member_and_retry_charges_nothing (tests.test_rts_persistence018.PersistentTacticalTests.test_each_new_group_kind_charges_per_member_and_retry_charges_nothing) ... ok
+test_full_auto_terminal_state_is_frozen_after_restart (tests.test_rts_persistence018.PersistentTacticalTests.test_full_auto_terminal_state_is_frozen_after_restart) ... ok
+test_group_order_retry_and_restart_preserve_current_state (tests.test_rts_persistence018.PersistentTacticalTests.test_group_order_retry_and_restart_preserve_current_state) ... ok
+test_invalid_stationary_target_and_foreign_group_do_not_mutate_storage (tests.test_rts_persistence018.PersistentTacticalTests.test_invalid_stationary_target_and_foreign_group_do_not_mutate_storage) ... ok
+test_resume_override_is_rejected_before_writes (tests.test_rts_persistence018.PersistentTacticalTests.test_resume_override_is_rejected_before_writes) ... ok
+test_simultaneous_hq_draw_settles_once_without_conquest (tests.test_rts_persistence018.PersistentTacticalTests.test_simultaneous_hq_draw_settles_once_without_conquest) ... ok
+test_checkpoint_rejects_invalid_tactical_targets_and_unarmed_attacks (tests.test_rts_persistence018.TacticalCheckpointTests.test_checkpoint_rejects_invalid_tactical_targets_and_unarmed_attacks) ... ok
+test_mixed_tactical_and_cargo_orders_continue_exactly (tests.test_rts_persistence018.TacticalCheckpointTests.test_mixed_tactical_and_cargo_orders_continue_exactly) ... ok
+test_new_orders_and_draw_cannot_be_injected_into_legacy_checkpoints (tests.test_rts_persistence018.TacticalCheckpointTests.test_new_orders_and_draw_cannot_be_injected_into_legacy_checkpoints) ... ok
+test_v3_published_complete_battle_checkpoint_remains_identical (tests.test_rts_persistence018.TacticalCheckpointTests.test_v3_published_complete_battle_checkpoint_remains_identical) ... ok
+test_attack_move_assigns_distinct_destinations_and_resumes (tests.test_rts_persistence018.TacticalGroupTests.test_attack_move_assigns_distinct_destinations_and_resumes) ... ok
+test_group_interruption_preserves_cargo_and_clears_the_old_route (tests.test_rts_persistence018.TacticalGroupTests.test_group_interruption_preserves_cargo_and_clears_the_old_route) ... ok
+test_hidden_destination_occupant_does_not_change_group_planning (tests.test_rts_persistence018.TacticalGroupTests.test_hidden_destination_occupant_does_not_change_group_planning) ... ok
+test_invalid_member_or_target_rejects_the_entire_new_group_order (tests.test_rts_persistence018.TacticalGroupTests.test_invalid_member_or_target_rejects_the_entire_new_group_order) ... ok
+test_v1_v2_v3_groups_do_not_gain_new_orders (tests.test_rts_persistence018.TacticalGroupTests.test_v1_v2_v3_groups_do_not_gain_new_orders) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.643s
+
+OK

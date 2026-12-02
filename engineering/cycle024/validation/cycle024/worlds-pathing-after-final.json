@@ -1,0 +1,1070 @@
+{
+  "schema": 1,
+  "label": "after_world_planner_optimization_final",
+  "captured_utc": "2026-12-02T16:12:05.330567+00:00",
+  "scope": {
+    "ruleset": 10,
+    "body": "benchmark-world024",
+    "profile": "earthlike_valley",
+    "factions": {
+      "human": "ark",
+      "android": "meridian"
+    },
+    "mode": "ordinary auto for both sides; 16 command-unit budget each",
+    "clocks": "perf_counter wall time and process_time CPU; each size is measured once in listed order",
+    "units_or_credits_injected": false,
+    "rendering_measured": false,
+    "network_or_database_measured": false,
+    "limitations": "One deterministic opening per size; not match balance, late armies, FPS, Android or concurrent-client capacity."
+  },
+  "hardware": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "logical_cpu_count": 9,
+    "available_cpu_affinity": 9,
+    "load_average_start": [
+      1.953125,
+      1.9794921875,
+      1.11279296875
+    ]
+  },
+  "source_sha256_start": {
+    "rts_strategy": "eee1bc7900c0d0b444e145ac8df5834d46175a5015ed830f7157b13eaac6a029",
+    "planetary_tactics": "9ac143019627224dcbf3290565505cb68205cb40a31673fa1942c6236771d893",
+    "planetary_operations": "936dc7050d58682ed933299b295bf4752474dbc3fa83b5a59fb82b9d5bade6bd",
+    "planetary_movement": "1038e41b9e9f1679e0deb10dc78b24e4e403bf39e066b112fc7ac23e62ac1f34",
+    "planetary_battlefield": "fb4902bc76794d09ee353b98c848407af2f476a5c9861deb57ca6155e157ffd6",
+    "planetary_factions": "e45a0632c777a40558fa7a74eb9f04117dd023c82b4a90c44b744272d96e468d"
+  },
+  "cases": [
+    {
+      "size": 64,
+      "requested_ticks": 16,
+      "completed_ticks": 16,
+      "generation_seconds": 0.022207392000382242,
+      "terrain_blockers": 272,
+      "final_entity_count": 11,
+      "winner": null,
+      "checkpoint_sha256": "a0ac1bdb666b88d62e96a2418bec6b29678983d7ca1df8f003f26b6ce9912cee",
+      "wall": {
+        "count": 16,
+        "total_seconds": 0.5311875940014943,
+        "mean_seconds": 0.03319922462509339,
+        "median_seconds": 0.02224312899988945,
+        "p95_seconds": 0.09116342600009375,
+        "maximum_seconds": 0.09116342600009375
+      },
+      "cpu": {
+        "count": 16,
+        "total_seconds": 0.5283112700000001,
+        "mean_seconds": 0.03301945437500001,
+        "median_seconds": 0.022245906499999996,
+        "p95_seconds": 0.09116738099999999,
+        "maximum_seconds": 0.09116738099999999
+      },
+      "planner": {
+        "count": 16,
+        "total_seconds": 0.20252927700039436,
+        "mean_seconds": 0.012658079812524647,
+        "median_seconds": 0.007586131499920157,
+        "p95_seconds": 0.08754134900027566,
+        "maximum_seconds": 0.08754134900027566
+      },
+      "simulation_step": {
+        "count": 16,
+        "total_seconds": 0.32865831700109993,
+        "mean_seconds": 0.020541144812568746,
+        "median_seconds": 0.005706573499992373,
+        "p95_seconds": 0.06803802000013093,
+        "maximum_seconds": 0.06803802000013093
+      },
+      "samples": [
+        {
+          "tick": 1,
+          "human_planner_seconds": 0.005624491000162379,
+          "android_planner_seconds": 0.0020698239995908807,
+          "simulation_step_seconds": 0.0013742130004175124,
+          "wall_seconds": 0.009068528000170772,
+          "cpu_seconds": 0.009072412000000002,
+          "orders": [
+            1,
+            1
+          ],
+          "entity_count": 4
+        },
+        {
+          "tick": 2,
+          "human_planner_seconds": 0.00034915600008389447,
+          "android_planner_seconds": 0.00021447099970828276,
+          "simulation_step_seconds": 0.0027315470006215037,
+          "wall_seconds": 0.003295174000413681,
+          "cpu_seconds": 0.0032978710000000078,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 4
+        },
+        {
+          "tick": 3,
+          "human_planner_seconds": 0.006673976000456605,
+          "android_planner_seconds": 0.003975709999394894,
+          "simulation_step_seconds": 0.0024788979999357252,
+          "wall_seconds": 0.013128583999787224,
+          "cpu_seconds": 0.013131234999999991,
+          "orders": [
+            1,
+            1
+          ],
+          "entity_count": 6
+        },
+        {
+          "tick": 4,
+          "human_planner_seconds": 0.0006698569995933212,
+          "android_planner_seconds": 0.0009225470003002556,
+          "simulation_step_seconds": 0.0021511320001081913,
+          "wall_seconds": 0.003743536000001768,
+          "cpu_seconds": 0.003745845999999997,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 6
+        },
+        {
+          "tick": 5,
+          "human_planner_seconds": 0.0004765390003740322,
+          "android_planner_seconds": 0.00041212199994333787,
+          "simulation_step_seconds": 0.00175416199999745,
+          "wall_seconds": 0.00264282300031482,
+          "cpu_seconds": 0.0026453859999999996,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 6
+        },
+        {
+          "tick": 6,
+          "human_planner_seconds": 0.009359964000395848,
+          "android_planner_seconds": 0.013680711000233714,
+          "simulation_step_seconds": 0.008316998999362113,
+          "wall_seconds": 0.031357673999991675,
+          "cpu_seconds": 0.031360578,
+          "orders": [
+            1,
+            1
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 7,
+          "human_planner_seconds": 0.0007974869995450717,
+          "android_planner_seconds": 0.0030863180008964264,
+          "simulation_step_seconds": 0.0054718629999115365,
+          "wall_seconds": 0.009355668000353035,
+          "cpu_seconds": 0.009358424999999976,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 8,
+          "human_planner_seconds": 0.0007248130004882114,
+          "android_planner_seconds": 0.00242587199954869,
+          "simulation_step_seconds": 0.004054308999911882,
+          "wall_seconds": 0.007204993999948783,
+          "cpu_seconds": 0.007208659000000006,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 9,
+          "human_planner_seconds": 0.0021052759993835934,
+          "android_planner_seconds": 0.001493980000304873,
+          "simulation_step_seconds": 0.00594128400007321,
+          "wall_seconds": 0.009540539999761677,
+          "cpu_seconds": 0.009543405000000005,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 10,
+          "human_planner_seconds": 0.05259610899975087,
+          "android_planner_seconds": 0.03494524000052479,
+          "simulation_step_seconds": 0.0036220769998180913,
+          "wall_seconds": 0.09116342600009375,
+          "cpu_seconds": 0.09116738099999999,
+          "orders": [
+            2,
+            2
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 11,
+          "human_planner_seconds": 0.00461916500080406,
+          "android_planner_seconds": 0.002380651999374095,
+          "simulation_step_seconds": 0.0393533460000981,
+          "wall_seconds": 0.046353163000276254,
+          "cpu_seconds": 0.04635655999999999,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 9
+        },
+        {
+          "tick": 12,
+          "human_planner_seconds": 0.007735170999694674,
+          "android_planner_seconds": 0.004248598999765818,
+          "simulation_step_seconds": 0.06803802000013093,
+          "wall_seconds": 0.08002178999959142,
+          "cpu_seconds": 0.080026604,
+          "orders": [
+            1,
+            0
+          ],
+          "entity_count": 10
+        },
+        {
+          "tick": 13,
+          "human_planner_seconds": 0.0053973860003679874,
+          "android_planner_seconds": 0.006217340999683074,
+          "simulation_step_seconds": 0.062483804000294185,
+          "wall_seconds": 0.07409853100034525,
+          "cpu_seconds": 0.07380218900000002,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 11
+        },
+        {
+          "tick": 14,
+          "human_planner_seconds": 0.004864229999839154,
+          "android_planner_seconds": 0.0026137180002479,
+          "simulation_step_seconds": 0.026334396000493143,
+          "wall_seconds": 0.0338123440005802,
+          "cpu_seconds": 0.033817506,
+          "orders": [
+            2,
+            0
+          ],
+          "entity_count": 11
+        },
+        {
+          "tick": 15,
+          "human_planner_seconds": 0.0025996399999712594,
+          "android_planner_seconds": 0.008268466000117769,
+          "simulation_step_seconds": 0.028416877999916323,
+          "wall_seconds": 0.03928498400000535,
+          "cpu_seconds": 0.03708247100000006,
+          "orders": [
+            0,
+            1
+          ],
+          "entity_count": 11
+        },
+        {
+          "tick": 16,
+          "human_planner_seconds": 0.006660117999672366,
+          "android_planner_seconds": 0.004320328000176232,
+          "simulation_step_seconds": 0.06613538900001004,
+          "wall_seconds": 0.07711583499985863,
+          "cpu_seconds": 0.07669474200000004,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 11
+        }
+      ]
+    },
+    {
+      "size": 128,
+      "requested_ticks": 16,
+      "completed_ticks": 16,
+      "generation_seconds": 0.1822676310002862,
+      "terrain_blockers": 1355,
+      "final_entity_count": 11,
+      "winner": null,
+      "checkpoint_sha256": "d8d2113d8610f0c0fa6997004453add9ff5948dce2ad6d8076b16487ec966dff",
+      "wall": {
+        "count": 16,
+        "total_seconds": 0.9640188379989922,
+        "mean_seconds": 0.060251177374937015,
+        "median_seconds": 0.052475622500423924,
+        "p95_seconds": 0.2046541329991669,
+        "maximum_seconds": 0.2046541329991669
+      },
+      "cpu": {
+        "count": 16,
+        "total_seconds": 0.96319129,
+        "mean_seconds": 0.060199455625,
+        "median_seconds": 0.05248082449999997,
+        "p95_seconds": 0.20419088800000007,
+        "maximum_seconds": 0.20419088800000007
+      },
+      "planner": {
+        "count": 16,
+        "total_seconds": 0.4434933529992122,
+        "mean_seconds": 0.027718334562450764,
+        "median_seconds": 0.010498110499611357,
+        "p95_seconds": 0.20110343899978034,
+        "maximum_seconds": 0.20110343899978034
+      },
+      "simulation_step": {
+        "count": 16,
+        "total_seconds": 0.52052548499978,
+        "mean_seconds": 0.03253284281248625,
+        "median_seconds": 0.004174637000232906,
+        "p95_seconds": 0.11756382400017173,
+        "maximum_seconds": 0.11756382400017173
+      },
+      "samples": [
+        {
+          "tick": 1,
+          "human_planner_seconds": 0.03005588300038653,
+          "android_planner_seconds": 0.008726026999283931,
+          "simulation_step_seconds": 0.0007613020006829174,
+          "wall_seconds": 0.03954321200035338,
+          "cpu_seconds": 0.039547851999999994,
+          "orders": [
+            1,
+            1
+          ],
+          "entity_count": 4
+        },
+        {
+          "tick": 2,
+          "human_planner_seconds": 0.00022381800044968259,
+          "android_planner_seconds": 0.0002037900003415416,
+          "simulation_step_seconds": 0.0012044559998685145,
+          "wall_seconds": 0.0016320640006597387,
+          "cpu_seconds": 0.0016349850000000332,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 4
+        },
+        {
+          "tick": 3,
+          "human_planner_seconds": 0.034815282000636216,
+          "android_planner_seconds": 0.043541426999581745,
+          "simulation_step_seconds": 0.00199107600019488,
+          "wall_seconds": 0.08034778500041284,
+          "cpu_seconds": 0.08035403799999996,
+          "orders": [
+            1,
+            1
+          ],
+          "entity_count": 6
+        },
+        {
+          "tick": 4,
+          "human_planner_seconds": 0.001091733000066597,
+          "android_planner_seconds": 0.0062795869998808485,
+          "simulation_step_seconds": 0.003156300999762607,
+          "wall_seconds": 0.010527620999710052,
+          "cpu_seconds": 0.010562190000000027,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 6
+        },
+        {
+          "tick": 5,
+          "human_planner_seconds": 0.00038542699985555373,
+          "android_planner_seconds": 0.0021940890001133084,
+          "simulation_step_seconds": 0.0014156459992591408,
+          "wall_seconds": 0.003995161999228003,
+          "cpu_seconds": 0.003986739999999989,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 6
+        },
+        {
+          "tick": 6,
+          "human_planner_seconds": 0.011661989999993239,
+          "android_planner_seconds": 0.011415594999562018,
+          "simulation_step_seconds": 0.0035692500005097827,
+          "wall_seconds": 0.02664683500006504,
+          "cpu_seconds": 0.02665075299999986,
+          "orders": [
+            1,
+            1
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 7,
+          "human_planner_seconds": 0.0018701420003708336,
+          "android_planner_seconds": 0.001509875000010652,
+          "simulation_step_seconds": 0.0030651209999632556,
+          "wall_seconds": 0.006445138000344741,
+          "cpu_seconds": 0.006448639000000034,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 8,
+          "human_planner_seconds": 0.0008077869997578091,
+          "android_planner_seconds": 0.006193148000420479,
+          "simulation_step_seconds": 0.004970424999555689,
+          "wall_seconds": 0.011971359999733977,
+          "cpu_seconds": 0.011974127000000001,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 9,
+          "human_planner_seconds": 0.001621291000446945,
+          "android_planner_seconds": 0.0009151369995379355,
+          "simulation_step_seconds": 0.004780023999956029,
+          "wall_seconds": 0.0073164519999409094,
+          "cpu_seconds": 0.00731911399999996,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 10,
+          "human_planner_seconds": 0.13790354299999308,
+          "android_planner_seconds": 0.06319989599978726,
+          "simulation_step_seconds": 0.003550693999386567,
+          "wall_seconds": 0.2046541329991669,
+          "cpu_seconds": 0.20419088800000007,
+          "orders": [
+            2,
+            2
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 11,
+          "human_planner_seconds": 0.0007735959998171893,
+          "android_planner_seconds": 0.0013709240001844591,
+          "simulation_step_seconds": 0.06371757699980662,
+          "wall_seconds": 0.06586209699980827,
+          "cpu_seconds": 0.06542499800000012,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 9
+        },
+        {
+          "tick": 12,
+          "human_planner_seconds": 0.011327252999763004,
+          "android_planner_seconds": 0.0009024359997056308,
+          "simulation_step_seconds": 0.07522364099986589,
+          "wall_seconds": 0.08745332999933453,
+          "cpu_seconds": 0.08745921400000012,
+          "orders": [
+            1,
+            0
+          ],
+          "entity_count": 10
+        },
+        {
+          "tick": 13,
+          "human_planner_seconds": 0.009025923000081093,
+          "android_planner_seconds": 0.008495611999933317,
+          "simulation_step_seconds": 0.10580700599984993,
+          "wall_seconds": 0.12332854099986434,
+          "cpu_seconds": 0.12332599700000002,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 11
+        },
+        {
+          "tick": 14,
+          "human_planner_seconds": 0.015492116000132228,
+          "android_planner_seconds": 0.007375993999630737,
+          "simulation_step_seconds": 0.07968860900018626,
+          "wall_seconds": 0.10255671899994923,
+          "cpu_seconds": 0.10256201300000001,
+          "orders": [
+            2,
+            0
+          ],
+          "entity_count": 11
+        },
+        {
+          "tick": 15,
+          "human_planner_seconds": 0.0075386879998404766,
+          "android_planner_seconds": 0.0078088119998938055,
+          "simulation_step_seconds": 0.05006053300076019,
+          "wall_seconds": 0.06540803300049447,
+          "cpu_seconds": 0.06541379699999994,
+          "orders": [
+            0,
+            1
+          ],
+          "entity_count": 11
+        },
+        {
+          "tick": 16,
+          "human_planner_seconds": 0.007700639000177034,
+          "android_planner_seconds": 0.001065892999577045,
+          "simulation_step_seconds": 0.11756382400017173,
+          "wall_seconds": 0.12633035599992581,
+          "cpu_seconds": 0.1263359449999999,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 11
+        }
+      ]
+    },
+    {
+      "size": 192,
+      "requested_ticks": 16,
+      "completed_ticks": 16,
+      "generation_seconds": 0.21177043999978196,
+      "terrain_blockers": 2478,
+      "final_entity_count": 11,
+      "winner": null,
+      "checkpoint_sha256": "156f32d06e8b92ccf3bb5c82d39c16bd4044ba9c2089b054f98bfbb43bf6d91a",
+      "wall": {
+        "count": 16,
+        "total_seconds": 1.4607325650003986,
+        "mean_seconds": 0.09129578531252491,
+        "median_seconds": 0.05375420200016379,
+        "p95_seconds": 0.27802908400008164,
+        "maximum_seconds": 0.27802908400008164
+      },
+      "cpu": {
+        "count": 16,
+        "total_seconds": 1.4608144819999995,
+        "mean_seconds": 0.09130090512499997,
+        "median_seconds": 0.05375905449999996,
+        "p95_seconds": 0.27803697000000005,
+        "maximum_seconds": 0.27803697000000005
+      },
+      "planner": {
+        "count": 16,
+        "total_seconds": 0.5157850070008863,
+        "mean_seconds": 0.03223656293755539,
+        "median_seconds": 0.025372740999955568,
+        "p95_seconds": 0.19564795600035723,
+        "maximum_seconds": 0.19564795600035723
+      },
+      "simulation_step": {
+        "count": 16,
+        "total_seconds": 0.9449475579995124,
+        "mean_seconds": 0.05905922237496952,
+        "median_seconds": 0.002762470999641664,
+        "p95_seconds": 0.23902638900017337,
+        "maximum_seconds": 0.23902638900017337
+      },
+      "samples": [
+        {
+          "tick": 1,
+          "human_planner_seconds": 0.056138803999601805,
+          "android_planner_seconds": 0.01541150100001687,
+          "simulation_step_seconds": 0.0009323030008090427,
+          "wall_seconds": 0.07248260800042772,
+          "cpu_seconds": 0.07248857100000006,
+          "orders": [
+            1,
+            1
+          ],
+          "entity_count": 4
+        },
+        {
+          "tick": 2,
+          "human_planner_seconds": 0.00025556899981893366,
+          "android_planner_seconds": 0.00027240399958827766,
+          "simulation_step_seconds": 0.0007672400006413227,
+          "wall_seconds": 0.001295213000048534,
+          "cpu_seconds": 0.0012968579999999008,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 4
+        },
+        {
+          "tick": 3,
+          "human_planner_seconds": 0.015314184000089881,
+          "android_planner_seconds": 0.014362846999574685,
+          "simulation_step_seconds": 0.001460506000512396,
+          "wall_seconds": 0.031137537000176962,
+          "cpu_seconds": 0.031141889999999783,
+          "orders": [
+            1,
+            1
+          ],
+          "entity_count": 6
+        },
+        {
+          "tick": 4,
+          "human_planner_seconds": 0.0004396009999254602,
+          "android_planner_seconds": 0.0008030569997572456,
+          "simulation_step_seconds": 0.0014950000004319008,
+          "wall_seconds": 0.0027376580001146067,
+          "cpu_seconds": 0.002739817999999783,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 6
+        },
+        {
+          "tick": 5,
+          "human_planner_seconds": 0.00045798500013916055,
+          "android_planner_seconds": 0.00039160500000434695,
+          "simulation_step_seconds": 0.0021788379999634344,
+          "wall_seconds": 0.003028428000106942,
+          "cpu_seconds": 0.0030306220000002604,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 6
+        },
+        {
+          "tick": 6,
+          "human_planner_seconds": 0.01794006599993736,
+          "android_planner_seconds": 0.014621222000641865,
+          "simulation_step_seconds": 0.002464507999320631,
+          "wall_seconds": 0.035025795999899856,
+          "cpu_seconds": 0.03502953799999986,
+          "orders": [
+            1,
+            1
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 7,
+          "human_planner_seconds": 0.0007548949997726595,
+          "android_planner_seconds": 0.000958757000262267,
+          "simulation_step_seconds": 0.0024937439993664157,
+          "wall_seconds": 0.004207395999401342,
+          "cpu_seconds": 0.004231587000000037,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 8,
+          "human_planner_seconds": 0.0006638069999098661,
+          "android_planner_seconds": 0.0007007160002103774,
+          "simulation_step_seconds": 0.0028164599998490303,
+          "wall_seconds": 0.004180982999969274,
+          "cpu_seconds": 0.00418358399999974,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 9,
+          "human_planner_seconds": 0.0007262330000230577,
+          "android_planner_seconds": 0.0006769540004825103,
+          "simulation_step_seconds": 0.002708481999434298,
+          "wall_seconds": 0.004111668999939866,
+          "cpu_seconds": 0.0041138749999998225,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 10,
+          "human_planner_seconds": 0.09413211300034163,
+          "android_planner_seconds": 0.1015158430000156,
+          "simulation_step_seconds": 0.005571768999288906,
+          "wall_seconds": 0.20121972499964613,
+          "cpu_seconds": 0.201226766,
+          "orders": [
+            2,
+            2
+          ],
+          "entity_count": 8
+        },
+        {
+          "tick": 11,
+          "human_planner_seconds": 0.0012216410004839418,
+          "android_planner_seconds": 0.0007417460001306608,
+          "simulation_step_seconds": 0.10649219399965659,
+          "wall_seconds": 0.1084555810002712,
+          "cpu_seconds": 0.10845523400000001,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 9
+        },
+        {
+          "tick": 12,
+          "human_planner_seconds": 0.022373724000317452,
+          "android_planner_seconds": 0.0009233539994966122,
+          "simulation_step_seconds": 0.17494364699996368,
+          "wall_seconds": 0.19824072499977774,
+          "cpu_seconds": 0.19824889200000007,
+          "orders": [
+            1,
+            0
+          ],
+          "entity_count": 10
+        },
+        {
+          "tick": 13,
+          "human_planner_seconds": 0.02178608499980328,
+          "android_planner_seconds": 0.017216610000104993,
+          "simulation_step_seconds": 0.23902638900017337,
+          "wall_seconds": 0.27802908400008164,
+          "cpu_seconds": 0.27803697000000005,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 11
+        },
+        {
+          "tick": 14,
+          "human_planner_seconds": 0.038399490999836416,
+          "android_planner_seconds": 0.015666465000322205,
+          "simulation_step_seconds": 0.1756846910002423,
+          "wall_seconds": 0.22975064700040093,
+          "cpu_seconds": 0.22975710000000005,
+          "orders": [
+            2,
+            0
+          ],
+          "entity_count": 11
+        },
+        {
+          "tick": 15,
+          "human_planner_seconds": 0.018368419000580616,
+          "android_planner_seconds": 0.015100904999599152,
+          "simulation_step_seconds": 0.11354540699994686,
+          "wall_seconds": 0.14701473100012663,
+          "cpu_seconds": 0.14702124800000016,
+          "orders": [
+            0,
+            1
+          ],
+          "entity_count": 11
+        },
+        {
+          "tick": 16,
+          "human_planner_seconds": 0.026197316000434512,
+          "android_planner_seconds": 0.001251087999662559,
+          "simulation_step_seconds": 0.11236637999991217,
+          "wall_seconds": 0.13981478400000924,
+          "cpu_seconds": 0.13981192899999995,
+          "orders": [
+            0,
+            0
+          ],
+          "entity_count": 11
+        }
+      ]
+    }
+  ],
+  "profile": {
+    "size": 64,
+    "completed_ticks": 16,
+    "instrumented_seconds": 0.7582851119999998,
+    "top_cumulative": [
+      {
+        "function": "planetary_operations.py:362:step",
+        "calls": 16,
+        "primitive_calls": 16,
+        "own_seconds": 0.000421731,
+        "cumulative_seconds": 0.525924534
+      },
+      {
+        "function": "planetary_operations.py:83:_inside",
+        "calls": 217835,
+        "primitive_calls": 217835,
+        "own_seconds": 0.148688711,
+        "cumulative_seconds": 0.37963994100000004
+      },
+      {
+        "function": "planetary_combat.py:72:resolve_units",
+        "calls": 16,
+        "primitive_calls": 16,
+        "own_seconds": 0.0007424980000000001,
+        "cumulative_seconds": 0.29321968600000003
+      },
+      {
+        "function": "planetary_operations.py:328:_move_toward",
+        "calls": 7,
+        "primitive_calls": 7,
+        "own_seconds": 1.7095e-05,
+        "cumulative_seconds": 0.24402540700000003
+      },
+      {
+        "function": "planetary_movement.py:150:move_toward",
+        "calls": 7,
+        "primitive_calls": 7,
+        "own_seconds": 0.00012550000000000001,
+        "cumulative_seconds": 0.244008312
+      },
+      {
+        "function": "planetary_movement.py:139:_distances",
+        "calls": 7,
+        "primitive_calls": 7,
+        "own_seconds": 4.1328e-05,
+        "cumulative_seconds": 0.243363177
+      },
+      {
+        "function": "planetary_movement.py:127:_walk_distances",
+        "calls": 7,
+        "primitive_calls": 7,
+        "own_seconds": 0.052126164,
+        "cumulative_seconds": 0.243099955
+      },
+      {
+        "function": "planetary_autopilot.py:165:apply_side",
+        "calls": 32,
+        "primitive_calls": 32,
+        "own_seconds": 0.000647003,
+        "cumulative_seconds": 0.23541620900000002
+      },
+      {
+        "function": "rts_strategy.py:348:run",
+        "calls": 32,
+        "primitive_calls": 32,
+        "own_seconds": 0.001186338,
+        "cumulative_seconds": 0.23470731700000003
+      },
+      {
+        "function": "planetary_spatial.py:117:_rally_distances",
+        "calls": 5,
+        "primitive_calls": 5,
+        "own_seconds": 0.042061687,
+        "cumulative_seconds": 0.192931078
+      },
+      {
+        "function": "planetary_operations.py:144:visible",
+        "calls": 316,
+        "primitive_calls": 316,
+        "own_seconds": 0.0010962250000000002,
+        "cumulative_seconds": 0.1400758
+      },
+      {
+        "function": "planetary_spatial.py:44:distance",
+        "calls": 5147,
+        "primitive_calls": 5147,
+        "own_seconds": 0.0033878890000000003,
+        "cumulative_seconds": 0.13964009200000002
+      },
+      {
+        "function": "planetary_operations.py:148:<genexpr>",
+        "calls": 1492,
+        "primitive_calls": 1492,
+        "own_seconds": 0.000829981,
+        "cumulative_seconds": 0.13867753400000002
+      },
+      {
+        "function": "planetary_recon.py:46:refresh",
+        "calls": 32,
+        "primitive_calls": 32,
+        "own_seconds": 0.000495207,
+        "cumulative_seconds": 0.11818168600000001
+      },
+      {
+        "function": "planetary_spatial.py:132:factory_exit_cells",
+        "calls": 3,
+        "primitive_calls": 3,
+        "own_seconds": 9.9765e-05,
+        "cumulative_seconds": 0.113103748
+      },
+      {
+        "function": "planetary_spatial.py:45:<genexpr>",
+        "calls": 61360,
+        "primitive_calls": 61360,
+        "own_seconds": 0.020722928,
+        "cumulative_seconds": 0.108802696
+      },
+      {
+        "function": "planetary_operations.py:83:<genexpr>",
+        "calls": 646425,
+        "primitive_calls": 646425,
+        "own_seconds": 0.09799505500000001,
+        "cumulative_seconds": 0.09799505500000001
+      },
+      {
+        "function": "rts_strategy.py:270:_set_factory_rallies",
+        "calls": 32,
+        "primitive_calls": 32,
+        "own_seconds": 0.00020756300000000002,
+        "cumulative_seconds": 0.09147637600000001
+      },
+      {
+        "function": "planetary_recon.py:15:observed_cells",
+        "calls": 64,
+        "primitive_calls": 64,
+        "own_seconds": 0.017406662,
+        "cumulative_seconds": 0.085053683
+      },
+      {
+        "function": "rts_strategy.py:351:issue",
+        "calls": 14,
+        "primitive_calls": 14,
+        "own_seconds": 5.8665e-05,
+        "cumulative_seconds": 0.08329637000000001
+      },
+      {
+        "function": "planetary_operations.py:271:command",
+        "calls": 8,
+        "primitive_calls": 8,
+        "own_seconds": 2.0128e-05,
+        "cumulative_seconds": 0.081860363
+      },
+      {
+        "function": "planetary_operations.py:276:_command",
+        "calls": 8,
+        "primitive_calls": 8,
+        "own_seconds": 0.00010938000000000001,
+        "cumulative_seconds": 0.08183428300000001
+      },
+      {
+        "function": "planetary_spatial.py:160:rally",
+        "calls": 2,
+        "primitive_calls": 2,
+        "own_seconds": 2.8746000000000002e-05,
+        "cumulative_seconds": 0.081658433
+      },
+      {
+        "function": "planetary_spatial.py:40:_points",
+        "calls": 22286,
+        "primitive_calls": 22286,
+        "own_seconds": 0.009868167,
+        "cumulative_seconds": 0.076108782
+      },
+      {
+        "function": "planetary_spatial.py:30:cells",
+        "calls": 22893,
+        "primitive_calls": 22893,
+        "own_seconds": 0.00845266,
+        "cumulative_seconds": 0.06712063700000001
+      }
+    ],
+    "planning_functions": [
+      {
+        "function": "planetary_movement.py:127:_walk_distances",
+        "calls": 7,
+        "primitive_calls": 7,
+        "own_seconds": 0.052126164,
+        "cumulative_seconds": 0.243099955
+      },
+      {
+        "function": "planetary_spatial.py:117:_rally_distances",
+        "calls": 5,
+        "primitive_calls": 5,
+        "own_seconds": 0.042061687,
+        "cumulative_seconds": 0.192931078
+      },
+      {
+        "function": "rts_strategy.py:270:_set_factory_rallies",
+        "calls": 32,
+        "primitive_calls": 32,
+        "own_seconds": 0.00020756300000000002,
+        "cumulative_seconds": 0.09147637600000001
+      },
+      {
+        "function": "rts_strategy.py:226:_world_build_cells",
+        "calls": 12,
+        "primitive_calls": 12,
+        "own_seconds": 0.0005488520000000001,
+        "cumulative_seconds": 0.035783942
+      },
+      {
+        "function": "planetary_tactics.py:46:visible_distances",
+        "calls": 14,
+        "primitive_calls": 14,
+        "own_seconds": 0.000335099,
+        "cumulative_seconds": 0.028988443000000003
+      },
+      {
+        "function": "planetary_tactics.py:28:_world_distances",
+        "calls": 14,
+        "primitive_calls": 14,
+        "own_seconds": 0.02266369,
+        "cumulative_seconds": 0.027856834
+      },
+      {
+        "function": "rts_strategy.py:146:_regions",
+        "calls": 8,
+        "primitive_calls": 8,
+        "own_seconds": 6.6525e-05,
+        "cumulative_seconds": 0.019020739000000002
+      },
+      {
+        "function": "rts_strategy.py:163:_world_regions",
+        "calls": 8,
+        "primitive_calls": 8,
+        "own_seconds": 0.015844987,
+        "cumulative_seconds": 0.018954214
+      },
+      {
+        "function": "rts_strategy.py:183:_base_routes_open",
+        "calls": 6,
+        "primitive_calls": 6,
+        "own_seconds": 0.00033172700000000003,
+        "cumulative_seconds": 0.015787845000000002
+      },
+      {
+        "function": "planetary_spatial.py:55:buildable",
+        "calls": 62,
+        "primitive_calls": 62,
+        "own_seconds": 0.000732463,
+        "cumulative_seconds": 0.011410236
+      },
+      {
+        "function": "rts_strategy.py:206:_spatial_build_cells",
+        "calls": 6,
+        "primitive_calls": 6,
+        "own_seconds": 2.915e-05,
+        "cumulative_seconds": 2.915e-05
+      }
+    ],
+    "note": "Instrumented diagnostic run; do not compare these seconds with ordinary samples."
+  },
+  "source_sha256_end": {
+    "rts_strategy": "eee1bc7900c0d0b444e145ac8df5834d46175a5015ed830f7157b13eaac6a029",
+    "planetary_tactics": "9ac143019627224dcbf3290565505cb68205cb40a31673fa1942c6236771d893",
+    "planetary_operations": "936dc7050d58682ed933299b295bf4752474dbc3fa83b5a59fb82b9d5bade6bd",
+    "planetary_movement": "1038e41b9e9f1679e0deb10dc78b24e4e403bf39e066b112fc7ac23e62ac1f34",
+    "planetary_battlefield": "fb4902bc76794d09ee353b98c848407af2f476a5c9861deb57ca6155e157ffd6",
+    "planetary_factions": "e45a0632c777a40558fa7a74eb9f04117dd023c82b4a90c44b744272d96e468d"
+  },
+  "sources_unchanged_during_run": true
+}

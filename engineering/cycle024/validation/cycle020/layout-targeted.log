@@ -1,0 +1,21 @@
+test_arbitrary_duplicates_extra_sides_and_nonnumeric_sectors_are_rejected (tests.test_rts_layout020.DeploymentTests.test_arbitrary_duplicates_extra_sides_and_nonnumeric_sectors_are_rejected) ... ok
+test_both_assignments_accept_lists_and_return_independent_tuples (tests.test_rts_layout020.DeploymentTests.test_both_assignments_accept_lists_and_return_independent_tuples) ... ok
+test_helpers_do_not_read_entities_or_vision_or_mutate_saved_state (tests.test_rts_layout020.DeploymentTests.test_helpers_do_not_read_entities_or_vision_or_mutate_saved_state) ... ok
+test_all_supported_sizes_have_rotationally_invariant_objectives (tests.test_rts_layout020.ObjectiveLayoutTests.test_all_supported_sizes_have_rotationally_invariant_objectives) ... ok
+test_even_and_odd_central_geometry_is_explicit (tests.test_rts_layout020.ObjectiveLayoutTests.test_even_and_odd_central_geometry_is_explicit) ... ok
+test_invalid_sizes_fail_before_a_layout_is_created (tests.test_rts_layout020.ObjectiveLayoutTests.test_invalid_sizes_fail_before_a_layout_is_created) ... ok
+test_legacy_queries_preserve_saved_point_and_cross (tests.test_rts_layout020.ObjectiveLayoutTests.test_legacy_queries_preserve_saved_point_and_cross) ... ok
+test_paired_contested_resource_keeps_the_historical_total (tests.test_rts_layout020.ObjectiveLayoutTests.test_paired_contested_resource_keeps_the_historical_total) ... ok
+test_resources_and_headquarters_do_not_overlap_each_other_or_capture (tests.test_rts_layout020.ObjectiveLayoutTests.test_resources_and_headquarters_do_not_overlap_each_other_or_capture) ... ok
+test_v6_objective_queries_use_versioned_core_instead_of_marker (tests.test_rts_layout020.ObjectiveLayoutTests.test_v6_objective_queries_use_versioned_core_instead_of_marker) ... ok
+test_local_frame_follows_physical_sector_after_deployment_exchange (tests.test_rts_layout020.SpatialOrderingTests.test_local_frame_follows_physical_sector_after_deployment_exchange) ... ok
+test_local_order_can_rank_boundary_neighbors_before_inside_filter (tests.test_rts_layout020.SpatialOrderingTests.test_local_order_can_rank_boundary_neighbors_before_inside_filter) ... ok
+test_mirror_rejects_malformed_or_outside_footprints (tests.test_rts_layout020.SpatialOrderingTests.test_mirror_rejects_malformed_or_outside_footprints) ... ok
+test_mirrored_building_candidates_have_identical_local_order (tests.test_rts_layout020.SpatialOrderingTests.test_mirrored_building_candidates_have_identical_local_order) ... ok
+test_rectangular_anchor_rotation_matches_every_occupied_cell (tests.test_rts_layout020.SpatialOrderingTests.test_rectangular_anchor_rotation_matches_every_occupied_cell) ... ok
+test_turn_priority_rotates_every_tick_and_repeats_after_four (tests.test_rts_layout020.SpatialOrderingTests.test_turn_priority_rotates_every_tick_and_repeats_after_four) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.040s
+
+OK

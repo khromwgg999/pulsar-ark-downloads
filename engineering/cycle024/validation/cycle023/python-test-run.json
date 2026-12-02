@@ -1,0 +1,6 @@
+{
+  "command": "python3 -m unittest discover -s tests -v",
+  "returncode": 1,
+  "seconds": 86.864,
+  "log": "validation/cycle023/python-tests.log"
+}

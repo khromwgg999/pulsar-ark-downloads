@@ -1,0 +1,716 @@
+{
+  "scope": "Eight fixed synthetic maps; regression evidence, not player balance or network load.",
+  "diagnostic_tick_limit": 400,
+  "ruleset_9_outcomes": {
+    "economic_stalemate": 8
+  },
+  "ruleset_8_outcomes": {
+    "tick_limit_reached": 8
+  },
+  "matches": [
+    {
+      "map_id": "auto014-rocky-0",
+      "kind": "rocky",
+      "seed": 0,
+      "setup": "Ordinary paid auto play; no state injection or free entities.",
+      "ruleset_9": {
+        "tick": 132,
+        "winner": "draw",
+        "result": {
+          "winner": "draw",
+          "reason": "economic_stalemate",
+          "tick": 132
+        },
+        "diagnostic_status": "finished",
+        "checkpoint_sha256": "e903c8827bfb99ef45bdd0a72b3ab7163fc81701c517ee84921d3680e60055ee",
+        "terminal_frozen": true,
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "ruleset_8": {
+        "tick": 400,
+        "winner": null,
+        "diagnostic_status": "tick_limit_reached",
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "identical_gameplay_checkpoints_through_decision": 133,
+      "server_only_decision_evidence": {
+        "minimum_armed_unit_cost": 30,
+        "remaining_world_ore": 0,
+        "sides": {
+          "human": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          },
+          "android": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          }
+        }
+      }
+    },
+    {
+      "map_id": "auto014-rocky-1",
+      "kind": "rocky",
+      "seed": 1,
+      "setup": "Ordinary paid auto play; no state injection or free entities.",
+      "ruleset_9": {
+        "tick": 132,
+        "winner": "draw",
+        "result": {
+          "winner": "draw",
+          "reason": "economic_stalemate",
+          "tick": 132
+        },
+        "diagnostic_status": "finished",
+        "checkpoint_sha256": "e42ee65600a851bd455e5e8bc06b1d4e74897e6a0a8504756364211bbb790222",
+        "terminal_frozen": true,
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "ruleset_8": {
+        "tick": 400,
+        "winner": null,
+        "diagnostic_status": "tick_limit_reached",
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "identical_gameplay_checkpoints_through_decision": 133,
+      "server_only_decision_evidence": {
+        "minimum_armed_unit_cost": 30,
+        "remaining_world_ore": 0,
+        "sides": {
+          "human": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          },
+          "android": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          }
+        }
+      }
+    },
+    {
+      "map_id": "auto014-rocky-2",
+      "kind": "rocky",
+      "seed": 2,
+      "setup": "Ordinary paid auto play; no state injection or free entities.",
+      "ruleset_9": {
+        "tick": 132,
+        "winner": "draw",
+        "result": {
+          "winner": "draw",
+          "reason": "economic_stalemate",
+          "tick": 132
+        },
+        "diagnostic_status": "finished",
+        "checkpoint_sha256": "e69a6f412e56bed40f67e39df809a7a4b4aebbcfc42e633808327ff07379d309",
+        "terminal_frozen": true,
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "ruleset_8": {
+        "tick": 400,
+        "winner": null,
+        "diagnostic_status": "tick_limit_reached",
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "identical_gameplay_checkpoints_through_decision": 133,
+      "server_only_decision_evidence": {
+        "minimum_armed_unit_cost": 30,
+        "remaining_world_ore": 0,
+        "sides": {
+          "human": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          },
+          "android": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          }
+        }
+      }
+    },
+    {
+      "map_id": "auto014-rocky-3",
+      "kind": "rocky",
+      "seed": 3,
+      "setup": "Ordinary paid auto play; no state injection or free entities.",
+      "ruleset_9": {
+        "tick": 132,
+        "winner": "draw",
+        "result": {
+          "winner": "draw",
+          "reason": "economic_stalemate",
+          "tick": 132
+        },
+        "diagnostic_status": "finished",
+        "checkpoint_sha256": "d143eb20a25739846f54c9e39243e3555ad3965f82b58052c9185ee00be286ec",
+        "terminal_frozen": true,
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "ruleset_8": {
+        "tick": 400,
+        "winner": null,
+        "diagnostic_status": "tick_limit_reached",
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "identical_gameplay_checkpoints_through_decision": 133,
+      "server_only_decision_evidence": {
+        "minimum_armed_unit_cost": 30,
+        "remaining_world_ore": 0,
+        "sides": {
+          "human": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          },
+          "android": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          }
+        }
+      }
+    },
+    {
+      "map_id": "auto014-ice-0",
+      "kind": "ice",
+      "seed": 0,
+      "setup": "Ordinary paid auto play; no state injection or free entities.",
+      "ruleset_9": {
+        "tick": 132,
+        "winner": "draw",
+        "result": {
+          "winner": "draw",
+          "reason": "economic_stalemate",
+          "tick": 132
+        },
+        "diagnostic_status": "finished",
+        "checkpoint_sha256": "ea5e22b9d13cc19ca65fcb42a38d2c08960df32509f4e8c0b78e4062a6f40c76",
+        "terminal_frozen": true,
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "ruleset_8": {
+        "tick": 400,
+        "winner": null,
+        "diagnostic_status": "tick_limit_reached",
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "identical_gameplay_checkpoints_through_decision": 133,
+      "server_only_decision_evidence": {
+        "minimum_armed_unit_cost": 30,
+        "remaining_world_ore": 0,
+        "sides": {
+          "human": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          },
+          "android": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          }
+        }
+      }
+    },
+    {
+      "map_id": "auto014-ice-1",
+      "kind": "ice",
+      "seed": 1,
+      "setup": "Ordinary paid auto play; no state injection or free entities.",
+      "ruleset_9": {
+        "tick": 132,
+        "winner": "draw",
+        "result": {
+          "winner": "draw",
+          "reason": "economic_stalemate",
+          "tick": 132
+        },
+        "diagnostic_status": "finished",
+        "checkpoint_sha256": "f681555af7ad96d735a53651cbb0f6b9558cde1aca33402e3109b45aade28c0e",
+        "terminal_frozen": true,
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "ruleset_8": {
+        "tick": 400,
+        "winner": null,
+        "diagnostic_status": "tick_limit_reached",
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "identical_gameplay_checkpoints_through_decision": 133,
+      "server_only_decision_evidence": {
+        "minimum_armed_unit_cost": 30,
+        "remaining_world_ore": 0,
+        "sides": {
+          "human": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          },
+          "android": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          }
+        }
+      }
+    },
+    {
+      "map_id": "auto014-ice-2",
+      "kind": "ice",
+      "seed": 2,
+      "setup": "Ordinary paid auto play; no state injection or free entities.",
+      "ruleset_9": {
+        "tick": 132,
+        "winner": "draw",
+        "result": {
+          "winner": "draw",
+          "reason": "economic_stalemate",
+          "tick": 132
+        },
+        "diagnostic_status": "finished",
+        "checkpoint_sha256": "2582e7dcbe35d426fc2ff8d94d5fe1c765a119c707108650800ea902b848a52a",
+        "terminal_frozen": true,
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "ruleset_8": {
+        "tick": 400,
+        "winner": null,
+        "diagnostic_status": "tick_limit_reached",
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "identical_gameplay_checkpoints_through_decision": 133,
+      "server_only_decision_evidence": {
+        "minimum_armed_unit_cost": 30,
+        "remaining_world_ore": 0,
+        "sides": {
+          "human": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          },
+          "android": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          }
+        }
+      }
+    },
+    {
+      "map_id": "auto014-ice-3",
+      "kind": "ice",
+      "seed": 3,
+      "setup": "Ordinary paid auto play; no state injection or free entities.",
+      "ruleset_9": {
+        "tick": 132,
+        "winner": "draw",
+        "result": {
+          "winner": "draw",
+          "reason": "economic_stalemate",
+          "tick": 132
+        },
+        "diagnostic_status": "finished",
+        "checkpoint_sha256": "6b02041f4c903e446b433d2e35fac4798db4f6cfb25f7dcb7e11657300153e89",
+        "terminal_frozen": true,
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 210,
+              "lost": 0,
+              "held": 20,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "ruleset_8": {
+        "tick": 400,
+        "winner": null,
+        "diagnostic_status": "tick_limit_reached",
+        "economy": {
+          "initial_ore": 460,
+          "remaining_ore": 0,
+          "accounted_ore": 460,
+          "conserved": true,
+          "sides": {
+            "human": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            },
+            "android": {
+              "extracted": 230,
+              "delivered": 230,
+              "lost": 0,
+              "held": 0,
+              "conserved": true
+            }
+          }
+        }
+      },
+      "identical_gameplay_checkpoints_through_decision": 133,
+      "server_only_decision_evidence": {
+        "minimum_armed_unit_cost": 30,
+        "remaining_world_ore": 0,
+        "sides": {
+          "human": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          },
+          "android": {
+            "credits": 0,
+            "cargo": 20,
+            "optimistic_future_credits": 20,
+            "armed_entities": 0,
+            "paid_armed_units": 0
+          }
+        }
+      }
+    }
+  ]
+}
