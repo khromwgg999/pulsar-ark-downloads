@@ -1,0 +1,51 @@
+{
+  "repository": "khromwgg999/pulsar-ark-downloads",
+  "branch": "main",
+  "initial": "b59bfa12df0eb40a66ce51de06a09deab7aa9d0b",
+  "steps": [
+    {
+      "cycle": "020",
+      "from": "b59bfa12df0eb40a66ce51de06a09deab7aa9d0b",
+      "to": "3301d3fe9e9cdec3996f4ae4a23764b538b5624d",
+      "remote_verified": true,
+      "force": false
+    },
+    {
+      "cycle": "022",
+      "from": "3301d3fe9e9cdec3996f4ae4a23764b538b5624d",
+      "to": "c16e7f846da62da32ddce0fc96e08a9e6fe1ba2f",
+      "remote_verified": true,
+      "force": false
+    },
+    {
+      "cycle": "023",
+      "from": "c16e7f846da62da32ddce0fc96e08a9e6fe1ba2f",
+      "to": "8aba92edd43fe1f8ad396c4f4c168f0db1628ca4",
+      "remote_verified": true,
+      "force": false
+    },
+    {
+      "cycle": "024",
+      "from": "8aba92edd43fe1f8ad396c4f4c168f0db1628ca4",
+      "to": "5c08becdcd9f59876a85e90c87c99d3d037bb933",
+      "remote_verified": true,
+      "force": false
+    },
+    {
+      "cycle": "025",
+      "from": "5c08becdcd9f59876a85e90c87c99d3d037bb933",
+      "to": "26835f8a53b73776edbb7b9ce1af0ae9b7b91689",
+      "remote_verified": true,
+      "force": false
+    },
+    {
+      "cycle": "026",
+      "from": "26835f8a53b73776edbb7b9ce1af0ae9b7b91689",
+      "to": "9c134bc0d792f94ee9b35560e6e55bfc3205273c",
+      "remote_verified": true,
+      "force": false
+    }
+  ],
+  "final": "9c134bc0d792f94ee9b35560e6e55bfc3205273c",
+  "status": "merged"
+}

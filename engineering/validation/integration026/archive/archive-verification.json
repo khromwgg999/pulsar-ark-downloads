@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "source_commit": "9c134bc0d792f94ee9b35560e6e55bfc3205273c",
+  "source_tree": "6fd3de7b425c27d0d4e56ef5023607f7ecc10ce8",
+  "git_source_files": 425,
+  "addon_copies": 130,
+  "generated_payload_files": 2,
+  "manifest_files_excluding_itself": 557,
+  "archive_entries": 558,
+  "zip_sha256": "f6dcd594393a3993158cf8640d63471d9d98345aff14aef2da297b81e89479f4",
+  "zip_bytes": 24093057,
+  "manifest_sha256": "28245375120450283726dd51aebca12c3f0737619a15e89fd201433dbdb5b8dc",
+  "manifest_vs_zip_vs_extracted_vs_git_match": true,
+  "zip_modes_and_fixed_timestamps_match": true,
+  "second_build_zip_identical": true,
+  "existing_output_preserved": true,
+  "existing_zip_preserved": true,
+  "refused_output_not_created": true,
+  "source_package_and_master_unchanged": true,
+  "assembler_sha256": "c9004d448832880836665c1d2a5a8f1a34e23e71df768f1870ee0f047aaa447a"
+}
